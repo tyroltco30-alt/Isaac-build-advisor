@@ -1,0 +1,2436 @@
+{
+  "1": {
+    "modifiers": {
+      "Tears": 0.7
+    }
+  },
+  "2": {
+    "modifiers": {},
+    "multishotRate": 0.51,
+    "note": "Models the volley rate. Projectile count, spread and attack-specific synergies are omitted. 20/20 cancels its fire-rate penalty.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Inner_Eye",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "4": {
+    "modifiers": {
+      "Damage": 0.5
+    },
+    "note": "Regular +0.5 damage up, then ×1.5 damage at its multiplier stage. Shared multiplier rules with unsupported items are not simulated.",
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 1.5,
+        "add": 0,
+        "group": "head-mushroom"
+      }
+    ]
+  },
+  "5": {
+    "modifiers": {
+      "Damage": 1.5,
+      "Luck": -1
+    },
+    "rangeMultiplier": 2,
+    "rangeAfter": 1.5,
+    "shotSpeedMultiplier": 1.6,
+    "note": "Models Repentance stat changes. Boomerang flight and special attack overrides are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/My_Reflection",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "6": {
+    "modifiers": {
+      "Tears": 1.5,
+      "Range": -1.5
+    },
+    "rangeMultiplier": 0.8,
+    "rangeFloor": 4,
+    "note": "Models the Range penalty and floor for normal tears. Special attack Range overrides are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Number_One",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "7": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Tear color and the Book of Belial / Devil card multiplier synergy are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Blood_of_the_Martyr",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "12": {
+    "modifiers": {
+      "Damage": 0.3,
+      "Range": 2.5,
+      "Speed": 0.3
+    },
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 1.5,
+        "add": 0,
+        "group": "head-mushroom"
+      }
+    ],
+    "note": "Shares its Damage multiplier with Cricket’s Head. Health, size and transformation are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Magic_Mushroom",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "13": {
+    "modifiers": {
+      "Speed": 0.2
+    },
+    "note": "Contact poison and Spun progress are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Passive_Collectible",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "14": {
+    "modifiers": {
+      "Speed": 0.3,
+      "Range": 2.5
+    },
+    "note": "Repentance values replace older Speed/Range/falling-speed effects. Spun transformation is not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "27": {
+    "modifiers": {
+      "Speed": 0.3
+    }
+  },
+  "28": {
+    "modifiers": {
+      "Speed": 0.3
+    }
+  },
+  "29": {
+    "modifiers": {
+      "Range": 2.5
+    },
+    "note": "Repentance Range in tiles. Blue Fly spawns, Mom transformation and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "30": {
+    "modifiers": {
+      "Range": 2.5
+    },
+    "note": "Repentance Range in tiles. Contact damage, Mom transformation and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "31": {
+    "modifiers": {
+      "Range": 3.75
+    },
+    "note": "Repentance Range in tiles. Heart spawns, Mom transformation and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "32": {
+    "modifiers": {
+      "Tears": 0.7
+    }
+  },
+  "34": {
+    "name": "The Book of Belial",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Book of Belial uses this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 2
+      }
+    },
+    "note": "Reset uses on leaving the room. Each use grants +2 regular Damage. Includes the Blood of the Martyr multiplier synergy. Room chances and Birthright are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Book_Of_Belial",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "46": {
+    "modifiers": {
+      "Luck": 1
+    }
+  },
+  "50": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Regular damage bonus; not a flat +1 to displayed Damage.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-19",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Steven_(Item)",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki text."
+    }
+  },
+  "51": {
+    "modifiers": {
+      "Damage": 1
+    }
+  },
+  "52": {
+    "name": "Dr. Fetus",
+    "modifiers": {},
+    "weapon": "fetus",
+    "note": "Models the fire-rate stat penalty and supported weapon priorities. Displayed Damage remains the tear-damage stat. Bomb damage, velocity and attack geometry are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dr._Fetus",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "62": {
+    "modifiers": {
+      "Damage": 0.3
+    },
+    "note": "Healing from kills is outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "70": {
+    "modifiers": {
+      "Damage": 1,
+      "Speed": 0.2
+    },
+    "note": "Repentance: +1 regular damage modifier and +0.2 Speed, replacing the older +0.4 Speed. Spun transformation progress and bonuses are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Growth_Hormones",
+      "method": "Imported mixed-version description cross-checked against indexed wiki Effects with Repentance edition markers."
+    }
+  },
+  "71": {
+    "modifiers": {
+      "Speed": 0.3,
+      "Range": 2.5
+    },
+    "note": "Repentance modifiers replace older negative Range/falling-speed effects. Size, hitbox and Fun Guy transformation are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "72": {
+    "modifiers": {
+      "Tears": 0.5
+    },
+    "note": "Repentance Tears bonus included. Soul Hearts, Bible item-pool changes and Seraphim transformation progress are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-21",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Rosary",
+      "method": "Supplied description cross-checked against indexed wiki Effects section; Tears bonus explicitly marked Added in Repentance. Direct fetch returned HTTP 403."
+    }
+  },
+  "77": {
+    "name": "My Little Unicorn",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "My Little Unicorn active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Speed": 0.28
+      },
+      "blocksShooting": true
+    },
+    "note": "Disable after the six-second effect ends. Invulnerability and contact damage are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/My_Little_Unicorn",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "79": {
+    "modifiers": {
+      "Damage": 1,
+      "Speed": 0.2
+    },
+    "note": "Black Heart health and Leviathan transformation are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Mark",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "80": {
+    "modifiers": {
+      "Damage": 0.5,
+      "Tears": 0.7
+    },
+    "note": "Black Hearts and Leviathan transformation are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Item_Tags_devil",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "82": {
+    "modifiers": {
+      "Speed": 0.3
+    },
+    "note": "Flight and Leviathan progress are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Lord_of_the_Pit",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "83": {
+    "name": "The Nail",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "The Nail uses this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 2,
+        "Speed": -0.18
+      },
+      "afterDamageScale": true,
+      "speedOnce": true
+    },
+    "note": "Reset uses on leaving the room. Each use grants +2 regular Damage in Repentance. The Speed penalty applies once. Health, contact damage and rock breaking are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Nail",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "90": {
+    "modifiers": {
+      "Damage": 1,
+      "Tears": 0.2,
+      "Speed": -0.2
+    }
+  },
+  "101": {
+    "modifiers": {
+      "Damage": 0.3,
+      "Tears": 0.2,
+      "Range": 1.5,
+      "Speed": 0.3
+    },
+    "note": "Repentance Range is +1.5 tiles. Health, healing, Seraphim and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Halo",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "109": {
+    "name": "Money = Power",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current coins",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 0.04
+      },
+      "coinScaling": true
+    },
+    "note": "Enter current coins. Uses up to 99 coins, or 999 with Deep Pockets.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Money_%3D_Power",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "110": {
+    "modifiers": {
+      "Range": 1.5
+    },
+    "note": "Repentance Range is +1.5 tiles. Petrifying tears, status chance and Mom transformation are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "115": {
+    "modifiers": {
+      "Tears": 0.5
+    },
+    "note": "Spectral tears are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Ouija_Board",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "118": {
+    "name": "Brimstone",
+    "modifiers": {},
+    "weapon": "brimstone",
+    "note": "Models supported firing-rate priorities. Beam damage, range, charge release and tick timing are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Brimstone",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "119": {
+    "modifiers": {
+      "Speed": 0.3
+    },
+    "note": "Health containers and healing are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Speed",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "120": {
+    "modifiers": {
+      "Tears": 1.7,
+      "Speed": 0.3
+    },
+    "damageUpsMultiplier": 0.9,
+    "damageStages": [
+      {
+        "order": 2,
+        "multiply": 1,
+        "add": -0.4
+      }
+    ],
+    "note": "Repentance Tears bonus. Scales regular Damage upgrades before the square-root calculation and applies flat Damage loss. Size and transformation are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Odd_Mushroom_%28Thin%29",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "121": {
+    "modifiers": {
+      "Damage": 1,
+      "Range": 1.5,
+      "Speed": -0.2
+    },
+    "note": "This is the thick mushroom. Heart containers and Fun Guy progress are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "122": {
+    "name": "Whore of Babylon",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Whore of Babylon active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Damage": 1.5,
+        "Speed": 0.3
+      }
+    },
+    "note": "Enable when the in-game effect is active. Eve uses her existing character toggle. Health thresholds are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Whore_of_Babylon",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "126": {
+    "name": "Razor Blade",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Razor Blade uses this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 1.2
+      },
+      "afterDamageScale": true
+    },
+    "note": "Reset uses on leaving the room. Health cost is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Razor_Blade",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "129": {
+    "modifiers": {
+      "Speed": -0.2
+    },
+    "note": "Health containers and healing are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Bucket_of_Lard",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "130": {
+    "name": "A Pony",
+    "modifiers": {},
+    "speedFloor": 1.5,
+    "speedFloorPenalties": {
+      "299": 0.3,
+      "314": 0.4
+    },
+    "note": "While tracked as held, enforces the Speed floor, including Taurus and Thunder Thighs penalties. Remove when replaced. Flight, dash damage and invulnerability are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/A_Pony",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "138": {
+    "modifiers": {
+      "Damage": 0.3
+    },
+    "note": "Health and healing are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Item",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "143": {
+    "modifiers": {
+      "Speed": 0.3,
+      "Shot Speed": 0.2
+    },
+    "note": "Spun transformation progress and bonuses are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-19",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Speed_Ball",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki text."
+    }
+  },
+  "149": {
+    "name": "Ipecac",
+    "modifiers": {},
+    "weapon": "ipecac",
+    "rangeMultiplier": 0.8,
+    "rangeGroup": "lobbed",
+    "shotSpeedMultiplier": 0.8,
+    "note": "Includes the flat Damage bonus, Range and Shot Speed multipliers, and supported firing-rate priorities. Supported replacement weapons reduce the flat Damage bonus to +2. Explosion damage and poison are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Ipecac",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "152": {
+    "modifiers": {},
+    "fireRateMultiplier": 0.6666666666666666,
+    "note": "Models the fire-rate stat penalty. Continuous laser damage, alternate-eye firing and special attacks are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Technology_2",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "153": {
+    "modifiers": {},
+    "multishotRate": 0.42,
+    "note": "Models volley rate and the shared multishot penalty. Extra projectiles, spread and attack-specific synergies are omitted. 20/20 cancels the penalty.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Mutant_Spider",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "157": {
+    "name": "Bloody Lust",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Rage hits this floor",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 6,
+        "step": 1,
+        "stateId": "rage"
+      },
+      "modifiers": {},
+      "model": "bloodyLust"
+    },
+    "note": "Reset Rage hits on a new floor. Shares this counter with Bloody Gust. Samson uses his existing hit control. Birthright beyond six hits is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Bloody_Lust",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "165": {
+    "modifiers": {
+      "Damage": 1,
+      "Shot Speed": 0.23
+    },
+    "note": "Regular damage modifier, not a flat +1 to displayed Damage. Shot Speed included; attack-specific DPS is not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported description cross-checked against indexed wiki Boss pool, Cat-o-nine-tails row; direct item fetch returned HTTP 403."
+    }
+  },
+  "169": {
+    "name": "Polyphemus",
+    "modifiers": {},
+    "polyphemus": true,
+    "multishotRate": 0.42,
+    "damageStages": [
+      {
+        "order": 3,
+        "multiply": 1,
+        "add": 4
+      },
+      {
+        "order": 4,
+        "multiply": 2,
+        "add": 0
+      }
+    ],
+    "note": "Includes the Damage and volley-rate trade-off. With 20/20, The Inner Eye, Mutant Spider or C Section, the Damage bonus becomes flat +5. 20/20 also cancels the volley-rate penalty. Projectile behavior is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Polyphemus",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "176": {
+    "modifiers": {
+      "Shot Speed": 0.16
+    },
+    "note": "Health and healing are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "181": {
+    "name": "White Pony",
+    "modifiers": {},
+    "speedFloor": 1.5,
+    "speedFloorPenalties": {
+      "299": 0.3,
+      "314": 0.4
+    },
+    "note": "While tracked as held, enforces the Speed floor, including Taurus and Thunder Thighs penalties. Remove when replaced. Flight, dash and light-beam damage are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/White_Pony",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "182": {
+    "modifiers": {
+      "Tears": -0.4,
+      "Shot Speed": -0.25
+    },
+    "note": "Homing; damage ×2.3, then +1 flat damage. Health effects are not simulated.",
+    "damageStages": [
+      {
+        "order": 10,
+        "multiply": 2.3,
+        "add": 1
+      }
+    ]
+  },
+  "183": {
+    "modifiers": {
+      "Tears": 0.7,
+      "Shot Speed": 0.16
+    },
+    "note": "Tear color is not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-19",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Tooth_Picks",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki text."
+    }
+  },
+  "189": {
+    "modifiers": {
+      "Damage": 0.3,
+      "Tears": 0.2,
+      "Speed": 0.2,
+      "Range": 2.5
+    },
+    "note": "Repentance Range is +2.5 tiles. Health, full healing and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/SMB_Super_Fan",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "192": {
+    "name": "Telepathy For Dummies",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Telepathy For Dummies active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Range": 3
+      }
+    },
+    "note": "Enable for the current room. Homing is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Telepathy_For_Dummies",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "193": {
+    "modifiers": {
+      "Damage": 0.3
+    },
+    "note": "Health and healing are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Meat",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "194": {
+    "modifiers": {
+      "Shot Speed": 0.16
+    },
+    "note": "Random card generation and Planetarium chance are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "196": {
+    "modifiers": {
+      "Tears": 0.4
+    },
+    "note": "Soul Heart pickups and health changes are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-19",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Squeezy",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki text."
+    }
+  },
+  "197": {
+    "modifiers": {
+      "Damage": 0.5,
+      "Range": 1.5
+    },
+    "note": "Repentance Range is +1.5 tiles; older falling-speed effects are not applied. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Jesus_Juice",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "201": {
+    "modifiers": {
+      "Damage": 0.3
+    },
+    "note": "Concussive tears and Notched Axe interactions are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Iron_Bar",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "206": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "fireRateAdd": 0.5,
+    "note": "The rotating head, contact damage, and shot blocking are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Guillotine",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "208": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Champion spawn rates are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "214": {
+    "modifiers": {
+      "Range": 1.5
+    },
+    "note": "Uses the Repentance Range bonus. Creep after taking damage is outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Anemic",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "216": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Black Hearts are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Item_Tags_offensive",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "222": {
+    "modifiers": {},
+    "fireRateAdd": 1,
+    "note": "Hovering tears and attack-specific interactions are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Fire_rate",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "224": {
+    "modifiers": {},
+    "fireRateAdd": 0.5,
+    "rangeMultiplier": 0.8,
+    "note": "Tear splitting, tear size, and secondary hit damage are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Cricket%27s_Body",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "228": {
+    "modifiers": {},
+    "fireRateAdd": 0.5,
+    "note": "Fear effects are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Fire_rate",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "229": {
+    "name": "Monstro's Lung",
+    "modifiers": {},
+    "weapon": "lung",
+    "note": "Models supported firing-rate priorities. Barrage size, charge release and individual projectile hits are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Monstro%27s_Lung",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "230": {
+    "modifiers": {
+      "Damage": 1.5,
+      "Speed": 0.2
+    },
+    "note": "Heart conversion, fear tears and Leviathan progress are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Abaddon",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "232": {
+    "modifiers": {
+      "Speed": 0.3
+    },
+    "note": "Room slowdown, including its effect on projectile movement, is outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Stop_Watch",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "233": {
+    "modifiers": {
+      "Range": 6.5
+    },
+    "note": "Range is the stat bonus. Orbiting and spectral shots are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Tiny_Planet",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "237": {
+    "modifiers": {
+      "Damage": 1.5,
+      "Tears": -0.3
+    },
+    "note": "Includes the Tears penalty. Piercing, scythes and tear size are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Death%27s_Touch",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "245": {
+    "modifiers": {},
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 0.8,
+        "add": 0
+      }
+    ],
+    "note": "Damage is shown per projectile. The extra projectile and multishot synergies are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Glasses",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "253": {
+    "modifiers": {
+      "Luck": 1
+    },
+    "note": "Health and healing are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "255": {
+    "modifiers": {
+      "Tears": 0.5,
+      "Shot Speed": 0.2
+    },
+    "note": "Internal Tears bonus uses the regular Tears cap before character fire-rate modifiers. Shot Speed included; attack-specific DPS is not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Item",
+      "method": "Imported description cross-checked against indexed wiki Items table, Screw row; direct item fetch returned HTTP 403."
+    }
+  },
+  "259": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Fear tears and their Luck scaling are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dark_Matter",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "298": {
+    "name": "Unicorn Stump",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Unicorn Stump active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Speed": 0.28
+      },
+      "blocksShooting": true
+    },
+    "note": "Disable when the six-second effect ends. Invulnerability and contact damage are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Unicorn_Stump",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "299": {
+    "name": "Taurus",
+    "modifiers": {
+      "Speed": -0.3
+    },
+    "conditional": {
+      "control": {
+        "label": "Current Taurus Speed bonus",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 2,
+        "step": 0.01
+      },
+      "extraControls": [
+        {
+          "label": "Taurus invulnerability active",
+          "type": "toggle",
+          "default": false,
+          "field": "rage"
+        }
+      ],
+      "modifiers": {
+        "Speed": 1
+      },
+      "model": "taurus"
+    },
+    "note": "Enter the current Speed bonus and set invulnerability while active. Reset on entering a new room. Shooting is unavailable while invulnerable; contact damage and timers are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Taurus",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "300": {
+    "modifiers": {
+      "Speed": 0.25
+    },
+    "note": "High-speed contact damage and contact protection are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Treasure_Pool",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "306": {
+    "modifiers": {
+      "Speed": 0.2
+    },
+    "note": "Piercing is outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Sagittarius",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "307": {
+    "modifiers": {
+      "Damage": 0.5,
+      "Speed": 0.1,
+      "Range": 0.75
+    },
+    "fireRateAdd": 0.5,
+    "note": "Health and spawned pickups are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Capricorn",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "309": {
+    "modifiers": {},
+    "fireRateAdd": 0.5,
+    "note": "Tear size and increased knockback are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Fire_rate",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "310": {
+    "modifiers": {
+      "Shot Speed": -0.5
+    },
+    "fireRateMultiplier": 0.66,
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 2,
+        "add": 0
+      }
+    ],
+    "note": "Models Repentance Damage, fire-rate and Shot Speed changes. Special attack interactions are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c310",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "314": {
+    "modifiers": {
+      "Speed": -0.4
+    },
+    "note": "Health and rock destruction are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Thunder_Thighs",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "328": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Room damage and route access are outside the stat estimate. Remove this item if it is consumed.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Negative",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "330": {
+    "modifiers": {},
+    "fireRateMultiplier": 5.5,
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 0.2,
+        "add": 0
+      }
+    ],
+    "note": "Almond Milk overrides its Damage and fire-rate effects. Tear size, knockback and attack behavior are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Soy_Milk",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "331": {
+    "modifiers": {
+      "Damage": 0.5,
+      "Tears": -0.3,
+      "Shot Speed": -0.3
+    },
+    "note": "Homing and aura damage are outside the stat model. Uses Repentance values.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Godhead",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "336": {
+    "modifiers": {
+      "Range": -1.5,
+      "Shot Speed": -0.4
+    },
+    "note": "Piercing, spectral shots, tear size, and attack-specific overrides are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dead_Onion",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "339": {
+    "modifiers": {
+      "Range": 2.5,
+      "Shot Speed": 0.16
+    },
+    "note": "Repentance Range is +2.5 tiles. Black Heart health and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "340": {
+    "modifiers": {
+      "Speed": 0.3
+    },
+    "note": "Size reduction and the random pill pickup or its effects are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-21",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Caffeine_Pill",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki Effects section."
+    }
+  },
+  "341": {
+    "modifiers": {
+      "Tears": 0.7,
+      "Shot Speed": 0.16
+    },
+    "note": "Internal Tears and Shot Speed included. Internal Tears is converted to attacks per second and uses the regular Tears cap; attack-specific DPS is not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Torn_Photo",
+      "method": "Imported description cross-checked against indexed wiki Effects; direct item fetch returned HTTP 403."
+    }
+  },
+  "342": {
+    "modifiers": {
+      "Tears": 0.7,
+      "Shot Speed": -0.16
+    },
+    "note": "Shot Speed penalty included. Health, healing and Fun Guy transformation are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_Pool",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "343": {
+    "modifiers": {
+      "Luck": 1
+    },
+    "note": "The Soul Heart and two Key pickups are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-21",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Luck",
+      "method": "Supplied description cross-checked against indexed wiki Luck table, Latch Key row. Direct item-page fetch returned HTTP 403."
+    }
+  },
+  "345": {
+    "modifiers": {
+      "Damage": 1,
+      "Range": 2.5
+    },
+    "note": "Repentance: +1 regular damage modifier and +2.5 Range in tiles. Older range and falling-speed effects do not apply. Spun transformation progress and bonuses are not simulated; Range is not actual melee or beam reach.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Synthoil",
+      "method": "Imported mixed-version description cross-checked against indexed wiki Effects with Repentance edition markers; direct fetch returned HTTP 403."
+    }
+  },
+  "355": {
+    "modifiers": {
+      "Range": 2.5,
+      "Luck": 1
+    },
+    "note": "Repentance Range is +2.5 tiles. Soul Heart health, Mom transformation and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "359": {
+    "modifiers": {
+      "Damage": 1.5
+    },
+    "note": "Nail projectiles and their increased knockback are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Eight_Inch_Nails",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "369": {
+    "modifiers": {
+      "Range": 3
+    },
+    "note": "Spectral shots and projectiles wrapping across the room are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Continuum",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "370": {
+    "modifiers": {
+      "Tears": 0.7,
+      "Range": 2.5
+    },
+    "note": "Repentance Range is +2.5 tiles. Random Heart pickups, health and older falling-speed effects are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Crane_Game_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "373": {
+    "name": "Dead Eye",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current Dead Eye damage multiplier",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "step": 0.125
+      },
+      "modifiers": {},
+      "model": "deadEye"
+    },
+    "note": "Enter the current multiplier from 1 to 2. Qualifying hits, miss-based resets, piercing and attack interactions are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dead_Eye",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "381": {
+    "modifiers": {
+      "Tears": 0.7
+    },
+    "note": "The random item granted on the next run is not generated or tracked. Repentance+ next-run reward changes are excluded.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-21",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Eden%27s_Blessing",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki Effects section."
+    }
+  },
+  "394": {
+    "modifiers": {
+      "Tears": 0.7,
+      "Range": 3
+    },
+    "note": "Crosshair targeting and attack-specific interactions are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Marked",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "397": {
+    "modifiers": {
+      "Range": 2.5,
+      "Shot Speed": 0.16
+    },
+    "fireRateAdd": 1,
+    "note": "Beam-guided projectiles and attack-specific overrides are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Tractor_Beam",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "399": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Charged ring damage and Leviathan progress are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "407": {
+    "name": "Purity",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Purity aura",
+        "type": "select",
+        "default": 0,
+        "min": 0,
+        "max": 4,
+        "step": 1,
+        "options": [
+          {
+            "value": 0,
+            "label": "Inactive"
+          },
+          {
+            "value": 1,
+            "label": "Red · Damage"
+          },
+          {
+            "value": 2,
+            "label": "Blue · Fire rate"
+          },
+          {
+            "value": 3,
+            "label": "Yellow · Speed"
+          },
+          {
+            "value": 4,
+            "label": "Orange · Range"
+          }
+        ]
+      },
+      "modifiers": {},
+      "model": "purity"
+    },
+    "note": "Choose the visible aura. Set inactive after taking damage, then update when the next room grants a new aura.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Purity",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "411": {
+    "name": "Lusty Blood",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Lusty Blood qualifying kills this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 10,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 0.5
+      },
+      "afterDamageScale": true
+    },
+    "note": "Reset qualifying kills on leaving the room. Caps at ten kills. Enemy eligibility is manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Lusty_Blood",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "415": {
+    "name": "Crown Of Light",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Crown of Light glowing blue",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Shot Speed": -0.3
+      },
+      "damageStages": [
+        {
+          "order": 8,
+          "multiply": 2,
+          "add": 0
+        }
+      ]
+    },
+    "note": "Enable while the crown is glowing blue. Health conditions, taking damage and room changes are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Crown_Of_Light",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "417": {
+    "name": "Succubus",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Standing in Succubus aura",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {},
+      "damageStages": [
+        {
+          "order": 20,
+          "multiply": 1.5,
+          "add": 0
+        }
+      ]
+    },
+    "note": "Enable inside one Succubus aura. Familiar contact damage, multiple overlapping Succubi and sacrifice persistence are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Succubus",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "436": {
+    "name": "Milk!",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Milk! spilled this room",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {},
+      "fireRateAdd": 1
+    },
+    "note": "Repentance grants the bonus after taking damage, for the current room. Disable when leaving the room.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Milk%21",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "438": {
+    "modifiers": {
+      "Tears": 0.75
+    },
+    "note": "Soul Heart health, size, hitbox and voice changes are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Binky",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "439": {
+    "modifiers": {
+      "Luck": 1
+    },
+    "note": "Applies Luck while this item is tracked as held. Remove it when replaced. Trinkets and item activation are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Mom%27s_Box",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "442": {
+    "name": "Dark Prince's Crown",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Dark Prince’s Crown glowing red",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Range": 1.5,
+        "Shot Speed": 0.2
+      },
+      "fireRateAdd": 2
+    },
+    "note": "Enable at exactly one full red, bone or coin heart when the crown is red. Health and room changes are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dark_Prince%27s_Crown",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "443": {
+    "modifiers": {
+      "Tears": 0.3
+    },
+    "note": "Razor blade damage and proc chance are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Active_item",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "445": {
+    "modifiers": {
+      "Damage": 0.3,
+      "Speed": 0.1
+    },
+    "note": "Secret room and crawl space cues are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dog_Tooth",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "453": {
+    "modifiers": {
+      "Range": 1.5
+    },
+    "note": "Bone shards and their damage are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Compound_Fracture",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "455": {
+    "modifiers": {
+      "Range": 2.5
+    },
+    "note": "Repentance Range is +2.5 tiles. The dropped Lucky Penny is not collected automatically and gives no modeled Luck bonus. Older falling-speed effects are not applied. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "462": {
+    "modifiers": {
+      "Range": 1.5
+    },
+    "note": "Piercing, homing, and conditional damage after piercing an enemy are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Eye_of_Belial",
+      "method": "Cross-checked against the indexed item Effects section and Repentance edition markers."
+    }
+  },
+  "463": {
+    "modifiers": {
+      "Damage": 0.3
+    },
+    "note": "Acid tear chance, obstacle destruction and opening doors are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Sulfuric_Acid",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "465": {
+    "modifiers": {
+      "Tears": 0.35
+    },
+    "note": "Directional aiming is outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Active_item?usedlc=repentance-plus",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "492": {
+    "modifiers": {
+      "Luck": 1
+    },
+    "note": "Fairy hints are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Binding_of_Isaac%3A_Afterbirth_%E2%80%A0/Additions",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "493": {
+    "name": "Adrenaline",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Fully empty heart containers",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 18,
+        "step": 1
+      },
+      "modifiers": {},
+      "model": "adrenaline"
+    },
+    "note": "Count only fully empty containers. Applies the Repentance flat Damage formula. Health changes and transformation are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Adrenaline",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "497": {
+    "name": "Camo Undies",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Camo Undies camouflage active",
+        "type": "toggle",
+        "default": false,
+        "hiddenForCharacters": [
+          "tainted-14"
+        ]
+      },
+      "extraControls": [
+        {
+          "label": "Current Camo Undies Damage bonus",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 10.5,
+          "step": 0.01,
+          "field": "damage",
+          "hiddenForCharacters": [
+            "tainted-14"
+          ]
+        },
+        {
+          "label": "Current Camo Undies fire-rate bonus",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 7.5,
+          "step": 0.01,
+          "field": "fireRate",
+          "hiddenForCharacters": [
+            "tainted-14"
+          ]
+        }
+      ],
+      "modifiers": {},
+      "model": "camo"
+    },
+    "note": "Set camouflage while hidden. After firing, enter the current fading bonuses, up to +10.5 regular Damage and +7.5 fire rate. Confusion, the initial area hit and automatic decay are omitted. Has no modeled stat effect for Tainted Forgotten. Its camouflage reduces the extra Speed from Dark Arts to +0.5.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c497",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "513": {
+    "modifiers": {},
+    "damageStages": [
+      {
+        "order": 7,
+        "multiply": 1,
+        "add": 0.1
+      }
+    ],
+    "note": "Soul Heart, charm, fear and Rainbow Poop spawns are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Bozo",
+      "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
+    }
+  },
+  "531": {
+    "name": "Haemolacria",
+    "modifiers": {
+      "Damage": 1
+    },
+    "weapon": "haemolacria",
+    "rangeMultiplier": 0.8,
+    "rangeGroup": "lobbed",
+    "damageStages": [
+      {
+        "order": 17,
+        "multiply": 1.5,
+        "add": 0
+      }
+    ],
+    "note": "Models the Repentance Damage bonus, Range multiplier and firing-delay calculation. Some weapon combinations have unmodeled firing rate. Burst projectile damage and arc geometry are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Haemolacria",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "543": {
+    "name": "Hallowed Ground",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Standing in Hallowed Ground aura",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {},
+      "fireRateMultiplier": 2.5,
+      "damageStages": [
+        {
+          "order": 12,
+          "multiply": 1.2,
+          "add": 0,
+          "group": "holy-aura"
+        }
+      ],
+      "fireRateGroup": "holy-aura"
+    },
+    "note": "Enable while standing in the white-poop aura. Homing, damage blocking and familiar behavior are omitted. Its fire-rate multiplier does not stack with Star of Bethlehem.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://github.com/wofsauge/External-Item-Descriptions/blob/master/descriptions/rep/en_us.lua",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "547": {
+    "modifiers": {
+      "Tears": 0.7
+    },
+    "note": "Bone Heart health and the spawned Mysterious Paper trinket are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "555": {
+    "name": "Golden Razor",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Golden Razor uses this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 1.2
+      },
+      "afterDamageScale": true
+    },
+    "note": "Reset uses on leaving the room. Coin spending and pickup coins are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Golden_Razor",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "560": {
+    "name": "It Hurts",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "It Hurts hits this room",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 1
+      },
+      "modifiers": {},
+      "model": "itHurts"
+    },
+    "note": "Reset hits on entering a new room. First hit grants +1.2 fire rate, subsequent hits +0.4. The ring of tears is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/It_Hurts",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "561": {
+    "modifiers": {},
+    "fireRateMultiplier": 4,
+    "damageStages": [
+      {
+        "order": 20,
+        "multiply": 0.3,
+        "add": 0
+      }
+    ],
+    "note": "Overrides Soy Milk. Random tear movement, tear size and special attack behavior are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Almond_Milk",
+      "method": "Indexed item Effects section and edition-marked stat tables."
+    }
+  },
+  "564": {
+    "modifiers": {
+      "Tears": 0.5,
+      "Shot Speed": 0.2
+    },
+    "note": "The Tears modifier is subject to the standard Tears cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Bar_of_Soap",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "567": {
+    "name": "Paschal Candle",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Paschal Candle flame stacks",
+        "type": "number",
+        "default": 1,
+        "min": 0,
+        "max": 5,
+        "step": 1
+      },
+      "modifiers": {},
+      "fireRateAdd": 0.4
+    },
+    "note": "Starts at one stack. Add a stack after qualifying room clears, up to five. Set to zero after non-self damage.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Paschal_Candle",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "571": {
+    "modifiers": {
+      "Speed": 0.3
+    },
+    "note": "Soul Hearts and hazard protection are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Active_item?usedlc=repentance-plus",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "572": {
+    "modifiers": {
+      "Damage": 1,
+      "Range": 2,
+      "Shot Speed": -0.16
+    },
+    "note": "Projectile steering and weapon interactions are outside the estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Binding_of_Isaac%3A_Repentance/Additions",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "573": {
+    "name": "Immaculate Heart",
+    "modifiers": {},
+    "damageStages": [
+      {
+        "order": 12,
+        "multiply": 1.2,
+        "add": 0,
+        "group": "holy-aura"
+      }
+    ],
+    "note": "Shares its Damage multiplier with Hallowed Ground and the first stage of Star of Bethlehem. Health, healing and extra orbiting tears are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Immaculate_Heart",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "582": {
+    "name": "Wavy Cap",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current Wavy Cap effect stacks",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 999,
+        "step": 0.5
+      },
+      "modifiers": {
+        "Speed": -0.03
+      },
+      "fireRateAdd": 0.75
+    },
+    "note": "Enter the current effective stack count, accounting for room changes and decay. Timers, screen distortion and recharge are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Wavy_Cap",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "588": {
+    "name": "Sol",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Sol floor bonus active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Damage": 3,
+        "Luck": 1
+      }
+    },
+    "note": "Enable when Sol grants its floor bonus, then update on the next floor. Healing, map reveal, item recharge, curse removal and repeated-trigger bugs are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Sol",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "590": {
+    "modifiers": {
+      "Speed": 0.4
+    },
+    "note": "Door-opening behavior and its special-room exceptions are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-21",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Mercurius",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki Effects section. Direct fetch returned HTTP 403."
+    }
+  },
+  "592": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "The Damage estimate represents the stat bonus. Random rock damage, knockback and obstacle destruction are outside the stat model.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-16",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Terra",
+      "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "594": {
+    "name": "Jupiter",
+    "modifiers": {
+      "Speed": -0.3
+    },
+    "conditional": {
+      "control": {
+        "label": "Current Jupiter stored Speed bonus",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 0.5,
+        "step": 0.01,
+        "hiddenForCharacters": [
+          "tainted-14"
+        ]
+      },
+      "modifiers": {
+        "Speed": 1
+      },
+      "model": "jupiter"
+    },
+    "note": "Enter the currently stored bonus, from 0 to 0.5, as it charges and decays. The permanent -0.3 Speed is also included. Health, poison gas and timers are omitted. Tainted Forgotten instead receives a permanent +0.2 Speed.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Jupiter",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "598": {
+    "modifiers": {
+      "Tears": 0.7
+    },
+    "note": "Size and collision changes are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Active_item?usedlc=repentance-plus",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "600": {
+    "name": "Eye Drops",
+    "modifiers": {},
+    "baseFireRateMultiplier": 1.2,
+    "note": "Models the displayed fire-rate increase applied to Tears-derived rate before direct additions. Uneven eye timing and projectile-count behavior are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Eye_Drops",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "601": {
+    "modifiers": {
+      "Tears": 0.7
+    },
+    "note": "Eternal Hearts and deal chances are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Act_of_Contrition",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "621": {
+    "name": "Red Stew",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current Red Stew regular Damage bonus",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 0.01,
+        "pickupDefault": 21.6
+      },
+      "modifiers": {
+        "Damage": 1
+      }
+    },
+    "note": "New pickups initialize at +21.6 regular Damage. Older saves start at zero until you enter the current bonus. Update the remaining bonus as it decays or grows from kills. Healing, kill detection and automatic decay are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Red_Stew",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "632": {
+    "modifiers": {
+      "Luck": 2
+    },
+    "note": "Status immunities are not simulated. Repentance+ protection additions are excluded.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-10-19",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Evil_Charm",
+      "method": "Supplied description cross-checked against edition-marked indexed wiki text."
+    }
+  },
+  "633": {
+    "name": "Dogma",
+    "modifiers": {
+      "Damage": 2
+    },
+    "speedFloor": 1.1,
+    "note": "Models the Damage bonus and Speed floor. Tainted Lazarus receives this tracked item in both forms. Flight, healing and the one-time shield are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dogma_%28Item%29",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "651": {
+    "name": "Star of Bethlehem",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Standing in Star of Bethlehem aura",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {},
+      "fireRateMultiplier": 2.5,
+      "damageStages": [
+        {
+          "order": 12,
+          "multiply": 1.2,
+          "add": 0,
+          "group": "holy-aura"
+        },
+        {
+          "order": 20,
+          "multiply": 1.5,
+          "add": 0
+        }
+      ],
+      "fireRateGroup": "holy-aura"
+    },
+    "note": "Uses the Repentance split Damage multiplier and fire-rate multiplier. Shares its first Damage multiplier with Hallowed Ground and Immaculate Heart. Homing, damage blocking and movement are omitted. Its fire-rate multiplier does not stack with Hallowed Ground.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Star_of_Bethlehem",
+      "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "655": {
+    "name": "Spin to Win",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Spin to Win active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Speed": 0.5
+      }
+    },
+    "note": "Enable while using the item. Orbital damage, rotation and movement above the displayed Speed cap are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Spin_to_Win",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "659": {
+    "modifiers": {
+      "Range": 2.5
+    },
+    "note": "Range in tiles included; tear size and attack-specific reach/DPS are not simulated. Regular Damage modifiers use the square-root formula; internal Tears uses the regular cap.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-02",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Range",
+      "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "694": {
+    "name": "Heartbreak",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current broken hearts",
+        "type": "number",
+        "default": 3,
+        "min": 0,
+        "max": 17,
+        "step": 1,
+        "defaultByCharacter": {
+          "12": 1,
+          "tainted-12": 1
+        }
+      },
+      "modifiers": {
+        "Damage": 0.25
+      }
+    },
+    "note": "Starts at three broken hearts, or one for either Keeper. Enter your actual total. Survival, health loss and extra lives are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Heartbreak",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "695": {
+    "name": "Bloody Gust",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Rage hits this floor",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 6,
+        "step": 1,
+        "stateId": "rage"
+      },
+      "modifiers": {},
+      "model": "bloodyGust"
+    },
+    "note": "Reset Rage hits on a new floor. Shares this counter with Bloody Lust. Speed and fire-rate gains use the first six hits.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Bloody_Gust",
+      "method": "Indexed item Effects sections and edition-marked stat tables."
+    }
+  },
+  "704": {
+    "name": "Berserk!",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Berserk item effect active",
+        "type": "toggle",
+        "default": false,
+        "hiddenForCharacters": [
+          "tainted-6"
+        ]
+      },
+      "extraControls": [
+        {
+          "label": "Kills during current Berserk effect",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 999,
+          "step": 1,
+          "field": "kills",
+          "hiddenForCharacters": [
+            "tainted-6"
+          ]
+        }
+      ],
+      "modifiers": {},
+      "model": "berserk"
+    },
+    "note": "Enable during the effect and enter kills since activation. Models flat Damage and Speed gains. Melee cadence, contact damage, invulnerability and timers are omitted. Tainted Samson uses his character controls.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Berserk%21",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "705": {
+    "name": "Dark Arts",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Dark Arts item dash active",
+        "type": "toggle",
+        "default": false,
+        "hiddenForCharacters": [
+          "tainted-3"
+        ]
+      },
+      "extraControls": [
+        {
+          "label": "Current Dark Arts item Damage bonus",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 0.25,
+          "field": "damage",
+          "hiddenForCharacters": [
+            "tainted-3"
+          ]
+        }
+      ],
+      "modifiers": {},
+      "model": "darkArts"
+    },
+    "note": "Set the dash and enter the current fading regular Damage bonus. Models Speed and Damage only. Dash attack damage, invulnerability and automatic decay are omitted. Tainted Judas uses his character controls.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-18",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Dark_Arts",
+      "method": "Indexed item Effects sections, named interactions and edition-marked stat tables."
+    }
+  },
+  "708": {
+    "modifiers": {
+      "Damage": 1
+    },
+    "note": "Firing eye and weapon interactions are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-04",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Stapler",
+      "method": "Cross-checked against indexed wiki effects and edition markers."
+    }
+  },
+  "730": {
+    "modifiers": {
+      "Damage": 0.75,
+      "Luck": 1
+    }
+  },
+  "732": {
+    "modifiers": {
+      "Damage": 1
+    }
+  }
+}

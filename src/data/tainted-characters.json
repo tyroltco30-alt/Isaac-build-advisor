@@ -1,0 +1,1284 @@
+[
+  {
+    "id": "tainted-0",
+    "originalId": "0",
+    "portraitId": "0",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Isaac",
+    "displayName": "Isaac",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727272727272727,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "Starting health not yet independently verified",
+    "startingPickups": "1 Bomb",
+    "startingItems": [],
+    "specialAbilities": "Carries up to eight passive items by default. Item pedestals cycle between two choices. Inventory-slot rules and permanent pickup effects are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Carries up to eight passive items by default. Item pedestals cycle between two choices. Inventory-slot rules and permanent pickup effects are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Track your held items manually. The eight-passive limit, Birthright expansion and permanent pickup effects are not enforced or simulated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Isaac",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Isaac"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Track your held items manually. The eight-passive limit, Birthright expansion and permanent pickup effects are not enforced or simulated."
+  },
+  {
+    "id": "tainted-1",
+    "originalId": "1",
+    "portraitId": "1",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Magdalene",
+    "displayName": "Magdalene",
+    "startingStats": {
+      "Damage": 2.625,
+      "Tears": 2.727272727272727,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 0.75,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "2 filled and 2 empty Red Heart containers",
+    "startingPickups": "None",
+    "startingItems": [
+      "Yum Heart"
+    ],
+    "specialAbilities": "Yum Heart occupies the pocket slot. Health above her protected portion leaks over time; contact attacks and healing change how she survives. Health drain and hug damage are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Yum Heart occupies the pocket slot. Health above her protected portion leaks over time; contact attacks and healing change how she survives. Health drain and hug damage are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Health leakage, contact attacks and healing are not simulated. Totals describe supported item stats only."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Magdalene",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Magdalene"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Health leakage, contact attacks and healing are not simulated. Totals describe supported item stats only."
+  },
+  {
+    "id": "tainted-2",
+    "originalId": "2",
+    "portraitId": "2",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Cain",
+    "displayName": "Cain",
+    "startingStats": {
+      "Damage": 4.2,
+      "Tears": 2.727272727272727,
+      "Range": 4.5,
+      "Speed": 1.3,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.2,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "2 Red Heart containers",
+    "startingPickups": "1 Key",
+    "startingItems": [
+      "Bag of Crafting"
+    ],
+    "specialAbilities": "Bag of Crafting occupies the pocket slot. Most pedestal items break into pickups; items are crafted from collected ingredients. Recipe generation and crafting are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently.",
+      "Uses the Repentance v1.7.9b starting-stat revision: 4.2 Damage and 4.5 Range. Tainted Cain does not start with Lucky Foot, so Luck is 0."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Bag of Crafting occupies the pocket slot. Most pedestal items break into pickups; items are crafted from collected ingredients. Recipe generation and crafting are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Add items after crafting them in game. Crafting ingredients, seeded recipes and pedestal conversion are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Cain",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Cain"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      },
+      {
+        "title": "Repentance v1.7.9b Cain revision",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/V1.7.9b"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Add items after crafting them in game. Crafting ingredients, seeded recipes and pedestal conversion are not calculated."
+  },
+  {
+    "id": "tainted-3",
+    "originalId": "3",
+    "portraitId": "3",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Judas",
+    "displayName": "Judas",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727272727272727,
+      "Range": 4.5,
+      "Speed": 1.23,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "2 Black Hearts",
+    "startingPickups": "3 Coins",
+    "startingItems": [
+      "Dark Arts"
+    ],
+    "specialAbilities": "Dark Arts occupies the pocket slot and grants temporary invulnerability and attack bonuses. Cannot gain Red Heart containers. Temporary bonuses can be entered manually; Dark Arts attack damage is not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Dark Arts occupies the pocket slot and grants temporary invulnerability and attack bonuses. Cannot gain Red Heart containers. Dark Arts damage and temporary bonuses are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Dark Arts dash Speed and the entered temporary damage modifier are supported. Timers, decay, invulnerability and attack damage are not automated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Judas",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Judas"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Dark Arts dash Speed and the entered temporary damage modifier are supported. Timers, decay, invulnerability and attack damage are not automated."
+  },
+  {
+    "id": "tainted-4",
+    "originalId": "4",
+    "portraitId": "4",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted ???",
+    "displayName": "???",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.044912678646834,
+      "Range": 6.5,
+      "Speed": 0.9,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": -0.35,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "3 Soul Hearts",
+    "startingPickups": "3 poop charges",
+    "startingItems": [
+      "Hold"
+    ],
+    "specialAbilities": "Hold occupies the pocket slot. Poop charges replace ordinary bombs and can produce special effects. Poop resources, creep bonuses and health changes are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Hold occupies the pocket slot. Poop charges replace ordinary bombs and can produce special effects. Poop resources, creep bonuses and health changes are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Poop charges, creep bonuses and special poop effects are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted ???",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_%3F%3F%3F"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Poop charges, creep bonuses and special poop effects are not calculated."
+  },
+  {
+    "id": "tainted-5",
+    "originalId": "5",
+    "portraitId": "5",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Eve",
+    "displayName": "Eve",
+    "startingStats": {
+      "Damage": 4.2,
+      "Tears": 1.2036216515829206,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.2,
+      "flatDamage": 0,
+      "tearsModifier": -0.5,
+      "fireRateMultiplier": 0.66
+    },
+    "startingHealth": "2 Red Hearts",
+    "startingPickups": "None",
+    "startingItems": [
+      "Sumptorium"
+    ],
+    "specialAbilities": "Sumptorium occupies the pocket slot. Firing converts health into blood-clot familiars; recalling them restores health. Clots and the low-health weapon state are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Sumptorium occupies the pocket slot. Firing converts health into blood-clot familiars; recalling them restores health. Clots and the low-health weapon state are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Clot count is a manual reminder. Clot attacks, health costs and the low-health knife state are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Eve",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Eve"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Clot count is a manual reminder. Clot attacks, health costs and the low-health knife state are not calculated."
+  },
+  {
+    "id": "tainted-6",
+    "originalId": "6",
+    "portraitId": "6",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Samson",
+    "displayName": "Samson",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.499255936487569,
+      "Range": 5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": -0.1,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "3 Red Hearts",
+    "startingPickups": "None",
+    "startingItems": [],
+    "specialAbilities": "Dealing or taking damage charges an innate berserk state with a jawbone attack. This is an innate ability, not a starting Berserk! collectible. Berserk Speed and flat Damage can be toggled manually; rage charge, melee cadence and attack damage are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Dealing or taking damage charges an innate berserk state with a jawbone attack. This is an innate ability, not a starting Berserk! collectible. Rage, temporary bonuses and melee attacks are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Berserk Speed and flat Damage can be toggled manually. Melee cadence remains unmodeled while active; rage charge and timers are not automated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Samson",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Samson"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Berserk Speed and flat Damage can be toggled manually. Melee cadence remains unmodeled while active; rage charge and timers are not automated."
+  },
+  {
+    "id": "tainted-7",
+    "originalId": "7",
+    "portraitId": "7",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Azazel",
+    "displayName": "Azazel",
+    "startingStats": {
+      "Damage": 5.25,
+      "Tears": 0.909090909090909,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.5,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 0.3333333333333333
+    },
+    "startingHealth": "3 Black Hearts",
+    "startingPickups": "0 - The Fool",
+    "startingItems": [],
+    "specialAbilities": "Starts without flight. Fires a thin long-range Brimstone beam and a short-range sneeze that curses enemies. Damage is a stat, not beam DPS; curse effects and charge changes are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Starts without flight. Fires a thin long-range Brimstone beam and a short-range sneeze that curses enemies. Damage is a stat, not beam DPS; curse effects and charge changes are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Damage is the attribute, not beam DPS. Sneeze curses, beam-specific damage and charge changes are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Azazel",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Azazel"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Damage is the attribute, not beam DPS. Sneeze curses, beam-specific damage and charge changes are not calculated."
+  },
+  {
+    "id": "tainted-8",
+    "originalId": "8",
+    "portraitId": "8",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Lazarus",
+    "displayName": "Lazarus",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727272727272727,
+      "Range": 4.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "Living form: 3 Red Hearts; dead form: 2 Soul Hearts",
+    "startingPickups": "None",
+    "startingItems": [
+      "Flip"
+    ],
+    "specialAbilities": "Flip occupies the pocket slot. Living and dead forms have separate inventories and alternate after room clears. Select the active form to manage its own inventory; form changes are manual.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Flip occupies the pocket slot. Living and dead forms have separate inventories and alternate after room clears. Both starting profiles are shown; inventory assignment and form changes are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Each form has its own tracked inventory. Select the active form manually. Flip charges, shared quest effects and Birthright interactions are not simulated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Lazarus",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Lazarus"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Each form has its own tracked inventory. Select the active form manually. Flip charges, shared quest effects and Birthright interactions are not simulated.",
+    "statProfiles": [
+      {
+        "name": "Tainted Lazarus",
+        "stats": {
+          "Damage": 3.5,
+          "Tears": 2.727272727272727,
+          "Range": 4.5,
+          "Speed": 1,
+          "Shot Speed": 1,
+          "Luck": 0
+        },
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1,
+          "flatDamage": 0,
+          "tearsModifier": 0,
+          "fireRateMultiplier": 1
+        },
+        "fireRateMultiplier": 1,
+        "luck": 0,
+        "health": "3 Red Hearts"
+      },
+      {
+        "name": "Dead Tainted Lazarus",
+        "stats": {
+          "Damage": 5.25,
+          "Tears": 2.499255936487569,
+          "Range": 6.5,
+          "Speed": 0.9,
+          "Shot Speed": 1,
+          "Luck": -2
+        },
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1.5,
+          "flatDamage": 0,
+          "tearsModifier": -0.1,
+          "fireRateMultiplier": 1
+        },
+        "luck": -2,
+        "health": "2 Soul Hearts"
+      }
+    ]
+  },
+  {
+    "id": "tainted-9",
+    "originalId": "9",
+    "portraitId": "9",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Eden",
+    "displayName": "Eden",
+    "startingStats": {
+      "Damage": null,
+      "Tears": null,
+      "Range": null,
+      "Speed": null,
+      "Shot Speed": null,
+      "Luck": null
+    },
+    "statMechanics": {
+      "baseDamage": null,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": null,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "Random Red Heart containers and Soul Hearts",
+    "startingPickups": "0–2 Bombs, 0–1 Key, 0–5 Coins; possible trinket, pill or card",
+    "startingItems": [],
+    "specialAbilities": "Starts with random stats and equipment. Non-self damage rerolls stats, items and held resources. No seed or actual starting loadout is generated. Repentance+ reroll changes are excluded.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Starts with random stats and equipment. Non-self damage rerolls stats, items and held resources. No seed or actual starting loadout is generated. Repentance+ reroll changes are excluded."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Ranges estimate random base stats, not your actual rolled loadout. After rerolls, update the inventory manually. No seed or reroll simulation is provided."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Eden",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Eden"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Ranges estimate random base stats, not your actual rolled loadout. After rerolls, update the inventory manually. No seed or reroll simulation is provided.",
+    "statRanges": {
+      "Damage": [
+        2.5,
+        4.5
+      ],
+      "Tears": [
+        1.802813950758468,
+        3.5014339045708747
+      ],
+      "Range": [
+        5,
+        8
+      ],
+      "Speed": [
+        0.85,
+        1.15
+      ],
+      "Shot Speed": [
+        0.75,
+        1.25
+      ],
+      "Luck": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "tainted-10",
+    "originalId": "10",
+    "portraitId": "10",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Lost",
+    "displayName": "The Lost",
+    "startingStats": {
+      "Damage": 4.55,
+      "Tears": 2.727272727272727,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.3,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "No usable health",
+    "startingPickups": "1 Coin; Holy Card",
+    "startingItems": [],
+    "specialAbilities": "Flight and spectral tears. Starts with a Holy Card, not Holy Mantle or Eternal D6. Item availability differs from normal characters. Item exclusions and Holy Card protection are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Flight and spectral tears. Starts with a Holy Card, not Holy Mantle or Eternal D6. Item availability differs from normal characters. Item exclusions and Holy Card protection are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Protection and item-exclusion rules are not simulated. Adding an item does not mean it can naturally spawn for Tainted Lost."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Lost",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Lost"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Protection and item-exclusion rules are not simulated. Adding an item does not mean it can naturally spawn for Tainted Lost."
+  },
+  {
+    "id": "tainted-11",
+    "originalId": "11",
+    "portraitId": "11",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Lilith",
+    "displayName": "Lilith",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727272727272727,
+      "Range": 6.5,
+      "Speed": 0.85,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "1 Red Heart container and 2 Black Hearts",
+    "startingPickups": "None",
+    "startingItems": [],
+    "specialAbilities": "Cannot fire directly. Her innate Gello-like familiar attacks through a launching strike and tears; it is not a starting Gello collectible. Launch damage, aiming and familiar attacks are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Cannot fire directly. Her innate Gello-like familiar attacks through a launching strike and tears; it is not a starting Gello collectible. Launch damage, aiming and familiar attacks are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Totals show attributes used by supported items, not Gello launch damage, familiar targeting or DPS."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Lilith",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Lilith"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Totals show attributes used by supported items, not Gello launch damage, familiar targeting or DPS."
+  },
+  {
+    "id": "tainted-12",
+    "originalId": "12",
+    "portraitId": "12",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Keeper",
+    "displayName": "Keeper",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 0.9933774834437085,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": -2
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": -2.2,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "2 Coin Hearts",
+    "startingPickups": "1 Bomb",
+    "startingItems": [],
+    "specialAbilities": "Innate quadruple shot. Coins heal; most pedestal items cost coins, and enemies drop temporary coins. Health, prices, coin drops and multiple projectiles are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Innate quadruple shot. Coins heal; most pedestal items cost coins, and enemies drop temporary coins. Health, prices, coin drops and multiple projectiles are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Coin health, prices, temporary coin drops and quadruple-shot DPS are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Keeper",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Keeper"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Coin health, prices, temporary coin drops and quadruple-shot DPS are not calculated."
+  },
+  {
+    "id": "tainted-13",
+    "originalId": "13",
+    "portraitId": "13",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Apollyon",
+    "displayName": "Apollyon",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 1.823669169065031,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": -0.5,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "2 Red Heart containers",
+    "startingPickups": "None",
+    "startingItems": [
+      "Abyss"
+    ],
+    "specialAbilities": "Abyss occupies the pocket slot. Starts with one red locust and turns pedestal items into more locusts. Locust attacks and absorption are not simulated. Repentance+ item-quality damage scaling is excluded.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Abyss occupies the pocket slot. Starts with one red locust and turns pedestal items into more locusts. Locust attacks and absorption are not simulated. Repentance+ item-quality damage scaling is excluded."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Locust count is a manual reminder. Absorption and locust damage are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Apollyon",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Apollyon"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Locust count is a manual reminder. Absorption and locust damage are not calculated."
+  },
+  {
+    "id": "tainted-14",
+    "originalId": "14",
+    "portraitId": "14",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Forgotten",
+    "displayName": "The Forgotten",
+    "startingStats": {
+      "Damage": 5.25,
+      "Tears": 1.3636363636363635,
+      "Range": 6.5,
+      "Speed": null,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.5,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 0.5
+    },
+    "startingHealth": "Shared Soul Heart pool; starting quantity not yet independently verified",
+    "startingPickups": "None",
+    "startingItems": [],
+    "specialAbilities": "Tainted Soul carries and throws the immobile, invulnerable skeleton. The Soul takes damage and cannot fire; the skeleton attacks. Separate roles are shown, without simulating throwing or melee damage.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Tainted Soul carries and throws the immobile, invulnerable skeleton. The Soul takes damage and cannot fire; the skeleton attacks. Separate roles are shown, without simulating throwing or melee damage."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Speed upgrades apply to the Soul; attack stats apply to the skeleton. Throwing, contact damage and health are not simulated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Forgotten",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Forgotten"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Speed upgrades apply to the Soul; attack stats apply to the skeleton. Throwing, contact damage and health are not simulated.",
+    "statProfiles": [
+      {
+        "name": "Tainted Forgotten",
+        "stats": {
+          "Damage": 5.25,
+          "Tears": 1.3636363636363635,
+          "Range": 6.5,
+          "Speed": null,
+          "Shot Speed": 1,
+          "Luck": 0
+        },
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1.5,
+          "flatDamage": 0,
+          "tearsModifier": 0,
+          "fireRateMultiplier": 0.5
+        },
+        "fireRateMultiplier": 0.5,
+        "luck": 0,
+        "notApplicableStats": [
+          "Speed"
+        ],
+        "health": "Invulnerable body; movement comes from Tainted Soul"
+      },
+      {
+        "name": "Tainted Soul",
+        "stats": {
+          "Damage": null,
+          "Tears": null,
+          "Range": null,
+          "Speed": 1,
+          "Shot Speed": null,
+          "Luck": 0
+        },
+        "mechanics": {
+          "baseDamage": null,
+          "damageMultiplier": 1,
+          "flatDamage": 0,
+          "tearsModifier": null,
+          "fireRateMultiplier": 1
+        },
+        "notApplicableStats": [
+          "Damage",
+          "Tears",
+          "Range",
+          "Shot Speed"
+        ],
+        "health": "Shared Soul Heart pool; starting quantity not yet independently verified"
+      }
+    ]
+  },
+  {
+    "id": "tainted-15",
+    "originalId": "15",
+    "portraitId": "15",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Bethany",
+    "displayName": "Bethany",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727272727272727,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "3 Soul Hearts",
+    "startingPickups": "6 blood charges",
+    "startingItems": [
+      "Lemegeton"
+    ],
+    "specialAbilities": "Lemegeton occupies the pocket slot. Red Hearts become blood charges. Most stat gains above base are reduced, and item wisps grant temporary effects. Supported stat gains use her reduced scaling. Charges are tracked manually; wisps are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Lemegeton occupies the pocket slot. Red Hearts become blood charges. Most stat gains above base are reduced, and item wisps grant temporary effects. Stat suppression, charges and wisps are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: The 75% scaling of supported stat gains above base is applied (Luck is unaffected). Blood charges are manual; Lemegeton wisps and familiar damage are not calculated."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Bethany",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Bethany"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "The 75% scaling of supported stat gains above base is applied (Luck is unaffected). Blood charges are manual; Lemegeton wisps and familiar damage are not calculated."
+  },
+  {
+    "id": "tainted-16",
+    "originalId": "16",
+    "portraitId": "16",
+    "roster": "tainted",
+    "previewOnly": false,
+    "name": "Tainted Jacob",
+    "displayName": "Jacob",
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.999220057911645,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0.277,
+      "fireRateMultiplier": 1
+    },
+    "startingHealth": "3 Red Heart containers",
+    "startingPickups": "None",
+    "startingItems": [
+      "Anima Sola"
+    ],
+    "specialAbilities": "Anima Sola occupies the pocket slot. Dark Esau pursues Jacob; touching him causes a vulnerable Lost-like form until the next floor. Dark Esau and form changes are not simulated.",
+    "conditionalEquipment": [],
+    "equipmentNote": "Starting equipment is included once. Pocket abilities, health and special attacks have limited support; use the manual controls and coverage notes for this character.",
+    "statNotes": [
+      "Starting snapshot only, before temporary effects. Damage is the attribute, not DPS. Tears is a calculated firing rate; unusual attacks can behave differently."
+    ],
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Anima Sola occupies the pocket slot. Dark Esau pursues Jacob; touching him causes a vulnerable Lost-like form until the next floor. Dark Esau and form changes are not simulated."
+      },
+      {
+        "paragraph": 2,
+        "text": "Current support: Dark Esau and the Lost-like state are not simulated. Totals use the living starting form plus supported item effects."
+      }
+    ],
+    "wikiSources": [
+      {
+        "title": "Tainted Jacob",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Jacob"
+      },
+      {
+        "title": "Character overview",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Characters"
+      },
+      {
+        "title": "Fire-rate formula",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears"
+      },
+      {
+        "title": "Damage modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+)",
+      "checked": "2026-10-30",
+      "method": "Indexed wiki.gg infobox and edition-marked text. Numerical starting attributes transcribed; fire rate derived locally. Exact health not independently verified is explicitly labeled."
+    },
+    "trackingNote": "Dark Esau and the Lost-like state are not simulated. Totals use the living starting form plus supported item effects."
+  }
+]

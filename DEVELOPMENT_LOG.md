@@ -1,0 +1,129 @@
+# AI-assisted development log
+
+## October 19, 2026 — Milestone 1
+
+### Authorized scope
+
+User approved a separate showcase copy, verification and implementation of Steven, Squeezy, Speed Ball, Tooth Picks and Evil Charm, reusable calculation rules, tests and documentation. Target audience remains intermediate Repentance players tracking a run. No recommendation system or character redesign was requested for this milestone.
+
+### Completed changes
+
+- Copied the existing React/Vite app into `Showcase Project/isaac-build-advisor`. Excluded Lab 4 submissions, old production output, and internal work folders. Reused installed dependencies locally; no packages or services were added.
+- Preserved the original sandbox and submission artifacts.
+- Added a curated effects registry containing the original 11 and five newly sourced items (16 total).
+- Replaced item-specific multiplier branches with ordered reusable damage operations while preserving their established behavior.
+- Applied stable effect ordering to guarantee consistent arithmetic across pickup permutations.
+- Renamed the showcase UI and gave it a separate browser storage key. Added explicit secondary-effect limitations for the five new items.
+- Recorded sources and version exclusions in `MECHANICS.md` and the new registry entries.
+
+### Corrections and unsuccessful approaches
+
+1. AI initially entered incorrect expected Tears fixtures: 3.1624 for Squeezy, 3.5481 for Tooth Picks and 4.1593 for the two combined. Tests failed. Separate evaluation of the documented fractional-delay formula gave 3.1241203009513536, 3.445173216943037 and 3.9231452502290494. Corrected the test fixtures, leaving the formula unchanged. This was an AI-generated test-data error, not a user correction or an observed game discrepancy.
+2. Strict permutation testing exposed a roughly 1e-15 floating-point difference caused by different addition orders. Rather than weaken the deterministic-output assertion, sorted effects by stable item ID before summing. Rotation, reversal and duplicate tests now pass.
+3. Sandboxed Vite build and development startup failed with filesystem EPERM errors. Both succeeded when run with the required approved permissions; no application workaround or dependency change was needed.
+
+### Validation
+
+- Original 12 regression tests retained and passing (support-count expectation updated from 11 to 16).
+- Seven additional tests pass: source/value metadata; individual totals; combined effects and removal; character and item multipliers; permutations/duplicates/input immutability; caps and a penalty after exceeding the Tears cap; and explicit coverage omissions.
+- Total: **19 tests passed, 0 failed**.
+- Production build: passed using Vite 7.3.7.
+- Browser results are recorded below after manual verification.
+
+### Responsibility and deliberately deferred work
+
+Numerical support is labeled as stat coverage, with omitted secondary effects stated. Repentance+ Evil Charm changes were explicitly excluded. Health, transformation tracking, triggered effects, new character simulation, synergy detection, recommendations and public deployment remain deferred. This build is a local functioning artifact; it has not been published.
+
+### Presentation evidence still needed
+
+The user chose incremental reuse and accuracy-first scope. Do not characterize the AI's fixture correction as the user's own factual correction. A specific user-led mechanics correction, additional meaningful development milestones, public access and an outside review still need to be documented when they actually occur. Historical Sacred Heart evidence remains in the original Lab 4 materials.
+
+### Browser acceptance results
+Passed on the showcase development preview: search and add each of the five items; add button disabled for existing items; all-five totals Damage 5.19, Tears 3.92, Range 6.50, Speed 1.30, Shot Speed 1.36 and Luck 2.00; refresh restores all five; removing Squeezy reduces Tears to 3.45; reset restores Isaac's baseline; supported filter lists 16 items. Coverage notes were visible. Narrow-screen and keyboard-only tests were not repeated. Evidence: milestone-1-browser.png.
+
+## October 21, 2026 — Second additive batch
+
+User asked to continue. Implemented Rosary, Eden's Blessing, Caffeine Pill, Mercurius and Latch Key through registry data only, bringing stat coverage from 16 to 21. All retain explicit omitted-effect notes and dated Repentance sources. No calculator functions or dependencies were added. The UI support count now derives from supported catalog entries rather than a hard-coded number.
+
+Verification: supplied descriptions matched indexed wiki.gg data. Rosary's +0.5 Tears is edition-marked as a Repentance addition. Direct page access returned 403 for some pages; indexed Effects sections and the wiki Luck table were used transparently. Next-run rewards, health, pills, size, door behavior and transformation progress remain deferred.
+
+Validation: **24 tests passed, 0 failed** (19 previous plus 5 new grouped tests). Production build passed. The sandbox again blocked Vite file resolution; the approved build outside the sandbox succeeded. One initial mixed-item Tears fixture was incorrect (3.559168338855575); separate evaluation of T=0.5+0.7-0.4 using the documented equation yielded 3.5585981788251186. Corrected the fixture rather than changing working calculation code. This remains an AI correction, not a claimed user-led mechanics correction.
+
+Browser: added each new item to an existing Isaac/Pentagram/Small Rock build. Duplicate Add buttons disabled correctly. Combined totals were Damage 6.45, Tears 4.33, Range 6.50, Speed 1.50, Shot Speed 1.00 and Luck 1.00. Refresh retained all seven items. Model notes displayed the derived count of 21. Screenshot: `batch-2-browser.png`. Removing the five additions returned to two items and the earlier totals (6.45 Damage, 2.92 Tears, 0.80 Speed, 0 Luck). The removal batch completed but its automation call timed out before returning output; a fresh browser read confirmed the final state. The user clarified that the current test build does not need to be restored or preserved for future checks.
+
+Remaining: character-state expansion, multiplier groups, direct fire-rate effects, broader manual accessibility/responsive tests, in-game validation, outside review, recommendations and public deployment. Original Lab 4 app and submission were not modified.
+
+## October 21, 2026 — Character selection redesign
+
+User requested a cleaner character selection while retaining current information. Explicitly deferred tainted characters and their in-page roster flip until the next iteration.
+
+Replaced the repeated generic-symbol grid with a parchment roster and original local SVG line portraits, a clear selected state, character profile sheet, and prominent Enter the basement action. These are simplified original illustrations, not official game sprites. Kept health, equipment, unlock conditions, special abilities, source links, notes, Eden ranges and both profiles for paired characters. Moved internal calculation detail behind disclosures without changing the numerical engine. Scoped visual styles to the selector so the run tracker retains its established layout. Added small-screen grid/stacking rules, visible keyboard focus and reduced-motion support. No external assets, dependencies or services added.
+
+The selector is now `src/CharacterSelection.jsx`, taking roster and selected character props. This prepares a component boundary for a future normal/tainted roster switch; no tainted data, nonfunctional toggle or invented character information was added.
+
+Validation: all 24 calculation/data tests pass. Browser checks confirmed selected state and profile updates for Cain, Eden, Forgotten/Soul, and Jacob/Esau; both paired profiles remain visible, Eden remains random, and entering a Cain run includes Lucky Foot once. Character change returns to the selector. Source information remains accessible through disclosures. Production build passed (sandbox file-resolution restriction required the existing approved build permission). Dedicated mobile-device and screen-reader testing remains outstanding; responsive rules and semantic controls are implemented, not claimed as fully validated. Screenshot: `character-selection-preview.png`.
+
+
+User-led visual corrections: requested that The Forgotten look like a skeleton and ??? be blue. Replaced Forgotten's generic body with a skull, eye sockets, teeth, rib cage and bone limbs; gave ??? a blue head and body. Both roster cards and large portraits share these corrections. This is a concrete example of the user correcting AI-generated visual work using game knowledge.
+
+## October 30, 2026 — Tainted roster flip
+
+Continued the user's requested next step: switch to tainted characters without leaving the page. Added an in-place page-turn transition, reverse control, matching counterpart selection, 17 local tainted reference profiles and portrait variants. Retained blue ??? and the skeletal Forgotten. Tainted Jacob is drawn alone, and tainted Azazel has clipped wings rather than flight wings. Reduced-motion preferences disable the transition.
+
+Factual verification used indexed wiki.gg starting stats and edition-marked notes; sources are recorded in TAINTED_CHARACTERS.md and the data. Tainted Cain follows the documented v1.7.9b damage/range change but has 0 Luck. Pocket items are documented separately from innate attacks; Gello-like Lilith attacks and Samson's rage were not invented as starting collectibles. Eden remains random; Lazarus has two profiles; Forgotten and Soul have separate applicable attributes. Two exact starting-health fields remain labeled unverified rather than guessed.
+
+Responsibility/scope decision: this iteration adds the roster and starting-profile browser, not tainted build simulation. The UI says tracking/calculations are coming later and does not offer a start-run button for these reference profiles. A calculator guard prevents accidental application of standard rules, especially for Bethany's stat suppression, form-dependent inventories and rerolls. Original runs and saves retain their format and calculation support.
+
+Validation: 29 automated tests passed (24 existing plus five new grouped checks); production build passed. Browser verified in-place flip, 17 tainted buttons, matching Cain selection on return, random Eden ranges, both Lazarus forms, separate Forgotten/Soul roles and the explicit pending-calculation message. Local preview initially failed to connect from the sandbox; restarting the preview with approved permissions made it accessible. No application workaround or package was added. Portraits are simplified original vector illustrations, not official sprites. Screenshot: tainted-roster-preview.png.
+
+Remaining: two health verifications, tainted tracking and character rules, broader mobile/accessibility checks, outside review, in-game numerical validation, recommendations and public deployment. Lab 4 remains untouched.
+
+## October 30, 2026 — Run dashboard cleanup
+
+User requested a cleaner, more attractive main page after Enter the basement. Extracted that screen into `src/RunDashboard.jsx` with scoped styles in `src/run-dashboard.css`, retaining the existing calculation and persistence callbacks.
+
+The page now has a character portrait/header, item count and coverage summary, explicit starting-health reference, compact inventory cards, a searchable archive and a visually prominent total-stat panel. Starting equipment and collected items are separate; fixed equipment cannot be removed. Original item descriptions, character rules, unlock conditions, numerical limitations and source notes remain accessible through disclosures. Inventory controls and first-pickup prompts focus the search field. The archive renders 30 results initially with Show more; search and filtering still cover the whole catalog. Counts distinguish collected-item stat coverage from full gameplay simulation. Health is labeled as starting reference rather than suggesting it updates during the run.
+
+Validation: existing 29 automated tests passed; production build passed. No calculation rules, character data, dependencies or services changed. Browser checks confirmed entering a run, adding Sacred Heart (Isaac: 9.05 Damage, 1.97 Tears, 0.75 Shot Speed), adding Pentagram and The Belt, disabled duplicate Add buttons, adding/removing unsupported Spoon Bender with the partial-estimate warning, empty search and clearing filters, Show more (30 to 60), the supported filter (21 results), refresh persistence and reset to Isaac's baseline. A narrow viewport check showed stacked layout and equal document/content width (375px), with no horizontal overflow. Temporary viewport override was reset after the check. Mobile evidence: run-dashboard-mobile.png. Desktop evidence: run-dashboard-preview.png.
+
+The first browser action batch stopped because it relied on an element absent from a changed snapshot; reading the current screen recovered the check. This was an automation selection issue, not an application failure. The build emits a non-fatal bundle-size advisory because the local catalog and profile data are included; no new runtime fetch or service was introduced to hide that advisory. Dedicated screen-reader testing remains outstanding. Lab 4 remains untouched.
+
+
+## October 30–November 2, 2026 — All-character tracking and manual abilities
+
+User requested every character be selectable even with incomplete mechanics, specifically accepting manual crafted-item tracking for Tainted Cain. Removed the tainted reference-only restriction, added visible per-character limitations and corrected tainted run portraits. This supersedes the earlier guarded release described above.
+
+Implemented manual Eve/Bloody Lust/Dark Arts/berserk states, Tainted Bethany gain scaling, independent Tainted Lazarus form inventories, and saved clot/locust/blood-charge reminder counts. Berserk Tears remains explicitly Unmodeled because the attack cadence was not sufficiently verified. No crafting recipe generation, health simulation, automatic timers, recommendations or services were added. Existing save format remains compatible through optional sanitized fields.
+
+November 2 browser acceptance: Tainted Cain crafted Pentagram saved through refresh and could be removed; Lazarus living Pentagram/dead Sacred Heart remained separate through switches and refresh (5.19/13.07 Damage). Eve activation gave 5.86 Damage and 1.53 Speed; Samson six hits gave 9.50 and persisted; Dark Arts bonus 1 gave 5.19 Damage with dash Speed capped at 2; berserk gave 6.50 Damage/1.40 Speed with Tears Unmodeled. Bethany Pentagram gave 4.77, blood charges persisted at 12, and reset restored six charges and base stats. Narrow viewport showed 375px content and viewport width without horizontal overflow. Updated stale coverage wording and project documentation. These are browser/formula checks, not in-game validation. Reminder-only clot/locust counters were not individually exercised in the browser; tests cover clot neutrality and state sanitization, not full UI acceptance.
+
+Final verification: all 36 automated tests passed and the production build passed. The local catalog still causes Vite's nonfatal bundle-size advisory. Dedicated screen-reader and keyboard-only acceptance, pending health values, broader mechanics, outside review and public deployment remain outstanding. Original Lab 4 remains untouched.
+
+## November 2, 2026 — Third stat-item batch
+
+Continued with a small sourced coverage expansion: Growth Hormones, Cat-o-nine-tails, Screw, Torn Photo and Synthoil. Coverage rises from 21 to 26 items. Reused the curated modifier registry without changing the engine. Research identified mixed-version imported values: Repentance Growth Hormones has +0.2 Speed, and Synthoil has +2.5 Range without the older falling-speed effect. Kept imported descriptions intact, added visible edition-specific notes and provenance. Spun is explicitly unmodeled.
+
+Added four grouped regression tests for edition values, independent formula fixtures, removals/caps, manual abilities, Bethany scaling and Lazarus inventory restoration. Initial verification found a stale 21-item count assertion and an incorrectly transcribed Tears fixture; corrected the count and expressed that fixture directly using the documented fractional-delay equation. All 40 tests then passed.
+
+Browser acceptance: added each of the five to Isaac, confirmed total-stat changes and coverage labels, refreshed with all five retained, removed Synthoil (Range 9 to 6.5, Damage 7.51 to 6.45), re-added it, and checked the supported filter reports 26 results. Combined totals matched the formula fixtures. Evidence: batch-3-browser.png. No new dependencies, services or changes to original Lab 4. Production build checked at wrap-up.
+Final third-batch production build passed. The existing nonfatal bundle-size advisory remains.
+
+## November 2, 2026 — Preview a pickup before adding it
+
+User selected item comparison. Added Compare beside catalog Add buttons, opening an inline panel with Current / With item / Change columns and a separate Add to build action. The panel uses existing estimates and current manual character/form state. Preview is transient, does not touch saved run state, and recomputes when build state changes. Owned items are disabled. Close restores search focus; Escape closes the panel. Semantic tables include row/column headers and captions, and positive/negative changes have signs as well as color.
+
+Unsupported candidates show Unknown/Not modeled rather than false zero deltas. Existing unsupported inventory yields a partial warning. Random stats retain ranges, special roles retain N/A, and berserk Tears remains Unmodeled. Shared Jacob/Esau inventory and other character limits remain visible. No synergy ranking or new game mechanics were introduced.
+
+Browser acceptance: previewed Sacred Heart against a six-stat Isaac build without changing inventory (Damage 7.51 → 18.27, Tears 4.05 → 3.56, Shot Speed 1.59 → 1.34), added from the panel and verified actual totals/refresh persistence. Spoon Bender displayed Unknown and Not modeled; closing left it unowned and returned focus to search. Small Rock preview showed positive Damage/Tears and negative Speed. Narrow screen table remained readable and viewport/content widths both measured 375px. Tab navigation reached the panel Add action. Four grouped comparison tests bring the total to 44 passing; production build passed, retaining the existing nonfatal bundle-size advisory. Full assistive-technology acceptance remains outstanding. Evidence: item-comparison-preview.png, item-comparison-mobile.png. Original Lab 4 untouched.
+
+## November 2, 2026 — Build insights
+
+User requested build insights after item comparison. Added a responsive three-card section above the main workspace: Stat gains, Trade-offs and What's accounted for. Explanations derive from existing calculator output against the character/form starting baseline, including selected manual effects. No fixed strength thresholds or unsupported synergy claims are inferred. Random profiles retain ranges; unusual roles and character limitations remain explicit. An expandable limits section names unmodeled inventory and describes excluded health, special-attack DPS and transformations.
+
+Browser acceptance: existing inventory produced gains; reset returned the empty-state explanation; Sacred Heart plus Small Rock produced Damage +9.44 with Tears −0.43, Speed −0.20 and Shot Speed −0.25 relative to Isaac's start. Spoon Bender increased the unmodeled count and appeared by name in the limitation details. Refresh retained the build and regenerated the same insights. Responsive layout verified separately at wrap-up. Three grouped regression tests added; all 47 tests and production build passed. Original Lab 4 remains untouched. Insights are a deterministic stat summary, not an AI service or a complete build evaluator.
+
+## November 2, 2026 — Larger item batch
+
+User requested as large a batch as comfortable. Added 25 verified permanent additive rules, moving coverage from 26 to 51. Full item/source/exclusion register: FOURTH_BATCH.md. Kept complex conditional, direct-fire-rate and eye-specific mechanics out of this batch, and deferred Sausage because its item Effects and summary tables disagree on Shot Speed. Preserved historical imported descriptions; visible curated notes clarify Repentance values and omitted health, pickups, status effects and transformations.
+
+Five grouped regressions cover all 25 individual effects and every batch removal, caps/penalties, manual characters, Bethany scaling, Lazarus selected form, persistence, comparison and insights. Corrected a mistaken Samson expected fixture to use nonlinear regular Damage plus flat Bloody Lust. All 52 tests passed; production build passed with the existing nonfatal size advisory. Browser exercised all 25 additions, combined totals, refresh, Binky/Blue Cap removals, Blue Cap comparison, insight updates and the 51-result supported filter. Screenshot: batch-4-browser.png. No new engine branches, dependencies, services or edits to original Lab 4.

@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "0",
+    "name": "Isaac",
+    "notes": [
+      {
+        "paragraph": 1,
+        "text": "Isaac Moriah is the titular main character of The Binding of Isaac, returning from the original 2011 version of the game. Isaac is the only character unlocked by default."
+      },
+      {
+        "paragraph": 3,
+        "text": "Isaac starts with three Red Heart containers and one Bomb. He will also start with The D6 once it is unlocked (after defeating Isaac as ???)."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 filled Red Heart containers",
+    "startingPickups": "1 Bomb",
+    "specialAbilities": "No innate attack replacement.",
+    "conditionalEquipment": [
+      "The D6 — after defeating Isaac as ???."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Isaac",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Isaac"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "1",
+    "name": "Magdalene",
+    "notes": [
+      {
+        "paragraph": 5,
+        "text": "Magdalene, or Maggy, is a character unlocked by obtaining seven or more heart containers at once in a run."
+      },
+      {
+        "paragraph": 7,
+        "text": "Magdalene is shown as Isaac wearing a yellow wig."
+      },
+      {
+        "paragraph": 9,
+        "text": "Magdalene starts with four red heart containers and the Yum Heart."
+      },
+      {
+        "paragraph": 11,
+        "text": "(in Afterbirth †) Magdalene starts with a Speed Up pill after completing the Aprils Fool challenge."
+      },
+      {
+        "paragraph": 13,
+        "text": "(in Repentance) She starts with a Full Health pill after completing the Aprils Fool challenge. Both Full Health and Health Up are guaranteed to be in the run’s pill rotation."
+      }
+    ],
+    "startingItems": [
+      "Yum Heart"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 0.85,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "4 filled Red Heart containers",
+    "startingPickups": "None by default",
+    "specialAbilities": "Yum Heart provides healing when used.",
+    "conditionalEquipment": [
+      "Full Health pill — after completing Aprils Fool (Repentance)."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Magdalene",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Magdalene"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "2",
+    "name": "Cain",
+    "notes": [
+      {
+        "paragraph": 15,
+        "text": "Cain is a character unlocked by obtaining 55 or more coins at once in a run."
+      },
+      {
+        "paragraph": 17,
+        "text": "Cain starts with two Red Heart containers, one Key, and Lucky Foot."
+      },
+      {
+        "paragraph": 19,
+        "text": "(except in Rebirth) Cain also starts with a Paper Clip trinket after 68 coins have been donated to the Greed Donation Machine."
+      },
+      {
+        "paragraph": 21,
+        "text": "(in Repentance) Lucky Foot now changes bad pills into good pills (similar to PHD, although not telling the pill's effect)."
+      },
+      {
+        "paragraph": 23,
+        "text": "Cain can only shoot tears from his right eye. This affects certain items."
+      }
+    ],
+    "startingItems": [
+      "Lucky Foot"
+    ],
+    "startingStats": {
+      "Damage": 4.2,
+      "Tears": 2.727273,
+      "Range": 4.5,
+      "Speed": 1.3,
+      "Shot Speed": 1,
+      "Luck": 1
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "2 filled Red Heart containers",
+    "startingPickups": "1 Key",
+    "specialAbilities": "Only fires from his right eye. Lucky Foot improves pill outcomes.",
+    "conditionalEquipment": [
+      "Paper Clip trinket — after donating 68 coins to the Greed Donation Machine."
+    ],
+    "statNotes": [
+      "Luck is 0 internally, +1 from the starting Lucky Foot; the starting 1 already includes it.",
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.2,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Cain",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Cain"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      },
+      {
+        "title": "Luck — Cain and Lucky Foot",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Luck"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "3",
+    "name": "Judas",
+    "notes": [
+      {
+        "paragraph": 25,
+        "text": "Judas is a character unlocked after beating Satan for the first time. Judas starts with one red heart container, and has The Book of Belial upon starting, as well as 3 coins. Judas also has a 1.35× damage multiplier."
+      }
+    ],
+    "startingItems": [
+      "The Book of Belial"
+    ],
+    "startingStats": {
+      "Damage": 4.725,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "1 filled Red Heart container",
+    "startingPickups": "3 Coins",
+    "specialAbilities": "The Book of Belial grants temporary damage when used; it is not active in this starting snapshot.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.35,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Judas",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Judas"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "4",
+    "name": "??? (Blue Baby)",
+    "notes": [
+      {
+        "paragraph": 27,
+        "text": "???, also known as the Blue Baby, is a character unlocked by defeating Mom's Heart ten times. He starts with three Soul Hearts, and his health meter is unique in that he cannot gain red heart containers. If an item would grant him a red heart container (including an empty one), it adds a Soul Heart instead. While he has no passive starting items, he does spawn in with The Poop."
+      },
+      {
+        "paragraph": 29,
+        "text": "Sleeping on a bed will give ??? three Soul Hearts."
+      },
+      {
+        "paragraph": 30,
+        "text": "(in Afterbirth † and Repentance) Bone Hearts grant an empty Bone Heart upon pickup, but they cannot be refilled using Red Hearts."
+      },
+      {
+        "paragraph": 31,
+        "text": "(in Repentance) The amount of Soul Hearts it costs to purchase an item in Devil Room deals is equal to its Red Heart container cost, unlike other characters with no red health for whom it will always cost 3 soul hearts."
+      },
+      {
+        "paragraph": 32,
+        "text": "(in Repentance)  ??? has an innate Lil Larva effect; destroying a poop while playing as him will spawn a Blue Fly."
+      }
+    ],
+    "startingItems": [
+      "The Poop"
+    ],
+    "startingStats": {
+      "Damage": 3.675,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1.1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 Soul Hearts",
+    "startingPickups": "None",
+    "specialAbilities": "Cannot gain Red Heart containers. Has an innate Lil Larva effect when destroying poop.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.05,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "??? (Blue Baby)",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/%3F%3F%3F_(Character)"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "5",
+    "name": "Eve",
+    "notes": [
+      {
+        "paragraph": 34,
+        "text": "Eve is a character unlocked by beating two floors in a row without collecting any hearts. Eve starts with two Red Heart containers, Whore of Babylon, and the Dead Bird."
+      },
+      {
+        "paragraph": 36,
+        "text": "Eve will also start with the Razor Blade upon donating 439 coins to the Greed Donation Machine.(in Rebirth and Afterbirth) However, if the Razor Blade has not been unlocked by defeating Satan with Eve, she will not start with the Razor Blade until both conditions have been fulfilled."
+      },
+      {
+        "paragraph": 37,
+        "text": "Unlike other characters, Eve's Whore of Babylon's effect activates with one remaining Red Heart, instead of half a heart. Additionally, Eve's 0.75x damage multiplier will change to 1.00x as long as Whore of Babylon is active."
+      },
+      {
+        "paragraph": 38,
+        "text": "Eve has a 16.25% chance instead of the usual 10% for any nonspecificHeart drop to turn into a Soul Heart."
+      }
+    ],
+    "startingItems": [
+      "Whore of Babylon",
+      "Dead Bird"
+    ],
+    "startingStats": {
+      "Damage": 2.625,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1.23,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "2 filled Red Heart containers",
+    "startingPickups": "None",
+    "specialAbilities": "Whore of Babylon activates at one remaining Red Heart; her damage multiplier then changes from 0.75 to 1.00. Use the manual Whore of Babylon control when the effect is active; health transitions are not automated.",
+    "conditionalEquipment": [
+      "Razor Blade — after donating 439 coins to the Greed Donation Machine."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 0.75,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Eve",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Eve"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "6",
+    "name": "Samson",
+    "notes": [
+      {
+        "paragraph": 40,
+        "text": "Samson is a character unlocked by beating two floors in a row without taking any damage. Samson starts with 3 Red Heart containers and Bloody Lust. Every time Samson is dealt damage, he receives a damage boost, up to a maximum of 6 times. The damage boost resets when he goes down a floor."
+      },
+      {
+        "paragraph": 42,
+        "text": "(in Afterbirth † and Repentance) Samson will start with the Child's Heart trinket after completing the Ultra Hard challenge."
+      },
+      {
+        "paragraph": 43,
+        "text": "(except in Repentance) The first three times Samson is hit, his damage is increased by 0.5. The next three times Samson is hit, his damage is increased by 33%."
+      },
+      {
+        "paragraph": 44,
+        "text": "(in Repentance) Damage is increased by flat amounts: +0.5 for the first hit and an additional +0.2 for each hit, until +1.5 at the sixth. This means that the maximum total is +6.0."
+      }
+    ],
+    "startingItems": [
+      "Bloody Lust"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.499256,
+      "Range": 5,
+      "Speed": 1.1,
+      "Shot Speed": 1.31,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 filled Red Heart containers",
+    "startingPickups": "None by default",
+    "specialAbilities": "Bloody Lust raises damage after taking hits and resets on a new floor; starting snapshot has no hits.",
+    "conditionalEquipment": [
+      "Child’s Heart trinket — after completing Ultra Hard."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": -0.1,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Samson",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Samson"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "7",
+    "name": "Azazel",
+    "notes": [
+      {
+        "paragraph": 46,
+        "text": "Azazel is a character unlocked by making three deals with the Devil in one run. Azazel starts with a short-ranged version of Brimstone which deals damage (except in Repentance) 13 times in one second (in Repentance) 9 times in one second, the ability to fly, 0 - The Fool card, and three Black Hearts without any regular Red Heart containers; however, unlike ??? and (in Repentance) Dark Judas / Tainted Judas, Azazel can still obtain Red Heart containers with items."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 5.25,
+      "Tears": 0.861952,
+      "Range": 4.5,
+      "Speed": 1.25,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 Black Hearts",
+    "startingPickups": "0 - The Fool",
+    "specialAbilities": "Flight and innate short-range Brimstone. Damage is the stat per hit, not beam DPS; Range is the attribute, not actual beam reach. Tears describes charge frequency.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.5,
+      "flatDamage": 0,
+      "tearsModifier": 0.5,
+      "fireRateMultiplier": 0.267
+    },
+    "wikiSources": [
+      {
+        "title": "Azazel",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Azazel"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "8",
+    "name": "Lazarus",
+    "notes": [
+      {
+        "paragraph": 48,
+        "text": "Lazarus is a character unlocked by having four or more Soul Hearts (or Black Hearts) at once during a run. He was introduced in The Binding of Isaac: Rebirth. He starts with three red heart containers and a double-blue pill with an unidentified effect. He has slightly lower Range and Luck than Isaac but also starts with an extra life."
+      },
+      {
+        "paragraph": 50,
+        "text": "His revived form has increased base stats, with above-average damage, speed, and range. Though low on health, his improved stats counterbalance this weakness well."
+      },
+      {
+        "paragraph": 52,
+        "text": "(in Afterbirth † and Repentance) After Challenge 31: Backasswards is beaten, Lazarus starts with Anemic. Additionally, Lazarus Risen's Anemic effect is permanent and no longer requires him to take damage."
+      },
+      {
+        "paragraph": 54,
+        "text": "(in Repentance) Upon transforming into Lazarus Risen, Lazarus loses one heart container, instead of removing all but one. This cannot bring Lazarus below one heart container. When moving on to a new floor after losing an extra life on that floor, Lazarus Risen will revert back to Lazarus, and regain an extra life. Each time Lazarus dies, he gains a +0.5 damage up to both forms."
+      },
+      {
+        "paragraph": 56,
+        "text": "When Lazarus (or another character with the item Lazarus' Rags) dies, they will be resurrected in the same room as Lazarus Risen with lowered health. Note that unlike most other items that cause the player to respawn, Lazarus' revival ability revives him on the spot, as opposed to the previous safe room."
+      },
+      {
+        "paragraph": 58,
+        "text": "(except in Repentance) Lazarus Risen resurrects with 1 full red heart container."
+      },
+      {
+        "paragraph": 59,
+        "text": "(in Repentance) Lazarus Risen loses a red heart container upon resurrecting but cannot go below one. If he has no red hearts upon dying, he gains a red heart container instead. One of the container(s) is filled."
+      },
+      {
+        "paragraph": 60,
+        "text": "Lazarus Risen gains a significant increase to most of his stats, with bonuses in Speed, Range, Luck, and a (except in Repentance) 1.2x (in Repentance) 1.4x damage multiplier. He also gets the Anemic passive item (if Lazarus didn't already have it), causing him to leave a damaging blood trail behind him after taking damage. If Challenge 31: Backasswards has been completed, Lazarus Risen's Anemic effect is permanent."
+      },
+      {
+        "paragraph": 62,
+        "text": "Lazarus Risen is considered by the game to be a separate character from Lazarus, but all unlockable items can be earned by completing Lazarus' objectives with Lazarus Risen. You will gain the corresponding Completion Mark on Lazarus' post-it note."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 4.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": -1
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 filled Red Heart containers",
+    "startingPickups": "1 unidentified pill",
+    "specialAbilities": "Can revive as Lazarus Risen once per floor in Repentance. Revivals and death bonuses are not simulated.",
+    "conditionalEquipment": [
+      "Anemic — after completing Backasswards; adds +1.5 Range, so unlocked starting Range is 6.0 instead of 4.5."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Lazarus",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Lazarus"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "9",
+    "name": "Eden",
+    "notes": [
+      {
+        "paragraph": 64,
+        "text": "Eden is a character in The Binding of Isaac: Rebirth, unlocked by completing Womb for the first time. Eden is unique in that they are only playable when the player has at least one Eden Token. Eden Tokens are awarded every time Mom's Heart, It Lives, (except in Rebirth) Ultra Greed or (in Repentance) The Beast is defeated. Each time a game is started as Eden, one token is consumed and a new Eden is randomly generated based on the seed, with one of the multiple hairstyles, random base stats, a random trinket, and a randomly chosen starting active item and passive item."
+      },
+      {
+        "paragraph": 66,
+        "text": "Eden's stats are centered around Isaac's, meaning that they are on average identical to Isaac's but may vary significantly from run to run. The stats on this page are all ranges with Isaac's stats at the center, plus or minus a certain amount up to the values listed."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": null,
+      "Tears": null,
+      "Range": null,
+      "Speed": null,
+      "Shot Speed": null,
+      "Luck": null
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "Random Red Heart containers and Soul Hearts; seed-dependent",
+    "startingPickups": "0–2 Bombs, 0–1 Key, 0–5 Coins; possible trinket, pill or card",
+    "specialAbilities": "Random active and passive item. Exact starting stats and health depend on the seed and starting items; this app does not generate an Eden seed.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Random base ranges before random starting items. These ranges are not an actual generated build. Tears modifier ranges from -0.515 to +0.75; fire-rate range is calculated from the wiki formula."
+    ],
+    "statMechanics": {
+      "baseDamage": null,
+      "damageMultiplier": 1,
+      "flatDamage": null,
+      "tearsModifier": null,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Eden",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Eden"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    },
+    "statRanges": {
+      "Damage": [
+        2.5,
+        4.5
+      ],
+      "Tears": [
+        1.802814,
+        3.501434
+      ],
+      "Range": [
+        5,
+        8
+      ],
+      "Speed": [
+        0.85,
+        1.15
+      ],
+      "Shot Speed": [
+        0.75,
+        1.25
+      ],
+      "Luck": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "10",
+    "name": "The Lost",
+    "notes": [
+      {
+        "paragraph": 68,
+        "text": "The Lost is a secret character."
+      },
+      {
+        "paragraph": 70,
+        "text": "The Lost starts with no health and cannot gain health by any means. Therefore, he will die from any damage taken."
+      },
+      {
+        "paragraph": 72,
+        "text": "The Lost starts with flight."
+      },
+      {
+        "paragraph": 73,
+        "text": "3DS The Lost also starts with D4 (if unlocked)."
+      },
+      {
+        "paragraph": 75,
+        "text": "(in Afterbirth and Afterbirth †) The Lost starts with flight, spectral tears, D4 (If unlocked), and the effect of Holy Mantle (after donating 879 coins to the Greed Donation Machine)"
+      },
+      {
+        "paragraph": 76,
+        "text": "(in Repentance) The Lost starts with flight, spectral tears, Eternal D6, and the effect of Holy Mantle (after donating 879 coins to the Greed Donation Machine). This form of Holy Mantle is inherent to the character rather than being a starting item, and as such will be present when switching to The Lost in the middle of the run through the use of Clicker, will not be present when switching away, and cannot be removed by any means."
+      },
+      {
+        "paragraph": 77,
+        "text": "(except in Rebirth) The Lost can activate the button in Greed mode without taking damage, at the price of one less coin spawning in the next wave's reward."
+      },
+      {
+        "paragraph": 79,
+        "text": "The Lost can take devil deals and Black Market items for free."
+      },
+      {
+        "paragraph": 81,
+        "text": "(in Repentance) Devil deals and Black Market items are presented as choices. Taking one will despawn all other deals in the room."
+      },
+      {
+        "paragraph": 82,
+        "text": "This also applies to devil deals in the first room of the Dark Room; only one of the devil deals spawned by the chests can be taken, regardless of how many chests have been opened."
+      }
+    ],
+    "startingItems": [
+      "Eternal D6"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "No visible health; cannot gain health",
+    "startingPickups": "1 Coin",
+    "specialAbilities": "Flight and spectral tears. The internal hidden half Soul Heart is not usable displayed health.",
+    "conditionalEquipment": [
+      "Innate Holy Mantle effect — after donating 879 coins to the Greed Donation Machine; not an inventory item in Repentance."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "The Lost",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Lost"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "11",
+    "name": "Lilith",
+    "notes": [
+      {
+        "paragraph": 85,
+        "text": "Lilith is a character added in The Binding of Isaac: Afterbirth. Lilith starts with one red heart container and two Black Hearts. Lilith's starting items are the Box of Friends, Incubus, and Cambion Conception. Lilith is permanently blindfolded, meaning she has no ability to fire tears; she instead deals damage with the Incubus familiar that follows her."
+      },
+      {
+        "paragraph": 87,
+        "text": "Lilith is unlocked by completing Greed mode with Azazel."
+      },
+      {
+        "paragraph": 88,
+        "text": "Lilith's Incubus cannot be rerolled."
+      },
+      {
+        "paragraph": 89,
+        "text": "The Incubus can be found as a separate item, and picking it up will grant Lilith another Incubus familiar."
+      },
+      {
+        "paragraph": 90,
+        "text": "(in Repentance) The Incubus does 100% of Lilith's damage stat, while doing only 75% with other characters, except Tainted Lilith."
+      },
+      {
+        "paragraph": 91,
+        "text": "Lilith's Incubus familiar copies whatever tears she would fire if she weren't blindfolded."
+      }
+    ],
+    "startingItems": [
+      "Box of Friends",
+      "Incubus",
+      "Cambion Conception"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "1 filled Red Heart container and 2 Black Hearts",
+    "startingPickups": "None",
+    "specialAbilities": "Permanently blindfolded; Incubus fires for her and uses 100% of her damage in Repentance. The stat table describes the copied attack, not direct player tears.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Lilith",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Lilith"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "12",
+    "name": "Keeper",
+    "notes": [
+      {
+        "paragraph": 93,
+        "text": "Keeper is a secret character added in The Binding of Isaac: Afterbirth."
+      },
+      {
+        "paragraph": 95,
+        "text": "Keeper is unlocked by donating 1000 Coins to the Greed Donation Machine. Keeper starts with 1 Bomb and a triple shot similar to The Inner Eye."
+      },
+      {
+        "paragraph": 97,
+        "text": "Keeper starts with Wooden Nickel after defeating Isaac with Keeper."
+      },
+      {
+        "paragraph": 98,
+        "text": "Keeper will start with Store Key after defeating Satan with Keeper."
+      },
+      {
+        "paragraph": 99,
+        "text": "Keeper will start with 1 coin pickup after defeating Hush with Keeper."
+      },
+      {
+        "paragraph": 100,
+        "text": "(in Repentance) Keeper will start with three Coin Hearts instead of two after defeating Hush with Keeper."
+      },
+      {
+        "paragraph": 101,
+        "text": "(in Repentance) Instead of using coin heart containers to trade for Devil Deal items, they must be bought using coins. One-heart and two-heart deals cost 15 and 30 cents, respectively."
+      },
+      {
+        "paragraph": 102,
+        "text": "Devil Deals created by Satanic Bible are also paid in coins."
+      },
+      {
+        "paragraph": 103,
+        "text": "Paying cents for Devil Deals will remove the Angel room appearance chance in the same way when other characters pay with heart containers."
+      },
+      {
+        "paragraph": 104,
+        "text": "Unlike other characters, Keeper uses coins as health. He starts with two Coin Hearts, loses one every time he is damaged, and heals for one every time he obtains a coin, at the cost of a cent. If Keeper loses Coin Heart containers (Health Down,(except in Repentance) Devil deals, ..), an HP Up will increase his health back up"
+      },
+      {
+        "paragraph": 106,
+        "text": "All types of hearts spawned are transformed into blue flies."
+      },
+      {
+        "paragraph": 107,
+        "text": "Half Red Hearts are transformed into 1 blue fly."
+      },
+      {
+        "paragraph": 108,
+        "text": "Full Red Hearts, (in Afterbirth † and Repentance) Blended Hearts, (in Afterbirth † and Repentance) Half Soul Hearts, and (in Repentance) Rotten Hearts are transformed into 2 blue flies."
+      },
+      {
+        "paragraph": 109,
+        "text": "Full Soul Hearts are transformed into 3 blue flies."
+      },
+      {
+        "paragraph": 110,
+        "text": "Black Hearts, Double Hearts, and (in Afterbirth † and Repentance) Bone Hearts are transformed into 4 blue flies."
+      },
+      {
+        "paragraph": 111,
+        "text": "Eternal Hearts are transformed into 5 blue flies."
+      },
+      {
+        "paragraph": 112,
+        "text": "Gold Hearts are transformed into 6 blue flies."
+      },
+      {
+        "paragraph": 113,
+        "text": "(in Repentance) + Gold hearts will remain on the ground and if picked up will shatter into coins."
+      },
+      {
+        "paragraph": 114,
+        "text": "(in Repentance) Devil Deal and Black Market cost coins instead of heart containers. 2-heart deals cost 30 coins."
+      },
+      {
+        "paragraph": 115,
+        "text": "(in Repentance) Health Down pills cannot spawn while playing as Keeper.."
+      },
+      {
+        "paragraph": 117,
+        "text": "Keeper cannot have more than 3 Coin Hearts. This cap applies even before Hush is defeated."
+      },
+      {
+        "paragraph": 118,
+        "text": "The only three exceptions to this are (in Afterbirth † and Repentance) Greed's Gullet, which allows him to have up to (except in Repentance) 6 (in Repentance) 7 Coin Hearts, and (in Repentance) Birthright and (in Repentance) Mother's Kiss, which allow him to have an additional Coin Heart."
+      },
+      {
+        "paragraph": 119,
+        "text": "(in Repentance) Greed's Gullet in combination with Deep Pockets can allow Keeper to reach 12 coin hearts at 600 coins."
+      },
+      {
+        "paragraph": 120,
+        "text": "It is possible to reach 15 coin hearts at 900 coins. Any coin heart container past the max of 12 will appear as an additional row beneath the standard two rows of coin hearts, similar to Magdalene's (in Repentance) Birthright."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 4.2,
+      "Tears": 1.056338,
+      "Range": 6.5,
+      "Speed": 0.9,
+      "Shot Speed": 1,
+      "Luck": -2
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "2 Coin Hearts; 3 after defeating Hush as Keeper",
+    "startingPickups": "1 Bomb; 1 Coin after defeating Hush as Keeper",
+    "specialAbilities": "Innate triple shot; coins heal him. Health and equipment unlocks are listed as conditions rather than assumed.",
+    "conditionalEquipment": [
+      "Wooden Nickel — after defeating Isaac as Keeper.",
+      "Store Key trinket — after defeating Satan as Keeper."
+    ],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.2,
+      "flatDamage": 0,
+      "tearsModifier": -1.9,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Keeper",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Keeper"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "13",
+    "name": "Apollyon",
+    "notes": [
+      {
+        "paragraph": 122,
+        "text": "Apollyon is a character added in The Binding of Isaac: Afterbirth †. He is unlocked after defeating Mega Satan for the first time."
+      },
+      {
+        "paragraph": 124,
+        "text": "Apollyon starts with two Red Heart containers and Void. Other than that he has base stats, just like Isaac."
+      }
+    ],
+    "startingItems": [
+      "Void"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "2 filled Red Heart containers",
+    "startingPickups": "None",
+    "specialAbilities": "Starts with Void; absorption and its random rewards are not simulated.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Apollyon",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Apollyon"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "14",
+    "name": "The Forgotten / The Soul",
+    "notes": [
+      {
+        "paragraph": 126,
+        "text": "The Forgotten is a secret character added in Booster Pack #5 that resembles a Bony. He cannot fire regular tears, and instead has a bone club that can be swung as a melee weapon or charged to be thrown."
+      },
+      {
+        "paragraph": 128,
+        "text": "The Forgotten cannot acquire regular heart containers. Any regular heart containers acquired will be turned into Bone Hearts, and any Soul Hearts or Black Hearts will be given to The Soul. The Forgotten and The Soul share a health bar, so each form has a maximum of 6 hearts instead of the regular 12."
+      },
+      {
+        "paragraph": 130,
+        "text": "The Soul"
+      },
+      {
+        "paragraph": 131,
+        "text": "Pressing the swap key (CTRL on PC / R2 on PS4 / RT on Xbox / ZR on Switch) will switch control to The Soul, a blue ghost chained to The Forgotten who fires spectral tears and can fly."
+      },
+      {
+        "paragraph": 133,
+        "text": "While controlling The Soul, The Forgotten will remain stationary and cannot take damage, blocks all normal shots that touch it, and attracts shots in a small <1 tile radius. If The Soul or The Forgotten dies, the run will end."
+      },
+      {
+        "paragraph": 135,
+        "text": "The Forgotten's bone club deals 3× his damage when swung and 1.5× his damage when thrown. The melee attack deals knockback to enemies ((in Repentance) and occasionally The Forgotten himself) if it hits."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 5.25,
+      "Tears": 1.363636,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "The Forgotten: 2 filled Bone Hearts; The Soul: 1 Soul Heart",
+    "startingPickups": "None for either form",
+    "specialAbilities": "Bone club for The Forgotten; The Soul has flight and spectral tears. Club hit damage and reach differ from the displayed attributes; Shot Speed does not affect the club.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1.5,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 0.5
+    },
+    "wikiSources": [
+      {
+        "title": "The Forgotten / The Soul",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/The_Forgotten"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    },
+    "statProfiles": [
+      {
+        "name": "The Forgotten",
+        "stats": {
+          "Damage": 5.25,
+          "Tears": 1.363636,
+          "Range": 6.5,
+          "Speed": 1,
+          "Shot Speed": 1,
+          "Luck": 0
+        },
+        "health": "2 filled Bone Hearts",
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1.5,
+          "flatDamage": 0,
+          "tearsModifier": 0,
+          "fireRateMultiplier": 0.5
+        }
+      },
+      {
+        "name": "The Soul",
+        "stats": {
+          "Damage": 3.5,
+          "Tears": 2.727273,
+          "Range": 6.5,
+          "Speed": 1.3,
+          "Shot Speed": 1,
+          "Luck": 0
+        },
+        "health": "1 Soul Heart",
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1,
+          "flatDamage": 0,
+          "tearsModifier": 0,
+          "fireRateMultiplier": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "name": "Bethany",
+    "notes": [
+      {
+        "paragraph": 137,
+        "text": "Bethany is a character added in The Binding of Isaac: Repentance. She is unlocked by defeating Mom's Heart or It Lives in hard mode with Lazarus without losing a life."
+      },
+      {
+        "paragraph": 139,
+        "text": "Bethany starts with three Red Heart containers, four soul charges (2 Soul Hearts), and Book of Virtues."
+      },
+      {
+        "paragraph": 141,
+        "text": "Bethany is unable to utilize Soul Hearts and Black Hearts as health. When picked up, they instead are converted to a resource unique to Bethany called \"soul charges\" at the rate of one charge per half heart. The number of soul charges currently owned is listed along with the pickup counters. Soul charges can be consumed to use Bethany's activated item when the item isn't fully charged, at the rate of one soul charge per empty bar of charge."
+      }
+    ],
+    "startingItems": [
+      "Book of Virtues"
+    ],
+    "startingStats": {
+      "Damage": 3.5,
+      "Tears": 2.727273,
+      "Range": 6.5,
+      "Speed": 1,
+      "Shot Speed": 1,
+      "Luck": 0
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "3 filled Red Heart containers",
+    "startingPickups": "4 soul charges",
+    "specialAbilities": "Soul and Black Hearts become soul charges instead of health; charges can power her active item.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": 0,
+      "tearsModifier": 0,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Bethany",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Bethany"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    }
+  },
+  {
+    "id": "16",
+    "name": "Jacob and Esau",
+    "notes": [
+      {
+        "paragraph": 143,
+        "text": "Jacob and Esau are a character pair added in The Binding of Isaac: Repentance. They are unlocked by defeating Mother with any character."
+      },
+      {
+        "paragraph": 145,
+        "text": "Jacob and Esau are controlled as one, move at the same speed, and use the same coins, Bombs, and Keys. Otherwise, they are completely independent in terms of stats, items, and health. Both characters have collision and can be separated, though the \"Drop\" button can be held to keep Esau in place while Jacob is free to move around the room."
+      },
+      {
+        "paragraph": 147,
+        "text": "If either Jacob or Esau die, they both die regardless of the other character's remaining health."
+      },
+      {
+        "paragraph": 149,
+        "text": "If one character passes through a door, both characters move to the next room. Curse Room door damage will only be applied to the character that moves through the door."
+      },
+      {
+        "paragraph": 150,
+        "text": "With careful positioning, it is possible to take two items in rooms with multiple items that usually disappear upon collecting one. When placing a bomb, both Jacob and Esau place one, but only one bomb will.When Jacob and Esau sleep in a bed, only the one who touched the bed will be healed."
+      },
+      {
+        "paragraph": 151,
+        "text": "Jacob and Esau can carry 2 active items, trinkets and cards/pills naturally (one for each). Active items involved in Transformations count only for the character who touched the item first."
+      }
+    ],
+    "startingItems": [],
+    "startingStats": {
+      "Damage": 2.75,
+      "Tears": 2.99922,
+      "Range": 5,
+      "Speed": 1,
+      "Shot Speed": 1.15,
+      "Luck": 1
+    },
+    "equipmentNote": "Fixed starting items are tracked below. Conditional unlocks, consumables and innate abilities are listed separately; unlock conditions are not assumed. Starting stats already include fixed starting equipment.",
+    "startingHealth": "Jacob: 3 filled Red Heart containers; Esau: 1 filled Red Heart container and 1 Soul Heart",
+    "startingPickups": "None for either brother",
+    "specialAbilities": "Separate stats, items and health; movement and consumables are shared. Use the pickup recipient selector to track each brother’s items.",
+    "conditionalEquipment": [],
+    "statNotes": [
+      "Damage includes the character multiplier and any fixed starting damage adjustment. Tears is a calculated fire rate in attacks/second, rounded for display; the wiki’s Tears modifier is stored separately. Range is in Repentance tiles."
+    ],
+    "statMechanics": {
+      "baseDamage": 3.5,
+      "damageMultiplier": 1,
+      "flatDamage": -0.75,
+      "tearsModifier": 0.277,
+      "fireRateMultiplier": 1
+    },
+    "wikiSources": [
+      {
+        "title": "Jacob and Esau",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Jacob_%26_Esau"
+      },
+      {
+        "title": "Fire rate — formula and character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Tears?cfval=2"
+      },
+      {
+        "title": "Damage — character modifiers",
+        "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Damage"
+      }
+    ],
+    "verification": {
+      "edition": "Repentance (not Repentance+ changes)",
+      "checked": "2026-10-18",
+      "method": "Wiki character infobox and edition-marked notes; effective damage and fire rate derived using wiki formulas. Default snapshot excludes conditional unlocks."
+    },
+    "statProfiles": [
+      {
+        "name": "Jacob",
+        "stats": {
+          "Damage": 2.75,
+          "Tears": 2.99922,
+          "Range": 5,
+          "Speed": 1,
+          "Shot Speed": 1.15,
+          "Luck": 1
+        },
+        "health": "3 filled Red Heart containers",
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1,
+          "flatDamage": -0.75,
+          "tearsModifier": 0.277,
+          "fireRateMultiplier": 1
+        }
+      },
+      {
+        "name": "Esau",
+        "stats": {
+          "Damage": 3.75,
+          "Tears": 2.499256,
+          "Range": 8,
+          "Speed": 1,
+          "Shot Speed": 0.85,
+          "Luck": -1
+        },
+        "health": "1 filled Red Heart container and 1 Soul Heart",
+        "mechanics": {
+          "baseDamage": 3.5,
+          "damageMultiplier": 1,
+          "flatDamage": 0.25,
+          "tearsModifier": -0.1,
+          "fireRateMultiplier": 1
+        }
+      }
+    ]
+  }
+]
+
