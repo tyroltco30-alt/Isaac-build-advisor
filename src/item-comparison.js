@@ -16,7 +16,8 @@ export function compareItem(character,inventory,candidate,context={}) {
   const after=calculateBuild(character,nextInventory,nextContext);
   return {owned,supported:!!itemEffect(candidate),partial:after.unsupported.length>0,
     paired:before.paired,trackingNote:before.trackingNote,
-    profiles:before.profiles.map((profile,index)=>({name:profile.name,rows:STATS.map(stat=>{
+    profiles:before.profiles.map((profile,index)=>({name:profile.name,
+      shotsBefore:profile,shotsAfter:after.profiles[index],rows:STATS.map(stat=>{
       const next=after.profiles[index];
       if(profile.notApplicableStats?.includes(stat)) return {stat,kind:'na'};
       if(profile.unmodeledStats?.includes(stat)||next.unmodeledStats?.includes(stat)) return {stat,kind:'unmodeled'};

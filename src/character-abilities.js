@@ -1,4 +1,4 @@
-import {sanitizeItemState,initializePickupState} from './item-state.js';
+import {sanitizeItemState,initializePickupState,retainsItemState} from './item-state.js';
 export const ABILITY_CONTROLS = {
   '5':[{key:'babylonActive',type:'toggle',label:'Whore of Babylon active',help:'Set this when the in-game effect is active. Models Eve’s ×1 damage modifier, +1.5 regular Damage and +0.3 Speed.',default:false}],
   '6':[{key:'floorHits',type:'number',label:'Bloody Lust hits this floor',min:0,max:6,step:1,default:0,help:'First six hits only. Reset to 0 on a new floor; Birthright’s extended limit is not modeled.'}],
@@ -35,7 +35,7 @@ export function syncSharedFormItems(characterId, forms, sourceIds) {
 export function withInventory(run, ids) {
   const itemIds=[...new Set(ids)];
   const activeProfile=run.activeProfile===1?1:0;
-  const removedIds=new Set(run.itemIds.filter(id=>!itemIds.includes(id)));
+  const removedIds=new Set(run.itemIds.filter(id=>!itemIds.includes(id) && !retainsItemState(id)));
   const retainedState=Object.fromEntries(Object.entries(run.abilityState || {}).filter(([key])=>
     ![...removedIds].some(id=>key===`item-${activeProfile}-${id}` || key.startsWith(`item-${activeProfile}-${id}-`))));
   const newIds=itemIds.filter(id=>!run.itemIds.includes(id));

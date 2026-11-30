@@ -1,4 +1,5 @@
 import React from 'react';
+import ShotEffects from './ShotEffects';
 import {compareItem} from './item-comparison';
 import {itemEffect} from './engine';
 import {pickupAdvice} from './pickup-advice';
@@ -33,6 +34,8 @@ export default function ItemComparison({character,inventory,item,abilityState,ac
     {comparison.profiles.map(profile=><div key={profile.name}>
       {comparison.profiles.length>1 && <h4>{profile.name}</h4>}
       <table><caption className="comparison-caption">{profile.name}: estimated pickup comparison</caption><thead><tr><th scope="col">Stat</th><th scope="col">Current</th><th scope="col">With item</th><th scope="col">Change</th></tr></thead><tbody>{profile.rows.map(row=><tr key={row.stat}><th scope="row">{row.stat}</th><td>{value(row,'before')}</td><td>{comparison.supported?value(row,'after'):'Unknown'}</td><td className={comparison.supported&&row.kind==='number'&&row.delta!==0?(row.delta>0?'stat-increase':'stat-decrease'):''}>{change(row,comparison.supported)}</td></tr>)}</tbody></table>
+      <ShotEffects profile={profile.shotsBefore} title="Current shot effects"/>
+      <ShotEffects profile={profile.shotsAfter} title="Shot effects with this item"/>
     </div>)}
     {comparison.profiles.some(profile=>profile.rows.some(row=>row.kind==='range')) && <p className="comparison-help">Random values are possible ranges, not your observed run stats. The change depends on the actual roll.</p>}
     {effect?.note && <p className="effect-note">{effect.note}</p>}

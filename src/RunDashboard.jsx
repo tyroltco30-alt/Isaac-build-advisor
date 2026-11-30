@@ -17,7 +17,7 @@ function InventoryItem({item, fixed, onRemove}) {
   </article>;
 }
 
-export default function RunDashboard({character,starting,collected,all,catalog,filtered,query,numericOnly,onQuery,onNumericOnly,onAdd,onRemove,onReset,onChangeCharacter,notice,supportedItemCount,abilityState,activeProfile,brotherInventories,onAbilityChange,onFormChange,children}) {
+export default function RunDashboard({character,starting,collected,all,catalog,filtered,query,numericOnly,onQuery,onNumericOnly,onAdd,onRemove,onReset,onChangeCharacter,notice,supportedItemCount,abilityState,activeProfile,brotherInventories,sharedItemIds,onAbilityChange,onFormChange,children}) {
   const searchInput = useRef(null);
   const [visibleCount,setVisibleCount] = useState(30);
   const [comparisonItem,setComparisonItem] = useState(null);
@@ -33,7 +33,7 @@ export default function RunDashboard({character,starting,collected,all,catalog,f
     </section>
     <div className="run-overview"><div><span>TRACKED ITEMS</span><strong>{all.length}<small>{starting.length} starting · {collected.length} collected</small></strong></div><div><span>STAT COVERAGE</span><strong>{modeled}<small>of {collected.length} collected items modeled</small></strong></div><div><span>STARTING HEALTH</span><strong className="run-health">{character.startingHealth}</strong><small>Reference only · health changes aren’t tracked</small></div></div>
     <details className="run-character-notes"><summary>Character rules & starting loadout</summary><CharacterInfo character={character}/><p className="muted">{character.equipmentNote}</p>{children}</details>
-    <CharacterAbilityControls inventory={all} character={character} abilityState={abilityState} activeProfile={activeProfile} brotherInventories={brotherInventories} onAbilityChange={onAbilityChange} onFormChange={index=>{if(brotherInventories)setComparisonItem(null);onFormChange(index);}}/>
+    <CharacterAbilityControls sharedItemIds={sharedItemIds} inventory={all} character={character} abilityState={abilityState} activeProfile={activeProfile} brotherInventories={brotherInventories} onAbilityChange={onAbilityChange} onFormChange={index=>{if(brotherInventories)setComparisonItem(null);onFormChange(index);}}/>
     <nav className="run-jump-bar" aria-label="Run sections">
       <a href="#coverage-heading">Coverage</a>
       <a href="#inventory-heading">Build</a>

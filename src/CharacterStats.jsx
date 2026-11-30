@@ -1,4 +1,5 @@
 import React from 'react';
+import ShotEffects from './ShotEffects';
 import { STATS, calculateBuild } from './engine';
 import statModel from './data/stat-model.json' with { type: 'json' };
 
@@ -10,6 +11,7 @@ export function CurrentStats({character, items, abilityState, activeProfile, bro
     {build.profiles.map(profile => <div key={profile.name}>
       {build.profiles.length > 1 && <h3>{profile.name}</h3>}
       <dl className="baseline-grid">{STATS.map(stat => <div key={stat}><dt>{stat}</dt><dd>{profile.notApplicableStats?.includes(stat)?'N/A':profile.unmodeledStats?.includes(stat)?<small>Unmodeled</small>:Number.isFinite(profile.stats[stat]) ? `≈${profile.stats[stat].toFixed(2)}` : profile.ranges?.[stat] ? <><span>Random</span><small>{profile.ranges[stat].map(v => v.toFixed(2)).join('–')}</small></> : 'Unverified'}</dd></div>)}</dl>
+      <ShotEffects profile={profile}/>
     </div>)}
     {build.unsupported.length > 0 ? <p className="warning">Partial estimate: {build.unsupported.length} item{build.unsupported.length === 1 ? ' is' : 's are'} not modeled. Their effects may change these totals.</p> : <p className="muted">{build.modeled.length} added item{build.modeled.length === 1 ? '' : 's'} modeled. Update supported character and item effects with the manual controls. Timers and game triggers are manual.</p>}
     {build.paired && <p className="warning">Shared sandbox assumption: every added item is applied to both brothers for comparison. In-game they have separate inventories; shared Speed mechanics are not modeled.</p>}

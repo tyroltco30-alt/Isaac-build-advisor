@@ -127,3 +127,59 @@ Browser acceptance: existing inventory produced gains; reset returned the empty-
 User requested as large a batch as comfortable. Added 25 verified permanent additive rules, moving coverage from 26 to 51. Full item/source/exclusion register: FOURTH_BATCH.md. Kept complex conditional, direct-fire-rate and eye-specific mechanics out of this batch, and deferred Sausage because its item Effects and summary tables disagree on Shot Speed. Preserved historical imported descriptions; visible curated notes clarify Repentance values and omitted health, pickups, status effects and transformations.
 
 Five grouped regressions cover all 25 individual effects and every batch removal, caps/penalties, manual characters, Bethany scaling, Lazarus selected form, persistence, comparison and insights. Corrected a mistaken Samson expected fixture to use nonlinear regular Damage plus flat Bloody Lust. All 52 tests passed; production build passed with the existing nonfatal size advisory. Browser exercised all 25 additions, combined totals, refresh, Binky/Blue Cap removals, Blue Cap comparison, insight updates and the 51-result supported filter. Screenshot: batch-4-browser.png. No new engine branches, dependencies, services or edits to original Lab 4.
+
+
+## Pending GitHub update - November 30, 2026
+
+User resumed local item integration. Do not push or publish until the user requests the later mass update. Published baseline: 155 supported items, commit c4edcc4cbf446e4490dd8ea49b7ff8940e0926a2. Current local coverage: 166.
+
+Batch 6 (11 items): Experimental Treatment #240; Epiphora #368; Void #477; Potato Peeler #487; Death's List #530; Brittle Bones #549; Luna #589; Candy Heart #671; Redemption #673; Soul Locket #686; Keeper's Sack #716.
+
+Added manual counters for actual earned rewards, signed Experimental Treatment outcomes, current Epiphora multiplier, Luna beams this floor, Potato Peeler uses/room effect, Redemption rewards, and qualifying Keeper's Sack spending. Curated Repentance sources and exclusions are recorded per item in src/data/item-effects.json. Rewards are entered by the player; no random outcomes or health costs are generated. Permanent earned rewards remain after removing their source, while Candy Heart and Soul Locket rewards clear on removal for Repentance. Rerolls and room/floor expiration require manual counter updates. Luna controls are available to the other brother/form when either inventory contains Luna. Brittle Bones initializes its pickup reward for Lost and Keeper variants. Shared brother Speed now includes retained raw rewards before the shared cap.
+
+Validation: 89 tests passed, including five new grouped regressions for all eleven previews across the roster, numerical reward fixtures, removal/save/reset, floor/room/spending controls and recipient defaults. Production Pages build passed. No browser acceptance performed for this batch. No GitHub updates made.
+
+Judgment correction: Death's List Range reward uses +0.5 rather than Void's +2.5. Regression fixtures use fractional baseline tear delay (30/11), not rounded 3 attacks/sec. Online AI remains disabled/deferred. Sausage #669 remains deferred because source Shot Speed values conflict.
+
+
+### Batch 6 browser checks - November 30, 2026
+
+Local app on port 5186: entered two Void Damage rewards and one fire-rate reward, removed Void and refreshed; earned controls retained counts and totals were Damage 5.50 / Tears 3.23. Reset cleared earned rewards. Candy Heart three Damage rewards showed 3.80 on Isaac; after removal on The Lost its controls disappeared and Damage returned to 3.50. The Lost picking up Brittle Bones initialized one reward and Tears 3.13; removing it retained that earned reward. These are representative browser checks, not exhaustive acceptance of all eleven controls or paired inventories. Local Vite session 94957 was started for these checks. No GitHub update.
+
+
+### Next batch research started (not implemented)
+
+Checked Repentance-specific IsaacGuru pages on November 30, 2026:
+- Dataminer #481: https://isaacguru.com/wiki/isaac_repentance/c481 ; signed rewards are flat Damage 1, direct fire rate 0.5, Speed/Shot Speed 0.2, Luck 1, Range 2.5. Negative fire-rate underflow wraps to the game maximum; do not reuse Experimental Treatment's unknown-rate guard blindly. Establish exact ordering/removal rules before implementation.
+- Consolation Prize #644: https://isaacguru.com/wiki/isaac_repentance/c644 ; awarded choices flat Damage 1, direct fire rate 0.5, Speed 0.2, Range 2.5. Lowest-stat selection and tie rules still need verification; avoid inferring from displayed values alone.
+- False PHD #654: https://isaacguru.com/wiki/isaac_repentance/c654 ; Damage reward 0.6 per qualifying stat-down normal pill, 1.2 per horse pill; retroactive count includes pills before acquisition. Need damage-stage/removal verification and explicit note that pill penalties are separate/untracked.
+- Blood Oath #569: https://isaacguru.com/wiki/isaac_repentance/c569 ; floor Damage 0.15 * fullHeartsLost^2 and Speed 0.1 * fullHeartsLost, half heart = 0.5. Main wiki Speed table conflicts about full versus half hearts, so use explicit item formula and cross-check before adding. Health, floor duration, damage stage, removal and invulnerability remain to verify.
+
+These four are candidates only, not part of the 166 supported count. Seven more items still need selection for the next batch of eleven. Main wiki direct pages returned HTTP 403; focused search snippets were accessible, and the edition-specific IsaacGuru pages were readable. No implementation or public publication was made for these candidates yet.
+
+
+### Batch 7 in progress - first 4 of 11 implemented locally
+
+Added Consolation Prize #644, False PHD #654, Blood Oath #569 and Inner Child #688. Local numeric coverage is now 170 (published baseline remains 155). This is NOT a completed batch: seven more additions are required. Candidate Dataminer #481 remains deferred pending exact underflow/order behavior; do not claim it is implemented.
+
+Consolation Prize uses manual actual-award counters and permanent retention; no lowest-stat guessing. False PHD uses separate normal/horse stat-down pill counts, regular Damage rewards and loss on removal. Its note explicitly excludes pill penalties; historical counts must be re-entered after reacquisition. Blood Oath uses full-heart equivalents (0.5 for half a heart), quadratic regular Damage and linear Speed; bonuses survive removal but expire manually on a new floor/special clearing transition. Inner Child counts completed revivals, retains Speed after consumption and does not grant unused-life bonuses. Source URLs and omissions are recorded in the registry. Also corrected batch 6 Redemption to retain earned Damage after removal, supported by the Tainted Isaac item interactions page (https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Isaac).
+
+Validation: 94 tests passed; build:pages passed with the existing size advisory. Five grouped new regressions in src/run-rewards-batch.test.js cover numeric fixtures, flat-versus-regular Damage, removal/restore/reset, previews across all 34 characters and retained shared brother Speed. No browser check of these four new controls yet. No GitHub updates.
+
+Additional candidates researched but NOT implemented: Mega Mush #625 (weapon override needs integration, x4 Damage before earned flat bonuses, -1.9 regular Tears and +2 Range); D8 #406 (four independent 0.5-2 multipliers with correct cap/order/persistence); Binge Eater #664 (retroactive food bonuses and temporary Damage, source discrepancy on Speed sign needs resolution); Stye #731 (right-eye effect needs per-eye presentation; source percentages differ 28 vs 28.6). Sources: https://isaacguru.com/wiki/isaac_repentance/c625 , /c406 , /c664 , /c731 and wiki.gg Damage ordering table. Do not add as blanket bonuses or claim complete support without resolving these behaviors. These plus Dataminer and two further candidates could complete the remaining seven; choose based on verified behavior rather than count alone.
+
+
+### User scope change - reroll dice
+
+The user explicitly said dice items that reroll inventory or stats can remain for show. Do not implement D8 or other inventory/stat-reroll dice as numeric rules. They stay searchable descriptions. No D8 implementation had been added. This replaces the earlier candidate plan for D8; the batch remains at four of eleven, 170 supported items. Continue with other items.
+
+
+## November 30, 2026 - Batch 7 completed; publication requested
+
+Completed the remaining seven: Chemical Peel #154, Blood Clot #254, Kidney Stone #440, Mega Mush #625, Binge Eater #664, C Section #678 and Stye #731. Together with Consolation Prize #644, False PHD #654, Blood Oath #569 and Inner Child #688, batch 7 contains eleven additions. Coverage is 177, up from the last published 155: batches 6 and 7 add 22 items in total. The user now explicitly requests publishing this completed batch and preparing a new-chat handoff; this supersedes the earlier local-only instruction for the current update.
+
+Eye effects have separate projectile estimates in totals and comparison, leaving HUD attributes unchanged. Complex special attacks show a specific limitation instead of guessed eye bonuses. Kidney Stone has a decaying multiplier and charging toggle. Mega Mush applies its early Damage multiplier and overrides supported beam cadence; complex/melee interactions remain marked unmodeled. C Section estimates launches using rounded charge frames and a 15/s cap, with known beam override and Polyphemus cancellation; complex combinations remain unmodeled. Binge Eater derives food bonuses from held inventory (including prior foods), allows extra-copy counts and a manual fading Damage bonus, and preserves only the temporary bonus on removal.
+
+Source judgment: wiki.gg's -0.03 Speed per food agrees with the Repentance patch notes; rejected the positive sign in the IsaacGuru summary. Used Stye x1.28 from wiki.gg instead of the conflicting rounded 28.6% summary. Kidney Stone's Repentance stone projectile is 10x Damage, rather than the older 5x description; the stat model tracks barrage rate, not stone DPS. Reroll dice remain description-only at the user's request; D8 was researched but never implemented.
+
+Validation: all 99 tests passed; production Pages build passed. Browser exercised all eleven additions: separate left/right shot totals, Kidney Stone x6/charging, Mega Mush overriding Brimstone, Binge Eater with pre-owned Lunch, C Section launch rate, and all four reward counters. Observed on The Lost: combined eye shots 6.50 left / 4.48 right Damage while HUD stayed 3.50; x6 barrage 16.36 Tears; Mega Mush + Brimstone 14.00 Damage, 1.06 Tears, 8.50 Range; C Section 0.97 launches/s; Blood Oath 2.5 hearts gave 5.10 Damage and 1.25 Speed; Inner Child revival gave 1.20 Speed. These are formula and UI checks, not independent in-game measurements. Detailed rules, sources and exclusions remain in src/data/item-effects.json. Online AI remains disabled/deferred.

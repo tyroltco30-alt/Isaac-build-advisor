@@ -5,7 +5,7 @@ Showcase companion, updated November 30, 2026, built incrementally from Isaac Bu
 ## Current functionality
 
 - Original 719 searchable item IDs and 17 original and 17 tainted character selections; all can start tracked runs.
-- **155 items with numerical stat support**. Per-item rules, sources and exclusions are recorded in src/data/item-effects.json.
+- **177 items with numerical stat or projectile support**. Per-item rules, sources and exclusions are recorded in src/data/item-effects.json.
 - Reusable additive modifiers and ordered damage multiplier/flat-addition stages in `src/data/item-effects.json`.
 - Recalculation from baseline on add/remove/reset; saved builds; supported-item filter.
 - Clean run dashboard with compact inventory cards, expandable effects and character notes, a prominent total-stat panel, and a searchable archive that loads results in groups of 30.
@@ -49,7 +49,7 @@ The original sandbox and Lab 4 submission remain outside this folder and were no
 
 ## Verification limits
 
-All 84 automated tests pass; the production build passes. Latest browser verification covered the redesigned run screen: add/remove, unsupported-item warnings, duplicates, reset, refresh, empty search, filtering and additional results. A narrow-screen check confirmed stacked layout without horizontal overflow. Prior checks covered roster flipping, matching selection and unusual tainted profiles. Full keyboard-only and screen-reader acceptance checks remain outstanding. Numerical expectations are documented formula checks, not independent in-game measurements.
+All 99 automated tests pass; the production build passes. Latest browser verification covered the redesigned run screen: add/remove, unsupported-item warnings, duplicates, reset, refresh, empty search, filtering and additional results. A narrow-screen check confirmed stacked layout without horizontal overflow. Prior checks covered roster flipping, matching selection and unusual tainted profiles. Full keyboard-only and screen-reader acceptance checks remain outstanding. Numerical expectations are documented formula checks, not independent in-game measurements.
 
 Manual state supports Eve, Samson, Tainted Judas and Tainted Samson. Tainted Bethany scales supported gains; saved reminder counters cover clots, locusts and blood charges. Health changes, most transformations and triggers, attack-specific DPS remain outside the model. Jacob and Esau have separate inventories with a selectable pickup recipient. Stat support does not mean full item simulation. Repentance+ additions are excluded.
 

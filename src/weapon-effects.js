@@ -1,6 +1,10 @@
 // Repentance weapon priorities. The values describe the stat/charge rate,
 // while projectile count, blast damage and beam ticks remain separate effects.
-export function weaponProfile(ownedIds, characterId, profileName) {
+export function weaponProfile(ownedIds, characterId, profileName, normalTears = false) {
+  if (normalTears) {
+    const complex = ['149','229','531'].some(id=>ownedIds.has(id)) || ['The Forgotten','Tainted Forgotten'].includes(profileName);
+    return {factor:1,delay:null,damageStages:[],unmodeledStats:complex?['Tears',...(ownedIds.has('149')?['Damage']:[])]:[],normalTears:true};
+  }
   const fetus = ownedIds.has('52');
   const brimstone = ownedIds.has('118');
   const ipecac = ownedIds.has('149');
@@ -30,5 +34,8 @@ export function weaponProfile(ownedIds, characterId, profileName) {
     factor = 1;
     delay = {multiply:2,add:11 + (brimstone ? 20 : 0) + (lung ? 43 : 0)};
   }
-  return {factor,delay,damageStages,unmodeledStats};
+  const cSection = ownedIds.has('678');
+  const fetusCharge = cSection && !brimstone && !innateBeam;
+  if (cSection && (['52','149','229','531','114','168','395','329'].some(id=>ownedIds.has(id)) || boneClub)) unmodeledStats.push('Tears');
+  return {factor,delay,damageStages,unmodeledStats,fetusCharge};
 }

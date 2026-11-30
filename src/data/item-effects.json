@@ -991,6 +991,85 @@
       "method": "Cross-checked against the indexed Repentance item effects or named table entry."
     }
   },
+  "240": {
+    "name": "Experimental Treatment",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Experimental Treatment Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": -1000000,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Experimental Treatment fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": -1000000,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Experimental Treatment Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": -1000000,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        },
+        {
+          "label": "Experimental Treatment Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": -1000000,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Experimental Treatment Shot Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": -1000000,
+          "max": 1000000,
+          "step": 1,
+          "field": "Shot Speed"
+        },
+        {
+          "label": "Experimental Treatment Luck rewards",
+          "type": "number",
+          "default": 0,
+          "min": -1000000,
+          "max": 1000000,
+          "step": 1,
+          "field": "Luck"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 1,
+        "Tears": 0.5,
+        "Range": 2.5,
+        "Speed": 0.2,
+        "Shot Speed": 0.2,
+        "Luck": 1
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Enter signed net stat reward counts from the actual roll. Damage rewards are flat; Tears rewards change fire rate directly. Changes survive removal. Random outcomes, health and transformation are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Experimental_Treatment",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
   "245": {
     "modifiers": {},
     "damageStages": [
@@ -1340,6 +1419,29 @@
       "checked": "2026-11-16",
       "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Eight_Inch_Nails",
       "method": "Cross-checked against the indexed Repentance item effects or named table entry."
+    }
+  },
+  "368": {
+    "name": "Epiphora",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Current Epiphora fire-rate multiplier",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "step": 0.01
+      },
+      "modifiers": {},
+      "model": "epiphora"
+    },
+    "note": "Enter the current multiplier up to 2. Reset after stopping or changing firing direction and when the game resets the effect. Shooting timing, accuracy and special attack overrides are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Epiphora",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
     }
   },
   "369": {
@@ -1717,6 +1819,117 @@
       "method": "Cross-checked against indexed wiki effects and edition markers."
     }
   },
+  "477": {
+    "name": "Void",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Void Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Void fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Void Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        },
+        {
+          "label": "Void Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Void Shot Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Shot Speed"
+        },
+        {
+          "label": "Void Luck rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Luck"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 1,
+        "Tears": 0.5,
+        "Range": 2.5,
+        "Speed": 0.2,
+        "Shot Speed": 0.2,
+        "Luck": 1
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Enter counts of each stat reward actually received from passive-item absorption. Damage is flat and fire rate is direct. Earned stats survive dropping Void. Absorption, stored active-item powers and rerolls are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Void",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
+  "487": {
+    "name": "Potato Peeler",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Potato Peeler successful uses",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Potato Peeler Anemic effect this room",
+          "type": "toggle",
+          "default": false,
+          "field": "anemic"
+        }
+      ],
+      "modifiers": {},
+      "model": "potatoPeeler",
+      "retainAfterRemoval": true
+    },
+    "note": "Count successful uses that consumed a heart container. Each grants +0.2 flat Damage permanently. Set the temporary Anemic Range effect for the current room. Heart costs, familiars and Judas Birthright are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Potato_Peeler",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
   "492": {
     "modifiers": {
       "Luck": 1
@@ -1818,6 +2031,85 @@
       "method": "Cross-checked against the indexed item Effects section or edition-marked stat table."
     }
   },
+  "530": {
+    "name": "Death's List",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Death’s List Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Death’s List fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Death’s List Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        },
+        {
+          "label": "Death’s List Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Death’s List Shot Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Shot Speed"
+        },
+        {
+          "label": "Death’s List Luck rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Luck"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 1,
+        "Tears": 0.5,
+        "Range": 0.5,
+        "Speed": 0.2,
+        "Shot Speed": 0.2,
+        "Luck": 1
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Count stat rewards actually granted for completing a list. Damage is flat, fire rate is direct, and Range is +0.5 per reward. Earned stats survive removal. Enemy order, random reward selection and pickup rewards are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Death%27s_List",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
   "531": {
     "name": "Haemolacria",
     "modifiers": {
@@ -1880,6 +2172,36 @@
       "checked": "2026-11-02",
       "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Boss_(Item_Pool)",
       "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
+    }
+  },
+  "549": {
+    "name": "Brittle Bones",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Brittle Bones qualifying Bone Hearts lost",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1,
+        "pickupDefaultByCharacter": {
+          "10": 1,
+          "12": 1,
+          "tainted-10": 1,
+          "tainted-12": 1
+        }
+      },
+      "modifiers": {},
+      "fireRateAdd": 0.4,
+      "retainAfterRemoval": true
+    },
+    "note": "Count qualifying Bone Hearts lost while holding Brittle Bones. Each grants +0.4 fire rate permanently. New pickups initialize one reward for either Lost or Keeper. Health conversion and bone projectiles are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Brittle_Bones",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
     }
   },
   "555": {
@@ -2074,6 +2396,30 @@
       "checked": "2026-11-18",
       "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Sol",
       "method": "Indexed item Effects sections, edition-marked stat tables and named interactions."
+    }
+  },
+  "589": {
+    "name": "Luna",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Luna beams collected this floor",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "modifiers": {},
+      "model": "luna",
+      "retainAfterRemoval": true
+    },
+    "note": "First beam grants +1 fire rate; later beams grant +0.5. Reset on a new floor. Earned boosts are independent per recipient or form. Room generation, map reveal and Soul Hearts are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Luna",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
     }
   },
   "590": {
@@ -2284,6 +2630,194 @@
       "method": "Imported descriptions cross-checked against indexed wiki Effects or named table rows and Repentance edition markers. Documentary verification, not in-game measurements."
     }
   },
+  "671": {
+    "name": "Candy Heart",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Candy Heart Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Candy Heart fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Candy Heart Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        },
+        {
+          "label": "Candy Heart Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Candy Heart Shot Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Shot Speed"
+        },
+        {
+          "label": "Candy Heart Luck rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Luck"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 0.1,
+        "Tears": 0.05,
+        "Range": 0.25,
+        "Speed": 0.02,
+        "Shot Speed": 0.02,
+        "Luck": 0.1
+      },
+      "retainAfterRemoval": false,
+      "rewardTearsAsStat": true
+    },
+    "note": "Count the actual rewards from qualifying healing. Damage is flat, and Tears rewards use the regular Tears formula. Repentance loses these item-stored bonuses on recalculation after removal. Health pickups and seeded reward selection are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Candy_Heart",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
+  "673": {
+    "name": "Redemption",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Redemption rewards earned",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "modifiers": {
+        "Damage": 1
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Count bonuses actually received on the following floor, rather than pending Devil Room crosses. Soul Hearts and tracking which pickups invalidate a reward are omitted. Earned Damage upgrades survive removal; clear counters if a game reset invalidates them.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Redemption",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes.",
+      "additionalSources": [
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Tainted_Isaac"
+      ]
+    }
+  },
+  "686": {
+    "name": "Soul Locket",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Soul Locket Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Soul Locket fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Soul Locket Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        },
+        {
+          "label": "Soul Locket Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Soul Locket Shot Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Shot Speed"
+        },
+        {
+          "label": "Soul Locket Luck rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Luck"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 0.2,
+        "Tears": 0.1,
+        "Range": 0.5,
+        "Speed": 0.04,
+        "Shot Speed": 0.04,
+        "Luck": 0.2
+      },
+      "retainAfterRemoval": false,
+      "rewardTearsAsStat": true
+    },
+    "note": "Count the actual rewards from qualifying Soul or Black Heart pickups. Damage is flat and Tears rewards use the regular Tears formula. Repentance loses these item-stored bonuses on recalculation after removal. Health and seeded reward selection are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Soul_Locket",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
   "694": {
     "name": "Heartbreak",
     "modifiers": {},
@@ -2422,6 +2956,29 @@
       "method": "Cross-checked against indexed wiki effects and edition markers."
     }
   },
+  "716": {
+    "name": "Keeper's Sack",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Qualifying coins spent with Keeper’s Sack",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "modifiers": {},
+      "model": "keepersSack"
+    },
+    "note": "Enter coins actually spent on qualifying purchases while holding the sack. Each three coins advance a Damage, Range, Speed cycle. Spawned pickups, purchase detection and prices are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Keepers_sack",
+      "method": "Indexed item Effects, edition markers and named removal/persistence notes."
+    }
+  },
   "730": {
     "modifiers": {
       "Damage": 0.75,
@@ -2431,6 +2988,379 @@
   "732": {
     "modifiers": {
       "Damage": 1
+    }
+  },
+  "644": {
+    "name": "Consolation Prize",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Consolation Prize Damage rewards",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "Consolation Prize fire-rate rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Tears"
+        },
+        {
+          "label": "Consolation Prize Speed rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Speed"
+        },
+        {
+          "label": "Consolation Prize Range rewards",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "Range"
+        }
+      ],
+      "modifiers": {},
+      "model": "statRewards",
+      "rewards": {
+        "Damage": 1,
+        "Tears": 0.5,
+        "Speed": 0.2,
+        "Range": 2.5
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Enter the reward actually granted: one count in its matching stat. The game chooses using its current attributes; this tracker does not guess the lowest stat or tie outcome. Damage is flat; fire rate is direct. Earned upgrades survive removal. Pickup rewards are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Consolation_Prize",
+      "method": "Item Effects and Notes checked; damage type cross-checked against Damage order table."
+    }
+  },
+  "654": {
+    "name": "False PHD",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "False PHD qualifying normal pills taken",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "extraControls": [
+        {
+          "label": "False PHD qualifying horse pills taken",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000000,
+          "step": 1,
+          "field": "horse"
+        }
+      ],
+      "modifiers": {},
+      "model": "falsePhd"
+    },
+    "note": "Count qualifying stat-down pills, including those taken before acquiring False PHD: +0.6 regular Damage per normal pill, +1.2 per horse pill. Damage bonuses disappear on removal; re-enter historical counts if reacquired. Pill stat penalties, health, identification and conversions are not tracked, so these counters model only the Damage reward.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/False_PHD",
+      "method": "Item Effects and Notes checked; damage type cross-checked against Damage order table."
+    }
+  },
+  "569": {
+    "name": "Blood Oath",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Blood Oath full hearts actually drained this floor",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      },
+      "modifiers": {},
+      "model": "bloodOath",
+      "retainAfterRemoval": true
+    },
+    "note": "Enter actual full-heart equivalents drained this floor (half a heart = 0.5). Applies +0.15 times hearts squared as regular Damage and +0.1 times hearts as Speed. Reset on the next floor or special bonus-clearing transitions. Bonuses survive removing the item until then. Health costs, invulnerability and on-hit triggers are manual.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Blood_Oath",
+      "method": "Item Effects and Notes checked; damage type cross-checked against Damage order table."
+    }
+  },
+  "688": {
+    "name": "Inner Child",
+    "modifiers": {},
+    "conditional": {
+      "control": {
+        "label": "Inner Child revivals already triggered",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1000000,
+        "step": 1
+      },
+      "modifiers": {
+        "Speed": 0.2
+      },
+      "retainAfterRemoval": true
+    },
+    "note": "Enter completed Inner Child revivals, not unused lives. Each revival grants +0.2 Speed, retained after the consumed item leaves inventory. Set the count before removing the consumed item. Revival health, size, explosion and extra-life priority are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Inner_Child",
+      "method": "Item Effects and Notes checked; damage type cross-checked against Damage order table."
+    }
+  },
+  "154": {
+    "name": "Chemical Peel",
+    "modifiers": {},
+    "note": "Adds +2 flat projectile Damage to left-eye shots. Shown separately under Shot effects; underlying HUD Damage is unchanged. Special weapons and shot-selection probabilities are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Chemical_Peel",
+      "method": "Item Effects, edition differences and interactions checked."
+    },
+    "shotEffect": {
+      "eye": "left",
+      "damageAdd": 2
+    }
+  },
+  "254": {
+    "name": "Blood Clot",
+    "modifiers": {},
+    "note": "Left-eye shots gain +1 flat projectile Damage and +2.75 Range in Repentance. Shown separately under Shot effects. Special weapons and shot-selection probabilities are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Blood_Clot",
+      "method": "Item Effects, edition differences and interactions checked."
+    },
+    "shotEffect": {
+      "eye": "left",
+      "damageAdd": 1,
+      "rangeAdd": 2.75
+    }
+  },
+  "731": {
+    "name": "Stye",
+    "modifiers": {},
+    "note": "Right-eye shots gain x1.28 projectile Damage, +6.5 Range and -0.3 Shot Speed. Shown separately under Shot effects. Cain/Stapler can randomly select eye effects; special weapons are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Stye",
+      "method": "Item Effects, edition differences and interactions checked."
+    },
+    "shotEffect": {
+      "eye": "right",
+      "damageMultiply": 1.28,
+      "rangeAdd": 6.5,
+      "shotSpeedAdd": -0.3
+    }
+  },
+  "440": {
+    "name": "Kidney Stone",
+    "modifiers": {},
+    "note": "Set the current decaying barrage multiplier from 1 to 6. Enable charging while tears are blocked, then turn it off when released. Timers are manual. The stone itself deals 10x Damage in Repentance; projectile damage and special-weapon bursts are outside the stat estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Kidney_Stone",
+      "method": "Item Effects, edition differences and interactions checked."
+    },
+    "conditional": {
+      "control": {
+        "label": "Current Kidney Stone barrage multiplier",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 6,
+        "step": 0.01
+      },
+      "extraControls": [
+        {
+          "label": "Kidney Stone charging (cannot shoot)",
+          "field": "charging",
+          "type": "toggle",
+          "default": false
+        }
+      ],
+      "modifiers": {},
+      "model": "kidneyStone"
+    }
+  },
+  "625": {
+    "name": "Mega Mush",
+    "modifiers": {},
+    "note": "Enable during the 30-second effect: x4 Damage before earned flat bonuses, +2 Range and -1.9 regular Tears. Overrides supported non-tear weapons with normal tears. Melee/complex weapon cadence is explicitly unmodeled. Timer, contact damage, invulnerability and size are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Mega_Mush",
+      "method": "Item Effects, edition differences and interactions checked."
+    },
+    "conditional": {
+      "control": {
+        "label": "Mega Mush active",
+        "type": "toggle",
+        "default": false
+      },
+      "modifiers": {
+        "Tears": -1.9,
+        "Range": 2
+      },
+      "damageStages": [
+        {
+          "order": 4.5,
+          "multiply": 4,
+          "add": 0
+        }
+      ],
+      "normalTears": true
+    }
+  },
+  "664": {
+    "name": "Binge Eater",
+    "modifiers": {},
+    "note": "Food bonuses are derived from your current inventory, including food held before Binge Eater. Use extra-copy counters only for duplicate food copies beyond the catalog entry. Bonuses and -0.03 Speed per food disappear when Binge Eater or that food is removed. Enter the current fading regular Damage bonus (0-3.6) manually; it survives dropping Binge Eater until it fades. Health, pedestal cycling and timers are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Binge_Eater",
+      "method": "Item Effects, edition differences and interactions checked.",
+      "additionalSources": [
+        "https://bindingofisaacrebirth.wiki.gg/wiki/T-Isaac",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/V1.7.5",
+        "https://isaacguru.com/wiki/isaac_repentance/c664"
+      ]
+    },
+    "conditional": {
+      "control": {
+        "label": "Current fading Binge Eater Damage bonus",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 3.6,
+        "step": 0.01
+      },
+      "extraControls": [
+        {
+          "label": "Extra Lunch copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "22",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Dinner copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "23",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Dessert copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "24",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Breakfast copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "25",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Rotten Meat copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "26",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra A Snack copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "346",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Midnight Snack copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "456",
+          "retainAfterRemoval": false
+        },
+        {
+          "label": "Extra Supper copies currently held",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1000,
+          "step": 1,
+          "field": "707",
+          "retainAfterRemoval": false
+        }
+      ],
+      "modifiers": {},
+      "model": "bingeEater",
+      "retainAfterRemoval": true
+    }
+  },
+  "678": {
+    "name": "C Section",
+    "modifiers": {},
+    "note": "Tears shows estimated fetus launches per second: 30 / (ceil(tear delay x3) +1), capped at 15. Damage remains the underlying HUD stat; fetus contact hits are 75% of it, not total DPS. Brimstone retains its beam cadence; complex weapon combinations are marked unmodeled. Homing, contact duration and fetus counts are omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-11-30",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/C_Section",
+      "method": "Item Effects, edition differences and interactions checked."
     }
   }
 }

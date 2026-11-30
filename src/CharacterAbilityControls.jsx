@@ -2,8 +2,8 @@ import React from 'react';
 import {itemControls} from './item-state';
 import {ABILITY_CONTROLS,sanitizeAbilityState} from './character-abilities';
 
-export default function CharacterAbilityControls({character,inventory=[],abilityState,activeProfile,brotherInventories,onAbilityChange,onFormChange}) {
-  const controls=[...(ABILITY_CONTROLS[character.id] || []), ...itemControls(character,inventory,activeProfile)];
+export default function CharacterAbilityControls({character,inventory=[],abilityState,activeProfile,brotherInventories,sharedItemIds,onAbilityChange,onFormChange}) {
+  const controls=[...(ABILITY_CONTROLS[character.id] || []), ...itemControls(character,inventory,activeProfile,abilityState,sharedItemIds)];
   const state=sanitizeAbilityState(character.id,abilityState);
   if(!controls.length && character.id!=='tainted-8' && !brotherInventories) return null;
   return <section className="run-ability-controls" aria-label="Character ability state"><div><span className="eyebrow">CHARACTER STATE</span><h3>Keep the run in sync</h3><p>Update these controls to match your game. Triggers and timers are manual.</p></div>

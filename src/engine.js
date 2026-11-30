@@ -1,5 +1,6 @@
-import {conditionalEffect} from './item-state.js';
+import {conditionalEffect,hasRetainedItemState} from './item-state.js';
 import {weaponProfile} from './weapon-effects.js';
+import {shotEffects} from './shot-effects.js';
 import itemEffects from './data/item-effects.json' with { type: 'json' };
 import {sanitizeAbilityState,syncSharedFormItems} from './character-abilities.js';
 export const STATS = ['Damage', 'Tears', 'Range', 'Speed', 'Shot Speed', 'Luck'];
@@ -30,16 +31,10 @@ export function calculateBuild(character, addedItems, context = {}) {
     const builds = character.statProfiles.map((profile, index) =>
       calculateBuild({...character, statProfiles:[profile]}, inventories[index], {...context, brotherInventories:undefined, activeProfile:index})
     );
-    const speedBonus = inventories.flat().reduce((total, item) =>
-      total + (itemEffect(item)?.modifiers.Speed || 0), 0);
-    const conditionalSpeed = inventories.reduce((total, inventory, index) =>
-      total + inventory.reduce((sum, item) => {
-        const effect = conditionalEffect(item.id, itemEffect(item), sanitizeAbilityState(character.id, context.abilityState), index, new Set(inventory.map(owned => owned.id)), character.id);
-        return sum + (effect?.modifiers.Speed ?? 0) - (itemEffect(item)?.modifiers.Speed ?? 0);
-      }, 0), 0);
+    const speedBonus = builds.reduce((total, build) => total + build.speedModifier, 0);
     const sharedEffects = inventories.flat().map(itemEffect).filter(Boolean);
     const sharedFloor = speedFloor(sharedEffects, new Set(inventories.flat().map(item => item.id)));
-    const sharedSpeed = Math.max(sharedFloor, Math.min(2, 1 + (speedBonus + conditionalSpeed) / 2));
+    const sharedSpeed = Math.max(sharedFloor, Math.min(2, 1 + speedBonus / 2));
     return {
       profiles: builds.map(({profiles:[profile]}) => ({
         ...profile, stats:{...profile.stats, Speed:sharedSpeed}
@@ -57,12 +52,18 @@ export function calculateBuild(character, addedItems, context = {}) {
   // Stable ID order also makes floating-point sums identical across pickup orders.
   const ownedIds = new Set(unique.map(item => item.id));
   const effects = [...unique].sort((a,b) => a.id.localeCompare(b.id, 'en', {numeric:true})).filter(item => item.id !== '330' || !unique.some(owned => owned.id === '561')).map(item => conditionalEffect(item.id, itemEffect(item), ability, context.activeProfile, ownedIds, character.id)).filter(Boolean);
+  const retainedNames = [];
   for (const [id, effect] of Object.entries(itemEffects)) {
-    if (effect.conditional && character.startingItems.includes(effect.name) && !((id === '122' && character.id === '5') || (id === '157' && character.id === '6'))) {
+    if (!effect.conditional || ownedIds.has(id)) continue;
+    const starting = character.startingItems.includes(effect.name);
+    const retained = hasRetainedItemState(id, effect, ability, context.activeProfile, character.id);
+    if ((starting || retained) && !((id === '122' && character.id === '5') || (id === '157' && character.id === '6'))) {
       effects.push(conditionalEffect(id, effect, ability, context.activeProfile, ownedIds, character.id));
+      if (retained && !starting) retainedNames.push(effect.name);
     }
   }
-  if (ownedIds.has('169') && ['245', '2', '153', '678'].some(id => ownedIds.has(id))) {
+  const normalTears = effects.some(effect=>effect.normalTears);
+  if (ownedIds.has('169') && (['245', '2', '153'].some(id => ownedIds.has(id)) || (ownedIds.has('678') && !normalTears))) {
     const polyphemus = effects.find(effect => effect.polyphemus);
     polyphemus.damageStages = [{order:3,multiply:1,add:5}];
   }
@@ -74,7 +75,7 @@ export function calculateBuild(character, addedItems, context = {}) {
   const rangeAfter = effects.reduce((total, effect) => total + (effect.rangeAfter ?? 0), 0);
   const rangeFloor = Math.max(1, ...effects.map(effect => effect.rangeFloor ?? 1));
   const multishotRate = unique.some(item => item.id === '245') ? 1
-    : Math.min(1, ...effects.map(effect => effect.multishotRate ?? 1));
+    : Math.min(1, ...effects.map(effect => effect.polyphemus && ownedIds.has('678') && !normalTears ? 1 : effect.multishotRate ?? 1));
   const fireRateGroups = new Set();
   const rateMultipliers = [multishotRate];
   for (const effect of effects) {
@@ -122,7 +123,8 @@ export function calculateBuild(character, addedItems, context = {}) {
   const selectedProfiles=character.id==='tainted-8' ? [originals[context.activeProfile===1?1:0]] : originals;
   const profiles = selectedProfiles.map(profile => {
     const {mechanics:m,stats:base} = profile;
-    const weapon = weaponProfile(ownedIds, character.id, profile.name);
+    const weapon = weaponProfile(ownedIds, character.id, profile.name, effects.some(effect=>effect.normalTears));
+    const characterRateMultiplier = weapon.normalTears && ['7','tainted-7'].includes(character.id) ? 1 : m.fireRateMultiplier;
     const unmodeledStats = [...new Set([
       ...weapon.unmodeledStats,
       ...(berserk || effects.some(effect => effect.blocksShooting) ? ['Tears'] : []),
@@ -136,7 +138,10 @@ export function calculateBuild(character, addedItems, context = {}) {
     };
     const transform = (stat, value) => {
       if(unmodeledStats.includes(stat)) return null;
-      let result=stat==='Damage' ? damage(value) : stat==='Tears' ? fireRate(value+ups.Tears,m.fireRateMultiplier * itemFireRateMultiplier * weapon.factor,directFireRate,baseFireRateMultiplier) : value+ups[stat];
+      let result=stat==='Damage' ? damage(value) : stat==='Tears' ? fireRate(value+ups.Tears,characterRateMultiplier * itemFireRateMultiplier * weapon.factor,directFireRate,baseFireRateMultiplier) : value+ups[stat];
+      if (stat === 'Tears' && weapon.fetusCharge && result > 0) {
+        result = Math.min(15,30/(Math.max(1,Math.ceil((30/result-1)*3-1e-10))+1));
+      }
       if (stat === 'Tears' && weapon.delay) {
         const beforeDelay = (tearsBaseRate(value+ups.Tears)*baseFireRateMultiplier+directFireRate)
           * m.fireRateMultiplier * negativeRateMultiplier;
@@ -145,6 +150,10 @@ export function calculateBuild(character, addedItems, context = {}) {
       }
       if (stat === 'Range') result = Math.max(rangeFloor, result * rangeMultiplier + rangeAfter);
       if (stat === 'Shot Speed') result *= shotSpeedMultiplier;
+      if (stat === 'Tears' && result <= 0) {
+        if (!unmodeledStats.includes(stat)) unmodeledStats.push(stat);
+        return null;
+      }
       // Tainted Bethany reduces gains above the starting attribute, not Luck.
       // Apply after supported item stages, before effective Speed/Range limits.
       if(character.id==='tainted-15' && stat!=='Luck' && result>base[stat]) result=base[stat]+.75*(result-base[stat]);
@@ -159,9 +168,13 @@ export function calculateBuild(character, addedItems, context = {}) {
       const endpoints = s === 'Tears' ? [-.515,.75] : character.statRanges[s];
       return [s, endpoints.map(v => transform(s,v))];
     })) : null;
-    return {name:profile.name,stats,ranges,notApplicableStats:profile.notApplicableStats,unmodeledStats};
+    return {name:profile.name,stats,ranges,notApplicableStats:profile.notApplicableStats,unmodeledStats,
+      ...shotEffects(effects,ownedIds,character.id,profile.name,stats,ranges)};
   });
-  return {profiles, unsupported:unique.filter(i => !itemEffect(i)), modeled:unique.filter(i => itemEffect(i)), paired:character.id === '16',trackingNote:character.trackingNote};
+  const retainedNote = retainedNames.length ? `Earned stat rewards remain active for ${retainedNames.join(', ')}. Update their counters after an in-game reroll.` : '';
+  const trackingNote = [character.trackingNote,retainedNote].filter(Boolean).join(' ');
+  return {profiles, unsupported:unique.filter(i => !itemEffect(i)), modeled:unique.filter(i => itemEffect(i)),
+    paired:character.id === '16',trackingNote,speedModifier:ups.Speed};
 }
 export function restore(raw, characters, items) {
   try {

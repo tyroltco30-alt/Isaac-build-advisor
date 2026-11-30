@@ -7,18 +7,33 @@ const controlKey = (id, control, profile, characterId) =>
     : itemStateKey(control.stateId ?? id, profile) + (control.field ? `-${control.field}` : '');
 const effectControls = effect => [effect.conditional.control, ...(effect.conditional.extraControls ?? [])];
 
-export function itemControls(character, inventory, profile = 0) {
+export function retainsItemState(id) {
+  return effects[id]?.conditional?.retainAfterRemoval === true;
+}
+
+export function hasRetainedItemState(id, effect, state = {}, profile, characterId) {
+  return effect.conditional?.retainAfterRemoval && effectControls(effect).some(control => {
+    if (control.retainAfterRemoval === false) return false;
+    const value = state[controlKey(id, control, profile, characterId)];
+    return value !== undefined && value !== controlDefault(control, characterId);
+  });
+}
+
+export function itemControls(character, inventory, profile = 0, state = {}, sharedItemIds = []) {
   const owned = new Set(inventory.map(item => item.id));
   const seen = new Set(character.id === '6' ? ['floorHits'] : []);
   return Object.entries(effects).flatMap(([id, effect]) => {
     if (!effect.conditional || (id === '122' && character.id === '5')) return [];
-    if (!owned.has(id) && !character.startingItems.includes(effect.name)) return [];
+    const equipped = owned.has(id) || character.startingItems.includes(effect.name);
+    if (!equipped && !(id === '589' && sharedItemIds.includes(id)) && !hasRetainedItemState(id, effect, state, profile, character.id)) return [];
     return effectControls(effect).flatMap(control => {
+      if (!equipped && control.retainAfterRemoval === false) return [];
       if (control.hiddenForCharacters?.includes(character.id)) return [];
       const key = controlKey(id, control, profile, character.id);
       if (seen.has(key)) return [];
       seen.add(key);
-      return [{...control, key, default:controlDefault(control, character.id), help:effect.note}];
+      return [{...control, key, label:control.label + (equipped ? '' : ' (earned)'),
+        default:controlDefault(control, character.id), help:effect.note}];
     });
   });
 }
@@ -50,15 +65,52 @@ export function initializePickupState(characterId, rawState = {}, ids, profile =
     const effect = effects[id];
     if (!effect?.conditional) continue;
     for (const control of effectControls(effect)) {
-      if (control.pickupDefault === undefined) continue;
+      const pickupDefault = control.pickupDefaultByCharacter?.[characterId] ?? control.pickupDefault;
+      if (pickupDefault === undefined) continue;
       const key = controlKey(id, control, profile, characterId);
-      if (!(key in state)) state[key] = control.pickupDefault;
+      if (!(key in state)) state[key] = pickupDefault;
     }
   }
   return state;
 }
 
 const models = {
+  kidneyStone: (multiplier, characterId, values) => ({fireRateMultiplier:multiplier,blocksShooting:values.charging}),
+  bingeEater: (temporary, characterId, values, camouflaged, condition, ownedIds) => {
+    const counts = Object.fromEntries(['22','23','24','25','26','346','456','707'].map(id =>
+      [id,ownedIds.has('664') ? Number(ownedIds.has(id))+values[id] : 0]));
+    return {modifiers:{Damage:temporary,Tears:0.5*(counts['22']+counts['23']+counts['707']),
+      Range:2.5*(counts['22']+counts['25']+counts['26']),
+      'Shot Speed':0.2*(counts['23']+counts['24']+counts['25']+counts['346']),
+      Luck:counts['346']+counts['456']+counts['707'],
+      Speed:-0.03*Object.values(counts).reduce((a,b)=>a+b,0)},
+      damageStages:[{order:7,multiply:1,add:counts['24']+counts['26']+counts['456']}]};
+  },
+  falsePhd: (normal, characterId, values) => ({modifiers:{Damage:0.6*normal+1.2*values.horse}}),
+  bloodOath: hearts => ({modifiers:{Damage:0.15*hearts**2,Speed:0.1*hearts}}),
+  statRewards: (amount, characterId, values, camouflaged, condition) => {
+    const modifiers = {};
+    for (const [stat, reward] of Object.entries(condition.rewards)) {
+      modifiers[stat] = reward * (stat === 'Damage' ? amount : values[stat]);
+    }
+    const damage = modifiers.Damage;
+    const tears = modifiers.Tears;
+    delete modifiers.Damage;
+    if (!condition.rewardTearsAsStat) delete modifiers.Tears;
+    return {modifiers,fireRateAdd:condition.rewardTearsAsStat ? 0 : tears,
+      damageStages:[{order:7,multiply:1,add:damage}]};
+  },
+  potatoPeeler: (uses, characterId, values, camouflaged, condition, ownedIds) => ({
+    modifiers:{Range:values.anemic && !ownedIds.has('214') ? 1.5 : 0},
+    damageStages:[{order:7,multiply:1,add:0.2*uses}],
+  }),
+  luna: beams => ({fireRateAdd:beams > 0 ? 1 + 0.5*(beams-1) : 0}),
+  epiphora: multiplier => ({fireRateMultiplier:multiplier}),
+  keepersSack: coins => {
+    const steps = Math.floor(coins/3);
+    return {modifiers:{Damage:0.5*Math.floor((steps+2)/3),
+      Range:0.25*Math.floor((steps+1)/3),Speed:0.03*Math.floor(steps/3)}};
+  },
   taurus: (bonus, characterId, values) => ({modifiers:{Speed:-0.3+bonus},blocksShooting:values.rage}),
   camo: (hidden, characterId, values) => characterId === 'tainted-14' ? {} : ({
     modifiers:{Speed:hidden ? 0.5 : 0},
@@ -108,6 +160,7 @@ export function conditionalEffect(id, effect, state, profile, ownedIds, characte
     fireRateMultiplier:amount > 0 ? condition.fireRateMultiplier : 1,
     fireRateGroup:amount > 0 ? condition.fireRateGroup : undefined,
     blocksShooting:condition.blocksShooting && amount > 0,
+    normalTears:condition.normalTears && amount > 0,
     damageStages:amount > 0 ? condition.damageStages : [],
   };
   if (condition.afterDamageScale) {
@@ -115,5 +168,5 @@ export function conditionalEffect(id, effect, state, profile, ownedIds, characte
     delete modifiers.Damage;
   }
   const camouflaged = ownedIds.has('497') && state[itemStateKey('497', profile)] === true;
-  return condition.model ? {...resolved,...models[condition.model](amount, characterId, values, camouflaged)} : resolved;
+  return condition.model ? {...resolved,...models[condition.model](amount, characterId, values, camouflaged, condition, ownedIds)} : resolved;
 }
