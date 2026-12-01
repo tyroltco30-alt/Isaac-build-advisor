@@ -1,5 +1,7 @@
 import React from 'react';
 import ShotEffects from './ShotEffects';
+import ActiveAttacks from './ActiveAttacks';
+import ProjectileAttacks from './ProjectileAttacks';
 import {compareItem} from './item-comparison';
 import {itemEffect} from './engine';
 import {pickupAdvice} from './pickup-advice';
@@ -36,13 +38,17 @@ export default function ItemComparison({character,inventory,item,abilityState,ac
       <table><caption className="comparison-caption">{profile.name}: estimated pickup comparison</caption><thead><tr><th scope="col">Stat</th><th scope="col">Current</th><th scope="col">With item</th><th scope="col">Change</th></tr></thead><tbody>{profile.rows.map(row=><tr key={row.stat}><th scope="row">{row.stat}</th><td>{value(row,'before')}</td><td>{comparison.supported?value(row,'after'):'Unknown'}</td><td className={comparison.supported&&row.kind==='number'&&row.delta!==0?(row.delta>0?'stat-increase':'stat-decrease'):''}>{change(row,comparison.supported)}</td></tr>)}</tbody></table>
       <ShotEffects profile={profile.shotsBefore} title="Current shot effects"/>
       <ShotEffects profile={profile.shotsAfter} title="Shot effects with this item"/>
+      <ActiveAttacks profile={profile.shotsBefore} title="Current active-item attacks"/>
+      <ActiveAttacks profile={profile.shotsAfter} title="Active-item attacks with this item"/>
+      <ProjectileAttacks profile={profile.shotsBefore} title="Current conditional attack damage"/>
+      <ProjectileAttacks profile={profile.shotsAfter} title="Conditional attack damage with this item"/>
     </div>)}
     {comparison.profiles.some(profile=>profile.rows.some(row=>row.kind==='range')) && <p className="comparison-help">Random values are possible ranges, not your observed run stats. The change depends on the actual roll.</p>}
     {effect?.note && <p className="effect-note">{effect.note}</p>}
     {brotherInventories && <p className="comparison-help">Pickup recipient: {activeProfile===1?'Esau':'Jacob'}. The table includes any shared Speed change.</p>}
     {comparison.paired && <p className="warning">Shared sandbox assumption: this preview applies the item to both brothers. Their in-game inventories are separate.</p>}
     {comparison.trackingNote && <p className="comparison-help">{comparison.trackingNote}</p>}
-    <p className="comparison-help">Includes supported stat effects only. Unchanged totals can reflect a cap or an effect outside the model. Health, special attacks and synergies may be missing.</p>
+    <p className="comparison-help">Includes supported stats and separate attack estimates. Unchanged HUD totals can reflect a cap or a separate attack effect. Health, unverified attacks and most synergies may be missing.</p>
     <button className="comparison-add" disabled={comparison.owned} onClick={()=>onAdd(item)}>{comparison.owned?'Already in your build':`Add ${item.name} to build`}</button>
   </section>;
 }

@@ -3,10 +3,12 @@
 export function shotEffects(effects, ownedIds, characterId, profileName, stats, ranges) {
   const rules=effects.map(effect=>effect.shotEffect).filter(Boolean);
   if (!rules.length) return {};
-  const special=['52','118','149','229','531','678','114','68','395','329','168'].some(id=>ownedIds.has(id))
+  const special=['52','118','149','229','531','678','114','68','395','329','168','69','132','579'].some(id=>ownedIds.has(id))
+    || effects.some(effect=>effect.projectileAttack)
     || ['7','tainted-7','11','tainted-11'].includes(characterId)
     || ['The Forgotten','Tainted Forgotten','Tainted Soul'].includes(profileName);
   if(special) return {shotNote:'Eye-specific projectile bonuses for this special attack are not modeled. HUD attributes above exclude those bonuses.'};
+  if(ownedIds.has('155') && rules.length>1) return {shotNote:'The Peeper combined with other eye effects is not modeled. HUD attributes above exclude the projectile bonuses.'};
   const shotVariants=['left','right'].map(eye=>{
     const selected=rules.filter(rule=>rule.eye===eye);
     const add=key=>selected.reduce((total,rule)=>total+(rule[key]??0),0);

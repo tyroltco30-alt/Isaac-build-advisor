@@ -5,6 +5,7 @@ const explosivePickups = new Map([
   ['149', 'Its shots can explode close enough to hit you.'],
   ['168', 'Its guided missiles can catch you in the blast.'],
   ['257', 'Its tears can explode on impact with a nearby enemy.'],
+  ['401', 'Its attached tears can explode close enough to hurt you.'],
 ]);
 const blastProtection = new Set(['223', '375']);
 const lostCharacters = new Set(['10', 'tainted-10']);

@@ -1,6 +1,8 @@
 import {conditionalEffect,hasRetainedItemState} from './item-state.js';
 import {weaponProfile} from './weapon-effects.js';
 import {shotEffects} from './shot-effects.js';
+import {activeAttacks} from './active-attacks.js';
+import {projectileAttacks} from './projectile-attacks.js';
 import itemEffects from './data/item-effects.json' with { type: 'json' };
 import {sanitizeAbilityState,syncSharedFormItems} from './character-abilities.js';
 export const STATS = ['Damage', 'Tears', 'Range', 'Speed', 'Shot Speed', 'Luck'];
@@ -169,7 +171,9 @@ export function calculateBuild(character, addedItems, context = {}) {
       return [s, endpoints.map(v => transform(s,v))];
     })) : null;
     return {name:profile.name,stats,ranges,notApplicableStats:profile.notApplicableStats,unmodeledStats,
-      ...shotEffects(effects,ownedIds,character.id,profile.name,stats,ranges)};
+      ...shotEffects(effects,ownedIds,character.id,profile.name,stats,ranges),
+      activeAttacks:activeAttacks(effects,ownedIds,character.id,profile.name,stats,ranges),
+      projectileAttacks:projectileAttacks(effects,ownedIds,character.id,profile.name,stats,ranges)};
   });
   const retainedNote = retainedNames.length ? `Earned stat rewards remain active for ${retainedNames.join(', ')}. Update their counters after an in-game reroll.` : '';
   const trackingNote = [character.trackingNote,retainedNote].filter(Boolean).join(' ');

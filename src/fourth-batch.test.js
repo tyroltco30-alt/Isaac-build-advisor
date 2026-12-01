@@ -25,7 +25,6 @@ test('25 fourth-batch entries have edition-specific effects, sources and omissio
  assert.equal(ids.length,25);
  for(const id of ids){const effect=itemEffect(item(id));assert.deepEqual(effect.modifiers,expected[id]);assert.equal(effect.verification.edition,'Repentance');assert.equal(effect.verification.checked,'2026-11-02');assert.match(effect.verification.source,/^https:\/\/bindingofisaacrebirth\.wiki\.gg\/wiki\//);assert.ok(effect.note.length>50);}
  assert.equal(itemEffect(item('455')).modifiers.Luck,undefined);
- assert.equal(itemEffect(item('669')),null); // Conflicting Shot Speed sources remain unresolved.
 });
 
 test('every new item and every batch removal matches independent six-stat fixtures',()=>{

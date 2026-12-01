@@ -11,7 +11,7 @@ const advice = (id, inventory, candidate, context) =>
   pickupAdvice(character(id), inventory.map(item), item(candidate), context);
 
 test('self-damage warnings depend on character, ownership, and blast protection', () => {
-  for (const candidate of ['52', '149', '168', '257']) {
+  for (const candidate of ['52', '149', '168', '257', '401']) {
     assert.equal(advice('10', [], candidate).level, 'Avoid');
     assert.equal(advice('tainted-10', [], candidate).level, 'Avoid');
     assert.equal(advice('0', [], candidate).level, 'Use caution');

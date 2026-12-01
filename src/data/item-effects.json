@@ -3362,5 +3362,605 @@
       "source": "https://bindingofisaacrebirth.wiki.gg/wiki/C_Section",
       "method": "Item Effects, edition differences and interactions checked."
     }
+  },
+  "35": {
+    "name": "The Necronomicon",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 0,
+      "damageAdd": 40,
+      "unit": "per enemy in the room",
+      "note": "Base room damage. Missing Page 2 adds 40 when held. A Missing Page trinket, duplicate copies, wisps and transformations are not tracked.",
+      "necronomicon": true
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Base room damage. Missing Page 2 adds 40 when held. A Missing Page trinket, duplicate copies, wisps and transformations are not tracked.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c35",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "38": {
+    "name": "Tammy's Head",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 25,
+      "unit": "per tear hit",
+      "note": "Normal-tear estimate: HUD Damage + 25 for each of 10 radial tears. Does not assume all tears hit. Tear-replacing weapons and tear-effect damage synergies are not modeled."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Normal-tear estimate: HUD Damage + 25 for each of 10 radial tears. Does not assume all tears hit. Tear-replacing weapons and tear-effect damage synergies are not modeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c38",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "49": {
+    "name": "Shoop da Whoop!",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 0,
+      "unit": "per laser tick",
+      "note": "Uses 2 x HUD Damage per tick, up to 13 hits in the base attack. No total-hit or DPS estimate is assumed; inherited tear synergies are not modeled."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Uses 2 x HUD Damage per tick, up to 13 hits in the base attack. No total-hit or DPS estimate is assumed; inherited tear synergies are not modeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c49",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "86": {
+    "name": "Monstro's Tooth",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 0,
+      "damageAdd": 120,
+      "unit": "per enemy hit by the stomp",
+      "note": "Targeting, obstacles and self-damage are not simulated; Monstro can target Isaac in an empty room."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Targeting, obstacles and self-damage are not simulated; Monstro can target Isaac in an empty room.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c86",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "171": {
+    "name": "Spider Butt",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 0,
+      "damageAdd": 10,
+      "unit": "per enemy in the room",
+      "note": "Slow duration and spawned blue spiders are not simulated."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Slow duration and spawned blue spiders are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c171",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "186": {
+    "name": "Blood Rights",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 0,
+      "damageAdd": 40,
+      "unit": "per enemy in the room",
+      "note": "Costs one heart initially, then half a heart on repeated uses in the room. Health costs and damage triggers are not simulated. Missing Page 2 adds 40 when held; trinkets and duplicate copies are not tracked. Repentance+ fire-rate bonuses are excluded.",
+      "necronomicon": true
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Costs one heart initially, then half a heart on repeated uses in the room. Health costs and damage triggers are not simulated. Missing Page 2 adds 40 when held; trinkets and duplicate copies are not tracked. Repentance+ fire-rate bonuses are excluded.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c186",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "213": {
+    "name": "Lost Contact",
+    "modifiers": {
+      "Shot Speed": -0.15
+    },
+    "note": "Models the -0.15 Shot Speed penalty. Shielded-tear collision and projectile blocking are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c213",
+      "method": "Edition-specific Description section."
+    }
+  },
+  "295": {
+    "name": "Magic Fingers",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 10,
+      "unit": "per enemy in the room",
+      "note": "Uses 2 x HUD Damage + 10 per activation. Coin costs are not deducted; special attack combinations are not modeled."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Uses 2 x HUD Damage + 10 per activation. Coin costs are not deducted; special attack combinations are not modeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c295",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "323": {
+    "name": "Isaac's Tears",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 5,
+      "unit": "per tear hit",
+      "note": "Normal-tear estimate: HUD Damage + 5 for each of 8 radial tears. Does not assume all tears hit. Tear-based charging and special tear synergies are not modeled."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Normal-tear estimate: HUD Damage + 5 for each of 8 radial tears. Does not assume all tears hit. Tear-based charging and special tear synergies are not modeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c323",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "352": {
+    "name": "Glass Cannon",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 10,
+      "damageAdd": 10,
+      "unit": "per projectile hit",
+      "note": "Uses 10 x HUD Damage + 10. Breakage, extra health loss, room Anemic, knockback, recharge and tear synergies are not simulated. Replace with Broken Glass Cannon manually when broken."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Uses 10 x HUD Damage + 10. Breakage, extra health loss, room Anemic, knockback, recharge and tear synergies are not simulated. Replace with Broken Glass Cannon manually when broken.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c352",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "638": {
+    "name": "Eraser",
+    "modifiers": {},
+    "activeAttack": {
+      "damageMultiply": 0,
+      "damageAdd": 15,
+      "unit": "per boss hit",
+      "note": "Normal enemies are erased rather than taking this boss-damage estimate. Erased species, fatal boss erasures and once-per-floor recharge are not simulated."
+    },
+    "note": "Separate active-item attack estimate; no HUD stat increase. Normal enemies are erased rather than taking this boss-damage estimate. Erased species, fatal boss erasures and once-per-floor recharge are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c638",
+      "method": "Edition-specific item description and documented interactions; not in-game measurements."
+    }
+  },
+  "150": {
+    "name": "Tough Love",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 3.2,
+      "damageAdd": 0,
+      "unit": "per tooth tear hit",
+      "note": "Only tooth shots deal 3.2 x HUD Damage. Other shots retain their normal damage. Luck-based frequency, overlapping procs and DPS are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. Only tooth shots deal 3.2 x HUD Damage. Other shots retain their normal damage. Luck-based frequency, overlapping procs and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c150",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "155": {
+    "name": "The Peeper",
+    "modifiers": {},
+    "shotEffect": {
+      "eye": "left",
+      "damageMultiply": 1.35
+    },
+    "note": "Repentance left-eye projectile damage x1.35, separate from HUD Damage. Familiar contact damage and blocking are not simulated. Special weapons, other eye effects and Scooper interactions remain unmodeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c155",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "261": {
+    "name": "Proptosis",
+    "modifiers": {
+      "Damage": 0.5
+    },
+    "projectileAttack": {
+      "damageMultiply": 3,
+      "unit": "per normal tear hit at the selected age",
+      "note": "Regular +0.5 HUD Damage, then projectile damage fades linearly from 3x at 0 frames to 0 at 48 frames (0.8 seconds). Tear age is a manual snapshot, not an automatic timer. Actual travel distance, effective Range and special weapon synergies are not modeled."
+    },
+    "conditional": {
+      "control": {
+        "label": "Proptosis tear age (frames, 60 fps)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 48,
+        "step": 1
+      },
+      "modifiers": {},
+      "model": "proptosis"
+    },
+    "note": "Repentance +0.5 regular Damage and separate fading normal-tear damage. Set tear age manually: 0 frames gives 3x, 32 gives 1x, 48 gives 0. Effective travel Range and special attacks are not modeled.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c261",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement.",
+      "sources": [
+        "https://isaacguru.com/wiki/isaac_repentance/c261",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Proptosis"
+      ]
+    }
+  },
+  "374": {
+    "name": "Holy Light",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 3,
+      "damageAdd": 0,
+      "unit": "per holy beam hit",
+      "note": "Triggered holy beams deal 3 x HUD Damage, separately from the tear that triggers them. Proc chance, radius, combined procs, transformations and DPS are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. Triggered holy beams deal 3 x HUD Damage, separately from the tear that triggers them. Proc chance, radius, combined procs, transformations and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c374",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "452": {
+    "name": "Varicose Veins",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 25,
+      "unit": "per tear in the damage-triggered ring",
+      "note": "When hit, fires 10 radial tears with HUD Damage + 25 per tear. Does not assume all tears hit. Health loss, Anemic, damage triggers, special weapons and tear synergies are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. When hit, fires 10 radial tears with HUD Damage + 25 per tear. Does not assume all tears hit. Health loss, Anemic, damage triggers, special weapons and tear synergies are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c452",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "496": {
+    "name": "Euthanasia",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 3,
+      "damageAdd": 0,
+      "unit": "per needle hit on a boss or mini-boss",
+      "note": "Boss needle damage is 3 x HUD Damage. Ordinary enemies can be killed instantly instead. Instant kills, burst needles, luck-based frequency, transformations and DPS are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. Boss needle damage is 3 x HUD Damage. Ordinary enemies can be killed instantly instead. Instant kills, burst needles, luck-based frequency, transformations and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c496",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "502": {
+    "name": "Large Zit",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 0,
+      "unit": "per creep-shot hit",
+      "note": "Extra creep shots deal 2 x HUD Damage. Slowing, white creep, random frequency, damage-triggered directions and tear interactions are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. Extra creep shots deal 2 x HUD Damage. Slowing, white creep, random frequency, damage-triggered directions and tear interactions are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c502",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "506": {
+    "name": "Backstabber",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 0,
+      "unit": "per qualifying rear tear hit",
+      "note": "Only qualifying hits to a moving enemy from behind deal 2 x HUD Damage. Stationary enemies do not receive this bonus. Facing, bleeding, creep and enemy movement are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. Only qualifying hits to a moving enemy from behind deal 2 x HUD Damage. Stationary enemies do not receive this bonus. Facing, bleeding, creep and enemy movement are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c506",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "533": {
+    "name": "Trisagion",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.33,
+      "damageAdd": 0,
+      "unit": "per beam contact tick",
+      "note": "A beam tick deals 33% of HUD Damage and can hit repeatedly. HUD Damage stays unchanged. Contact duration, total ticks, Shot Speed-dependent hit counts, special weapon combinations and DPS are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. A beam tick deals 33% of HUD Damage and can hit repeatedly. HUD Damage stays unchanged. Contact duration, total ticks, Shot Speed-dependent hit counts, special weapon combinations and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c533",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "540": {
+    "name": "Flat Stone",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.25,
+      "damageAdd": 0,
+      "unit": "per splash hit",
+      "note": "A bounce splash deals 25% of HUD Damage. Direct tear damage remains separate. Bounce counts, travel distance, radius, tear-effect combinations and DPS are not simulated."
+    },
+    "note": "Conditional projectile estimate, not a HUD stat bonus. A bounce splash deals 25% of HUD Damage. Direct tear damage remains separate. Bounce counts, travel distance, radius, tear-effect combinations and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c540",
+      "method": "Read edition-specific item Description. Documentary check, not an in-game measurement."
+    }
+  },
+  "669": {
+    "name": "Sausage",
+    "modifiers": {
+      "Damage": 0.5,
+      "Tears": 0.5,
+      "Range": 2.5,
+      "Speed": 0.2,
+      "Shot Speed": 0.16,
+      "Luck": 1
+    },
+    "note": "Uses +0.16 Shot Speed from the wiki item Effects section and Shot Speed table. Imported description and IsaacGuru summary say +0.2; those conflicting summaries are not used here. Health/full heal and Devil/Angel/Planetarium chance are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://bindingofisaacrebirth.wiki.gg/wiki/Sausage",
+      "method": "Indexed wiki Effects and Shot Speed table agree on +0.16. Explicitly resolved conflicting imported/IsaacGuru +0.2 summaries in favor of the project wiki source of truth.",
+      "sources": [
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Sausage",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Shot_Speed",
+        "https://isaacguru.com/wiki/isaac_repentance/c669"
+      ]
+    }
+  },
+  "104": {
+    "name": "The Parasite",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.5,
+      "damageAdd": 0,
+      "unit": "per child tear hit",
+      "note": "Normal tears with more than 1 Damage split into two children, each with half the parent damage and half its remaining range. Below the threshold, no split is estimated. Impact distance, remaining Range, repeated splitting and combined tear effects are not simulated.",
+      "minSourceDamageExclusive": 1
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Normal tears with more than 1 Damage split into two children, each with half the parent damage and half its remaining range. Below the threshold, no split is estimated. Impact distance, remaining Range, repeated splitting and combined tear effects are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c104",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "244": {
+    "name": "Tech.5",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per extra laser hit",
+      "note": "The extra laser deals current HUD Damage per hit alongside normal tears. Random firing frequency, glitch effects, inherited synergies, piercing totals and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. The extra laser deals current HUD Damage per hit alongside normal tears. Random firing frequency, glitch effects, inherited synergies, piercing totals and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c244",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "308": {
+    "name": "Aquarius",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.66,
+      "damageAdd": 0,
+      "unit": "per creep tick",
+      "note": "Repentance creep deals 66% of current HUD Damage per tick. Ground contact, inherited tear procs, overlap, movement and total contact time are not simulated. This is not a HUD Damage bonus."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Repentance creep deals 66% of current HUD Damage per tick. Ground contact, inherited tear procs, overlap, movement and total contact time are not simulated. This is not a HUD Damage bonus.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c308",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "350": {
+    "name": "Toxic Shock",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 0,
+      "unit": "per room-entry poison tick",
+      "note": "Room-entry poison deals 2 x current HUD Damage per tick, normally four ticks. Room-entry timing and enemy survival are not simulated; no full-duration total is assumed. Kill creep is omitted."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Room-entry poison deals 2 x current HUD Damage per tick, normally four ticks. Room-entry timing and enemy survival are not simulated; no full-duration total is assumed. Kill creep is omitted.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c350",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "400": {
+    "name": "Spear Of Destiny",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 2,
+      "damageAdd": 0,
+      "unit": "per spear contact tick",
+      "note": "Spear contact deals 2 x current HUD Damage per tick. This is separate from tears. Direction, fear, contact duration, attack synergies and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Spear contact deals 2 x current HUD Damage per tick. This is separate from tears. Direction, fear, contact duration, attack synergies and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c400",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "401": {
+    "name": "Explosivo",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 60,
+      "unit": "per sticky-tear explosion",
+      "note": "The explosion deals current HUD Damage + 60; holding Mr. Mega raises the flat bonus to 110. Repentance sticking-hit damage is separate. Explosions can hurt Isaac. Attachment chance, detachment, fuse time, blast radius and combined procs are not simulated.",
+      "damageAddByItem": {
+        "106": 110
+      }
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. The explosion deals current HUD Damage + 60; holding Mr. Mega raises the flat bonus to 110. Repentance sticking-hit damage is separate. Explosions can hurt Isaac. Attachment chance, detachment, fuse time, blast radius and combined procs are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c401",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "459": {
+    "name": "Sinus Infection",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per attached-booger tick",
+      "note": "Each attached booger deals current HUD Damage once per second and normally lasts 10 seconds in Repentance. This panel does not track existing boogers, attachment chance, duration, stacking or DPS."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Each attached booger deals current HUD Damage once per second and normally lasts 10 seconds in Repentance. This panel does not track existing boogers, attachment chance, duration, stacking or DPS.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c459",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "494": {
+    "name": "Jacob's Ladder",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.5,
+      "damageAdd": 0,
+      "unit": "per electrical spark hit",
+      "note": "Each spark deals half of current HUD Damage. Chains, repeated hits, wet-floor distance and targeting are not simulated. An enemy hit by the triggering tear does not take that tear's resulting chain damage."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Each spark deals half of current HUD Damage. Chains, repeated hits, wet-floor distance and targeting are not simulated. An enemy hit by the triggering tear does not take that tear's resulting chain damage.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c494",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "524": {
+    "name": "Technology Zero",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.3,
+      "damageAdd": 0,
+      "unit": "per electrical connection tick",
+      "note": "Repentance connections deal 30% of current HUD Damage per tick. Connection counts, contact duration, allied tears, repeated hits and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Repentance connections deal 30% of current HUD Damage per tick. Connection counts, contact duration, allied tears, repeated hits and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c524",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "553": {
+    "name": "Mucormycosis",
+    "modifiers": {},
+    "projectileAttack": {
+      "components": [
+        {
+          "label": "spore burst",
+          "damageMultiply": 0,
+          "damageAdd": 5,
+          "unit": "per burst",
+          "note": "Spores burst for a fixed 5 damage and inflict poison that deals current HUD Damage per tick. Burst and poison values are separate, not added into one hit. Fuse time, chance, spread, number of poison ticks, transformations, inherited effects and DPS are not simulated. Spores do not hurt Isaac."
+        },
+        {
+          "label": "poison",
+          "damageMultiply": 1,
+          "damageAdd": 0,
+          "unit": "per poison tick",
+          "note": "Spores burst for a fixed 5 damage and inflict poison that deals current HUD Damage per tick. Burst and poison values are separate, not added into one hit. Fuse time, chance, spread, number of poison ticks, transformations, inherited effects and DPS are not simulated. Spores do not hurt Isaac."
+        }
+      ]
+    },
+    "note": "Separate burst and poison estimates; no HUD stat increase. Spores burst for a fixed 5 damage and inflict poison that deals current HUD Damage per tick. Burst and poison values are separate, not added into one hit. Fuse time, chance, spread, number of poison ticks, transformations, inherited effects and DPS are not simulated. Spores do not hurt Isaac.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c553",
+      "sources": [
+        "https://isaacguru.com/wiki/isaac_repentance/c553",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Mucormycosis"
+      ],
+      "method": "Edition-specific Description gives fixed 5-damage burst and poison equal to Isaac Damage. Wiki Effects cross-checks the burst and omitted secondary spores."
+    }
+  },
+  "643": {
+    "name": "Revelation",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per holy laser tick",
+      "note": "The additional holy laser deals current HUD Damage per tick, up to 15 hits in the base attack. Health, flight, the fixed 2.35-second charge, aiming, inherited synergies and total hit counts are not simulated. The ordinary tear rate is unchanged in this estimate."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. The additional holy laser deals current HUD Damage per tick, up to 15 hits in the base attack. Health, flight, the fixed 2.35-second charge, aiming, inherited synergies and total hit counts are not simulated. The ordinary tear rate is unchanged in this estimate.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c643",
+      "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
+    }
   }
 }

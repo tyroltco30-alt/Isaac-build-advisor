@@ -75,6 +75,7 @@ export function initializePickupState(characterId, rawState = {}, ids, profile =
 }
 
 const models = {
+  proptosis: frames => ({projectileDamageMultiplier:3*Math.max(0,1-frames/48)}),
   kidneyStone: (multiplier, characterId, values) => ({fireRateMultiplier:multiplier,blocksShooting:values.charging}),
   bingeEater: (temporary, characterId, values, camouflaged, condition, ownedIds) => {
     const counts = Object.fromEntries(['22','23','24','25','26','346','456','707'].map(id =>

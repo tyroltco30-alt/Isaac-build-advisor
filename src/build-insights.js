@@ -35,6 +35,9 @@ export function buildInsights(character,inventory,context={}) {
     limits.push(`${build.unsupported.length} tracked item${build.unsupported.length===1?' is':'s are'} outside the stat model: ${names}${build.unsupported.length>3?`, plus ${build.unsupported.length-3} more`:''}. These effects may change the build’s strengths and trade-offs.`);
   }
   if(character.statRanges) limits.push('Random starting stats are ranges, not measurements of your actual run.');
+  if(build.profiles.some(profile=>profile.shotNote || profile.projectileAttacks?.length || profile.activeAttacks?.length)) {
+    limits.push('HUD stat gains exclude separate projectile and active-item attack estimates. Review those effects under estimated totals; unchanged HUD stats do not mean an item has no benefit.');
+  }
   if(build.paired) limits.push('Shared inventory assumption: added items are applied to both brothers. In-game ownership is not tracked separately.');
   if(build.trackingNote) limits.push(build.trackingNote);
   limits.push('Health, special-attack DPS, transformations and most synergies are not assessed. Higher stats alone do not guarantee a stronger run.');
