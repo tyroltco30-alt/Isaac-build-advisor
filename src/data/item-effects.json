@@ -3962,5 +3962,249 @@
       "source": "https://isaacguru.com/wiki/isaac_repentance/c643",
       "method": "Read edition-specific Description and relevant wiki edition markers/interactions. Documentary verification, not in-game measurements."
     }
+  },
+  "103": {
+    "name": "The Common Cold",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per poison tick",
+      "note": "A successful poison tear applies two ticks, each equal to current HUD Damage. The initial tear hit is separate. Trigger chance, poison timing, refreshes, other poison effects and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. A successful poison tear applies two ticks, each equal to current HUD Damage. The initial tear hit is separate. Trigger chance, poison timing, refreshes, other poison effects and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c103",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "305": {
+    "name": "Scorpio",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per poison tick",
+      "note": "Ordinary tears apply poison with two ticks, each equal to current HUD Damage. The initial tear hit is separate. Poison timing, refreshes, other poison effects and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Ordinary tears apply poison with two ticks, each equal to current HUD Damage. The initial tear hit is separate. Poison timing, refreshes, other poison effects and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c305",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "393": {
+    "name": "Serpent's Kiss",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per poison tick",
+      "note": "Each poison tick equals current HUD Damage. Tear poison normally ticks twice; contact poison ticks six times. Trigger chance, contact damage, Black Heart drops, poison refreshes and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Each poison tick equals current HUD Damage. Tear poison normally ticks twice; contact poison ticks six times. Trigger chance, contact damage, Black Heart drops, poison refreshes and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c393",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "495": {
+    "name": "Ghost Pepper",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 3,
+      "damageAdd": 0,
+      "unit": "per flame hit",
+      "note": "A blue flame deals 3x to 6x current HUD Damage depending on its size. The interval describes flame-size variation, not an average or a hit total. Trigger chance, flame age, projectile blocking, inherited effects and DPS are not simulated.",
+      "damageMultiplyRange": [
+        3,
+        6
+      ]
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. A blue flame deals 3x to 6x current HUD Damage depending on its size. The interval describes flame-size variation, not an average or a hit total. Trigger chance, flame age, projectile blocking, inherited effects and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c495",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "616": {
+    "name": "Bird's Eye",
+    "modifiers": {},
+    "projectileAttack": {
+      "components": [
+        {
+          "damageMultiply": 4,
+          "damageAdd": 0,
+          "unit": "per flame hit at full durability",
+          "note": "The first damage state is 4x HUD Damage. The three rows are alternative durability states, not simultaneous hits. Blocking also wears out the fire; hit counts, trigger chance, time, combined procs and DPS are not simulated.",
+          "label": "full durability"
+        },
+        {
+          "damageMultiply": 3,
+          "damageAdd": 0,
+          "unit": "per flame hit after one use",
+          "note": "After one damaging hit or blocked projectile, the fire deals 3x HUD Damage. This is an alternative durability state, not an added hit.",
+          "label": "after one use"
+        },
+        {
+          "damageMultiply": 2,
+          "damageAdd": 0,
+          "unit": "per flame hit at remaining durability",
+          "note": "Later hits deal 2x HUD Damage until the fire expires or wears out. This is an alternative durability state, not an added hit.",
+          "label": "worn flame"
+        }
+      ]
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Damage components or alternative states are shown separately; no assumed combined hit total or DPS.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c616",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "606": {
+    "name": "Ocular Rift",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.5,
+      "damageAdd": 0,
+      "unit": "per individual rift hit",
+      "note": "An ordinary rift deals half current HUD Damage per individual hit, with two hits per tick. This is not the weaker Abyss locust rift. Hit counts, trigger chance, pull, redirected enemy shots, rift size, duration and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. An ordinary rift deals half current HUD Damage per individual hit, with two hits per tick. This is not the weaker Abyss locust rift. Hit counts, trigger chance, pull, redirected enemy shots, rift size, duration and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c606",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements.",
+      "sources": [
+        "https://isaacguru.com/wiki/isaac_repentance/c606",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Ocular_Rift"
+      ]
+    }
+  },
+  "680": {
+    "name": "Montezuma's Revenge",
+    "modifiers": {},
+    "projectileAttack": {
+      "components": [
+        {
+          "damageMultiply": 1,
+          "damageAdd": 0,
+          "unit": "per rear laser tick",
+          "note": "The rear laser deals current HUD Damage per tick after a 2.35-second charge. Charge timing, direction, duration, inherited effects, hit counts and DPS are not simulated.",
+          "label": "rear laser"
+        },
+        {
+          "damageMultiply": 0,
+          "damageAdd": 6,
+          "unit": "per corn projectile",
+          "note": "Each corn projectile deals a fixed 6 damage. The random projectile count is not simulated; this value is separate from the rear beam.",
+          "label": "corn"
+        }
+      ]
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Damage components or alternative states are shown separately; no assumed combined hit total or DPS.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c680",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "408": {
+    "name": "Athame",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 1,
+      "damageAdd": 0,
+      "unit": "per ring tick",
+      "note": "In Repentance, kills can create rings that deal current HUD Damage per tick. This is the on-kill version. Trigger chance, chained rings, duration, inherited effects, repeated hits and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. In Repentance, kills can create rings that deal current HUD Damage per tick. This is the on-kill version. Trigger chance, chained rings, duration, inherited effects, repeated hits and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c408",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "467": {
+    "name": "Finger!",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.1,
+      "damageAdd": 0,
+      "unit": "per invisible laser hit",
+      "note": "The familiar deals 10% of current HUD Damage per invisible laser hit; held BFFS! doubles this. Aiming, laser thickness, contact duration, hit counts and DPS are not simulated.",
+      "damageMultiplyByItem": {
+        "247": 2
+      }
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. The familiar deals 10% of current HUD Damage per invisible laser hit; held BFFS! doubles this. Aiming, laser thickness, contact duration, hit counts and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c467",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "559": {
+    "name": "120 Volt",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.75,
+      "damageAdd": 0,
+      "unit": "per electrical zap hit",
+      "note": "Each zap deals 75% of current HUD Damage. Proximity, wet-floor distance, chained enemies, repeated hits and DPS are not simulated."
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Each zap deals 75% of current HUD Damage. Proximity, wet-floor distance, chained enemies, repeated hits and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c559",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements."
+    }
+  },
+  "698": {
+    "name": "Twisted Pair",
+    "modifiers": {},
+    "projectileAttack": {
+      "damageMultiply": 0.375,
+      "damageAdd": 0,
+      "unit": "per tear from each familiar",
+      "note": "Each familiar deals 37.5% of current HUD Damage, or 50% for Lilith and Tainted Lilith. Held BFFS! doubles these tears. Familiar positioning, cadence, transformations, extra copies, inherited effects and DPS are not simulated.",
+      "damageMultiplyByCharacter": {
+        "11": 0.5,
+        "tainted-11": 0.5
+      },
+      "supportedCharacters": [
+        "11",
+        "tainted-11"
+      ],
+      "damageMultiplyByItem": {
+        "247": 2
+      }
+    },
+    "note": "Separate conditional attack estimate; no HUD stat increase. Each familiar deals 37.5% of current HUD Damage, or 50% for Lilith and Tainted Lilith. Held BFFS! doubles these tears. Familiar positioning, cadence, transformations, extra copies, inherited effects and DPS are not simulated.",
+    "verification": {
+      "edition": "Repentance",
+      "checked": "2026-12-01",
+      "source": "https://isaacguru.com/wiki/isaac_repentance/c698",
+      "method": "Read the edition-specific Repentance 1.7.9b Description and relevant interactions. Documentary verification, not in-game measurements.",
+      "sources": [
+        "https://isaacguru.com/wiki/isaac_repentance/c698",
+        "https://bindingofisaacrebirth.wiki.gg/wiki/Twisted_Pair"
+      ]
+    }
   }
 }

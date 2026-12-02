@@ -18,7 +18,7 @@ test('unmodeled items preserve estimates and are explicitly reported', () => {
   const build = calculateBuild(characters[0], [spoon]);
   assert.equal(build.profiles[0].stats.Damage, 3.5);
   assert.deepEqual(build.unsupported, [spoon]);
-  assert.equal(items.filter(itemEffect).length, 210);
+  assert.equal(items.filter(itemEffect).length, 221);
 });
 
 test('Sacred Heart applies its multiplier before its own flat damage', () => {

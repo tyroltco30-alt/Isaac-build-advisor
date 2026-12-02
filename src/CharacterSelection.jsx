@@ -73,7 +73,7 @@ export default function CharacterSelection({characters, character, selected, onS
         <StartingStats character={character} compact/>
         <CharacterInfo character={character}/>
         <details className="selection-reference"><summary>Equipment assumptions & original notes</summary><p>{character.equipmentNote}</p>{children}</details>
-        <p className="sheet-footer">Starting profile only. Conditional unlocks are listed, not equipped.</p>
+        <p className="sheet-footer">Starting profile includes upgrades earned in your tracker. Every character is available to select.</p>
       </aside>
     </div>
   </section>;

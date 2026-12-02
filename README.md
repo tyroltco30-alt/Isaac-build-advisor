@@ -1,11 +1,14 @@
 # Isaac Build Advisor
 
-Showcase companion, updated December 1, 2026, built incrementally from Isaac Build Sandbox. A local React/Vite companion for intermediate **Binding of Isaac: Repentance** players. Select any original or tainted character, track items, and view estimated totals with explicit limits for unusual mechanics.
+Showcase companion, updated December 2, 2026, built incrementally from Isaac Build Sandbox. A local React/Vite companion for intermediate **Binding of Isaac: Repentance** players. Select any original or tainted character, track items, and view estimated totals with explicit limits for unusual mechanics.
 
 ## Current functionality
 
+- Paper file selection with an always-available blank file, explicit named saves, rename/delete, draft recovery and saved snapshot protection.
+- Character unlock tracker: 12 boss/floor routes for each of 34 characters, Normal/Hard and Greed/Greedier marks, character/tainted requirements, and 10 conditional starting upgrades. Greed donations and three challenge completions are shared across builds. Earned starting upgrades automatically apply to the app's starting items, trinkets, pickups, effects and starting stats. Every character stays selectable regardless of tracker status; character-unlock requirements remain available in the tracker. Current/reopened builds use account progress without rewriting their collected inventory.
+
 - Original 719 searchable item IDs and 17 original and 17 tainted character selections; all can start tracked runs.
-- **210 items with numerical stat or attack support**. Per-item rules, sources and exclusions are recorded in src/data/item-effects.json.
+- **221 items with numerical stat or attack support**. Per-item rules, sources and exclusions are recorded in src/data/item-effects.json.
 - Reusable additive modifiers and ordered damage multiplier/flat-addition stages in `src/data/item-effects.json`.
 - Recalculation from baseline on add/remove/reset; saved builds; supported-item filter.
 - Clean run dashboard with compact inventory cards, expandable effects and character notes, a prominent total-stat panel, and a searchable archive that loads results in groups of 30.
@@ -35,7 +38,7 @@ npm.cmd test
 npm.cmd run build
 ```
 
-Rebuild after source changes before using the offline launcher. Browser saves belong to each origin; the development and offline ports have separate runs. The showcase uses `isaac-advisor-v1`, separate from Lab 4's save key.
+Rebuild after source changes before using the offline launcher. Browser saves belong to each origin; the development and offline ports have separate runs. Named builds and the current working copy use `isaac-advisor-files-v1`; the old `isaac-advisor-v1` run is recovered as a draft when no new-format saves exist. Character progress uses `isaac-advisor-character-progress-v1`, independently of builds. All are browser-local; clearing site data removes them, and different browsers/devices do not sync.
 
 ## Sources, tests and project evidence
 
@@ -49,7 +52,7 @@ The original sandbox and Lab 4 submission remain outside this folder and were no
 
 ## Verification limits
 
-All 117 automated tests pass; the production build passes. Batches 8-10 have automated and server-rendered UI checks; their live browser acceptance remains pending because the local preview connection timed out. Latest browser verification covered the redesigned run screen: add/remove, unsupported-item warnings, duplicates, reset, refresh, empty search, filtering and additional results. A narrow-screen check confirmed stacked layout without horizontal overflow. Prior checks covered roster flipping, matching selection and unusual tainted profiles. Full keyboard-only and screen-reader acceptance checks remain outstanding. Numerical expectations are documented formula checks, not independent in-game measurements.
+All 145 automated tests pass; the production Pages build passes. Representative live checks on the offline preview cover named save/refresh/reopen, saved-snapshot isolation, unsaved-change protection, character tracker navigation/persistence, difficulty propagation, cross-character D6, donation/challenge upgrades and independent tainted closet confirmation. The starting-loadout fix was checked live for Isaac D6 and reversible Lazarus starting Anemic/Range. Earlier public checks covered Proptosis, Mucormycosis and reset. Local batch 11 item browser acceptance is still pending. The new tracker has not had a narrow-screen, full keyboard-only or screen-reader acceptance pass. Numerical expectations are documented formula checks, not independent in-game measurements.
 
 Manual state supports Eve, Samson, Tainted Judas and Tainted Samson. Tainted Bethany scales supported gains; saved reminder counters cover clots, locusts and blood charges. Health changes, most transformations and triggers, attack-specific DPS remain outside the model. Jacob and Esau have separate inventories with a selectable pickup recipient. Stat support does not mean full item simulation. Repentance+ additions are excluded.
 

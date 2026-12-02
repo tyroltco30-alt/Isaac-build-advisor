@@ -24,7 +24,7 @@ export function CurrentStats({character, items, abilityState, activeProfile, bro
     <details><summary>Calculation details & limitations</summary>
       <p>Regular damage upgrades use the wiki’s square-root formula with the character multiplier. Sacred Heart multiplies damage by 2.3, then adds 1. Cricket’s Head applies its multiplier after that. Item order does not change the result.</p>
       <p>Tears uses the internal Tears formula and character fire-rate multiplier, with the regular Tears cap. Speed is limited to 0.1–2; Shot Speed has a 0.6 minimum. Fixed starting equipment is included once.</p>
-      <p>Damage is the damage stat, not DPS. Supported character effects use the manual controls above; triggers and timers are not automatic. Special attacks, health changes, conditional unlocks and other unsupported effects remain outside this model.</p>
+      <p>Damage is the damage stat, not DPS. Supported character effects use the manual controls above; triggers and timers are not automatic. Special attacks, health changes and other unsupported effects remain outside this model. Starting upgrades earned in your tracker are included.</p>
       <p>For replacement weapons, Damage shows the underlying tear-damage stat. Firing-rate estimates cover supported combinations. Bomb damage, beam ticks, projectile counts and attack geometry require separate calculations.</p>
       {build.unsupported.length > 0 && <p><strong>Not modeled:</strong> {build.unsupported.map(i => i.name).join(', ')}.</p>}
       {statModel.sources.map(source => <p key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a></p>)}
@@ -40,7 +40,7 @@ export function StartingStats({character, compact = false}) {
   const profiles = character.statProfiles || [{name:character.name,stats:character.startingStats,mechanics:character.statMechanics}];
   return <section className="starting-stats" aria-label={`${character.name} starting stats`}>
     <span className="eyebrow">REPENTANCE STARTING SNAPSHOT</span>
-    <p className="muted">{compact ? 'Tears / second · Range in tiles · ≈ calculated value' : 'Default start, before conditional unlocks. Damage includes the character multiplier; Tears is attacks/second; Range is tiles. Calculated fire rates are marked ≈.'}</p>
+    <p className="muted">{compact ? 'Tears / second · Range in tiles · ≈ calculated value' : 'Starting profile, including earned tracker upgrades. Damage includes the character multiplier; Tears is attacks/second; Range is tiles. Calculated fire rates are marked ≈.'}</p>
     {profiles.map(profile => <div key={profile.name}>
       {profiles.length > 1 && <h3>{profile.name}</h3>}
       <dl className="baseline-grid">{STATS.map(stat => <div key={stat}><dt>{stat}</dt><dd>{profile.notApplicableStats?.includes(stat) ? <span title="Not applicable to this form">N/A</span> : Number.isFinite(profile.stats[stat]) ? valueText(profile.stats[stat],stat) : character.statRanges?.[stat] ? <><span>Random</span><small>{character.statRanges[stat].map(v => v.toFixed(2)).join('–')}{stat === 'Tears' ? ' ≈ attacks/s' : ''}</small></> : 'Unverified'}</dd></div>)}</dl>
@@ -52,5 +52,5 @@ export function StartingStats({character, compact = false}) {
   </section>;
 }
 export function CharacterInfo({character}) {
-  return <section className="character-info"><h3>Starting health</h3><p>{character.startingHealth}</p><h3>Starting equipment & abilities</h3><p><strong>Fixed items:</strong> {character.startingItems.join(', ') || (character.id === '9' ? 'Random active and passive item (not generated)' : 'None')}</p><p><strong>Pickups:</strong> {character.startingPickups}</p><p>{character.specialAbilities}</p>{character.conditionalEquipment.length > 0 && <><h3>Conditional unlocks · not equipped</h3><ul>{character.conditionalEquipment.map(note => <li key={note}>{note}</li>)}</ul></>}</section>;
+  return <section className="character-info"><h3>Starting health</h3><p>{character.startingHealth}</p><h3>Starting equipment & abilities</h3><p><strong>Fixed items:</strong> {character.startingItems.join(', ') || (character.id === '9' ? 'Random active and passive item (not generated)' : 'None')}</p><p><strong>Pickups:</strong> {character.startingPickups}</p><p>{character.specialAbilities}</p>{character.startingTrinkets?.length>0 && <><h3>Starting trinkets</h3><p>{character.startingTrinkets.join(', ')}</p></>}{character.startingEffects?.length>0 && <><h3>Starting effects</h3><ul>{character.startingEffects.map(effect=><li key={effect}>{effect}</li>)}</ul></>}{character.appliedStartingUpgrades?.length>0 && <><h3>Applied starting upgrades</h3><ul>{character.appliedStartingUpgrades.map(upgrade=><li key={upgrade.id}>{upgrade.name}</li>)}</ul></>}{character.conditionalEquipment.length > 0 && <><h3>Starting upgrade requirements</h3><ul>{character.conditionalEquipment.map(note => <li key={note}>{note}</li>)}</ul></>}</section>;
 }
