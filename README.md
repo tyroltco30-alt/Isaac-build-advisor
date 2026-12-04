@@ -104,3 +104,5 @@ publishing result.
 The online AI button is hidden by default. Once an online service is
 configured, VITE_ENABLE_ONLINE_ADVICE=true enables that interface at build
 time. The current Cloudflare setup serves the app and API from one origin.
+
+Saved builds can be exported individually from File selection as JSON and imported on another browser or device. Imports create a new saved file and preserve the working copy. Character unlock progress is separate; earned starting upgrades follow the receiving browser's tracker.
